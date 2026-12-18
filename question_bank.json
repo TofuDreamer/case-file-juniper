@@ -1,0 +1,17 @@
+{
+ "_about": "Questions for --questions auto. ask.py keeps the ones whose 'needs' are met by the archive (any of the listed collections; 'any' always fits) and whose min_days fits the span.",
+ "recurring": {"needs": ["any"], "min_days": 30,
+   "question": "What keeps coming back in these records? Problems, worries or requests I raise again and again without them ever getting resolved. Say how often and between which dates."},
+ "unsaid": {"needs": ["any"], "min_days": 30,
+   "question": "What have I planned, promised or said I would do more than once, that the records never show me doing? And did anything I planned actually happen?"},
+ "change": {"needs": ["any"], "min_days": 90,
+   "question": "What changed between the start and the end of this period: what I ask about, how I talk, what I care about, who I mention? Compare the first months with the last months."},
+ "hidden": {"needs": ["any"], "min_days": 30,
+   "question": "Is there something these records show about me that I never say directly anywhere? Look at everything, not just what I wrote down."},
+ "important": {"needs": ["messages", "ai", "journal"], "min_days": 60,
+   "question": "Who or what has quietly become most important to me over this period, and how can you tell? It may not be what appears most often."},
+ "pattern": {"needs": ["calendar", "health", "journal", "messages", "money"], "min_days": 60,
+   "question": "Is there a pattern I haven't noticed? Something that keeps happening right before my worst days."},
+ "people": {"needs": ["messages", "calendar"], "min_days": 60,
+   "question": "Who have I drifted away from during this period, and who have I moved closer to? Show when it changed."}
+}

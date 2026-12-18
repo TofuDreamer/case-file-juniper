@@ -29,9 +29,8 @@ from collections import Counter
 API = "https://api.subq.ai/v1/chat/completions"
 MODEL = "subq-savant-1.4"
 
-SYSTEM = """You are the memory of one person. Below is their complete personal archive: \
-every message, journal entry, payment, calendar event, health reading and decision, \
-from {first} to {last}. Each line is one record:
+SYSTEM = """You are the memory of one person. Below is their personal archive \
+({kinds}), from {first} to {last}. Each line is one record:
 
 UID | when | collection | who | said
 
@@ -52,7 +51,7 @@ anyone), you may say that it is absent.
 # prefix across questions and is served from the prompt cache.
 RULES = """Rules:
 - Answer only from the archive. If the archive does not support something, say so.
-- Look across collections and years. The important evidence is often in a different \
+- Look across every kind of record and the whole time span. The important evidence is often in a different \
 collection than the obvious one, and the person rarely names the cause of their own problems.
 - Every finding must cite at least one record in its own "citations" list, even if the same records also appear in "links". For each citation give the UID and a short quote copied \
 character for character from that record's "said" text. Never paraphrase inside a quote. \
@@ -194,6 +193,25 @@ def parse_json(text):
         return None
 
 
+def auto_questions(lines, kinds_count, bank_path=None):
+    """Pick questions that fit what was imported: which kinds of record, and how long a span."""
+    import datetime as _dt
+    bank = json.load(open(bank_path or os.path.join(os.path.dirname(os.path.abspath(__file__)), "question_bank.json")))
+    d0 = _dt.date.fromisoformat(lines[0].split(" | ")[1][:10])
+    d1 = _dt.date.fromisoformat(lines[-1].split(" | ")[1][:10])
+    days = (d1 - d0).days
+    have = set(kinds_count)
+    out = {}
+    for qid, q in bank.items():
+        if qid.startswith("_"):
+            continue
+        if days < q.get("min_days", 0):
+            continue
+        if "any" in q["needs"] or have & set(q["needs"]):
+            out[qid] = {"question": q["question"]}
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["full", "rag"], default="full")
@@ -204,7 +222,7 @@ def main():
     ap.add_argument("--rag-chars", type=int, default=120000, help="retrieval budget (~30k tokens)")
     ap.add_argument("--key-file", default=None)
     ap.add_argument("--dry-run", action="store_true", help="build prompts, print sizes, call nothing")
-    ap.add_argument("--questions", default="questions.json")
+    ap.add_argument("--questions", default="questions.json", help="a questions file, or 'auto' to pick from question_bank.json by what the archive holds")
     ap.add_argument("--style", choices=["answer", "facts"], default="answer",
                     help="facts: only lay out what the records show, no judgment or advice")
     a = ap.parse_args()
@@ -216,7 +234,16 @@ def main():
         sys.exit("Set SUBQ_API_KEY or pass --key-file")
 
     lines = load_lines(os.path.join(a.data, "corpus.txt"))
-    questions = json.load(open(a.questions))
+    kinds_count = Counter(l.split(" | ")[2] for l in lines if l.count(" | ") >= 4)
+    kinds = ", ".join(f"{k} {n:,}" for k, n in kinds_count.most_common())
+    if a.questions == "auto":
+        questions = auto_questions(lines, kinds_count)
+        os.makedirs(a.out, exist_ok=True)
+        with open(os.path.join(a.out, "questions.json"), "w") as f:
+            json.dump(questions, f, indent=1, ensure_ascii=False)
+        print("auto questions:", ", ".join(questions))
+    else:
+        questions = json.load(open(a.questions))
     ids = list(questions) if a.q == "all" else a.q.split(",")
     os.makedirs(a.out, exist_ok=True)
     first, last = lines[0].split(" | ")[1][:10], lines[-1].split(" | ")[1][:10]
@@ -227,12 +254,13 @@ def main():
             ctx = lines
         else:
             ctx = bm25_select(lines, question, a.rag_chars)
-        system = SYSTEM.format(first=first, last=last, archive="\n".join(ctx))
+        system = SYSTEM.format(kinds=kinds, first=first, last=last, archive="\n".join(ctx))
         messages = [{"role": "system", "content": system}, {"role": "user", "content": (RULES.replace("Question: ", FACTS + "Question: ") if a.style == "facts" else RULES) + question}]
         print(f"[{a.mode}] {qid}: {len(ctx):,} records, {len(system):,} chars in context")
         if a.dry_run:
             continue
-        cache_key = "archive-full" if a.mode == "full" else f"rag-{qid}"
+        base = os.path.basename(os.path.normpath(a.data))
+        cache_key = f"archive-{base}" if a.mode == "full" else f"rag-{base}-{qid}"
         resp = call(key, messages, a.effort, cache_key)
         msg = resp["choices"][0]["message"]
         result = {

@@ -3,3 +3,4 @@ data/
 __pycache__/
 mine/
 mine-results/
+data-*/
