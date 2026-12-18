@@ -96,8 +96,8 @@ def main():
     truth = json.load(open(os.path.join(a.data, "truth.json")))
     full_tok = [g["prompt_tokens"] for (q, m), g in grades.items() if m == "full" and g["prompt_tokens"]]
     only = [x for x in a.only.split(",") if x]
-    parts = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Case File: Juniper</title><style>{CSS}</style></head><body><div class='wrap'>",
-             "<h1>Case File: Juniper</h1><p class='sub'>Eight years of one (fictional) person's life, read in a single SubQ Savant request. "
+    parts = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Case File #001: Juniper</title><style>{CSS}</style></head><body><div class='wrap'>",
+             "<h1>Case File #001: Juniper</h1><p class='sub'>Eight years of one (fictional) person's life, read in a single SubQ Savant request. "
              "Every quote below is checked against the archive.</p><div class='stats'>",
              f"<div class='stat'><b>{len(said):,}</b><span>records in the archive</span></div>",
              f"<div class='stat'><b>{(max(full_tok) / 1e6 if full_tok else 0):.2f}M</b><span>tokens per request</span></div>",
