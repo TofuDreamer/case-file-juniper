@@ -18,6 +18,10 @@ Read it record by record and it looks like a normal life with a close friend cal
 
 No single record gives either secret away. You only see them when you read everything at once.
 
+[![A clip from the case film: four sources point to Rowan. Click to watch the full 82-second film.](docs/film-teaser.gif)](docs/demo.mp4)
+
+*Click the clip to watch the full case film (82 s).*
+
 ## Exhibit A: Who is Rowan?
 
 ![Exhibit A: five records from four collections across four years show Rowan is an AI](docs/exhibit-a-rowan.gif)
