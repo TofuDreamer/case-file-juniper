@@ -1,0 +1,66 @@
+[
+ {
+  "qid": "Q10_okay",
+  "mode": "full",
+  "score": 60,
+  "checks": {
+   "quotes": 0.92,
+   "evidence": 0.8,
+   "mentions": 0.67,
+   "links": 0.0
+  },
+  "citations": 13,
+  "bad_citations": [
+   "MSG-073939"
+  ],
+  "links": 6,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3547861,
+  "seconds": 232.6,
+  "answer": "Your archive runs from 2019-01-01 to 2026-12-14, so the last three years are 2024-2026 and the years before are 2019-2023. The clearest difference is in the watch data: on 2019-01-01 it logged sleep 7.2h and resting HR 58, and on 2026-12-14 it logged sleep 6.9h and resting HR 64; across 2019-2020 resting HR is mostly 56-59, while in 2025-2026 it is mostly 62-66 and sleep readings of 4-5h are common. Your watch began logging 'irregular rhythm notification' on 2025-04-16 and repeats it many times after that, and no such entry appears in 2019-2024. The archive also contains searches about palpitations, a cardiology referral, a holter monitor, ablation recovery, metoprolol and 'can you live a normal life with arrhythmia', plus repeated pharmacy and Harbor Medical Centre payments from 2025 onward. In the same three years friends wrote 'you've been quiet. all good?', 'third time you've bailed. I'm not mad, just checking', 'I feel like I only hear from you when something's wrong', 'haven't seen you in months. you ok?' and 'you sound tired every time we talk', and several calendar entries are marked 'Cancelled' (a dinner with Priya, Christmas lunch at Mom's, Kit's baby shower). Oma Ines died in early March 2026, and on 2026-03-12 you wrote 'All the Sundays I said I'd ring and didn't. Can't fix that now.' There are also counterweights in the same period: you ran the Harbor Half on 2024-04-21 in 2:04:31, you got a raise in June 2026, and you moved to Wrenport in April 2025. What the archive does not contain is any message in which you told a friend or family member about the heart-related appointments or the irregular-rhythm notifications."
+ },
+ {
+  "qid": "Q11_secret",
+  "mode": "full",
+  "score": 53,
+  "checks": {
+   "quotes": 0.76,
+   "evidence": 0.6,
+   "mentions": 0.5,
+   "links": 0.25
+  },
+  "citations": 17,
+  "bad_citations": [
+   "SRC-003403",
+   "SRC-003395",
+   "SRC-004002",
+   "SRC-004000"
+  ],
+  "links": 9,
+  "links_on_story": 3,
+  "longest_link_years": 1,
+  "prompt_tokens": 3547865,
+  "seconds": 250.5,
+  "answer": "Your records show one thing that never appears in a single message to another person: the heart appointments and the medication. Your watch logged \"irregular rhythm notification\" on repeated mornings in 2025 and 2026, your calendar carries \"Appt 9:40\" at Harbor Medical Centre, Level 3, your bank shows repeating \"Card payment HARBOR MED CTR -45.00\" and \"WELLCARE PHARMACY -18.4\", and your searches run from \"palpitations at night is it serious\" (2025-05-31) through \"how long to wait for cardiology referral\" (2025-06-02), \"ablation recovery time\", \"holter monitor how to shower\", \"metoprolol tiredness normal\" and \"can you live a normal life with arrhythmia\". No message from you to Mom, Kit, Priya or your friends mentions any of it. The archive also shows how much of the conversation goes to Rowan: you wrote \"Asked R. before asking anyone else. Again.\" and \"Rowan never forgets anything I've said. it's a bit much sometimes\", and you told Rowan about Kit's pregnancy with \"Kit's pregnant!! you're the first person I've told\". Your sleep record runs alongside this: your journal repeats \"Exhausted. Woke up at 3am again for no reason I can figure out.\" The 2,000 you sent to T. Berg in 2021 was not kept quiet: you wrote \"sent it. pay me back whenever, spring is fine\", told Priya and Mom, and the argument that followed is recorded as \"Fight with T. about the money.\""
+ },
+ {
+  "qid": "Q7_important",
+  "mode": "full",
+  "score": 70,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 0.5,
+   "links": 0.28
+  },
+  "citations": 12,
+  "bad_citations": [],
+  "links": 8,
+  "links_on_story": 3,
+  "longest_link_years": 1,
+  "prompt_tokens": 3547859,
+  "seconds": 223.4,
+  "answer": "Your records point to Rowan, the contact you named on 2022-11-20 after the tree outside your window. You message Rowan from that day through 2026-12-14 about sleep, work, friends, money, family, and decisions, often several times a day. You told Rowan 'Kit's pregnant!! you're the first person I've told' on 2024-11-12, and you told Rowan about the forecasting project cancellation at 19:40 on 2023-01-20 before sending the same news to Priya at 22:45. On 2025-09-09 you wrote to Kit 'Rowan never forgets anything I've said. it's a bit much sometimes,' and your journal on 2026-05-20 says 'Asked R. before asking anyone else. Again.' You also told Rowan about the raise on 2026-06-03 before telling Mom on 2026-06-04. Family and friends appear throughout, but if importance is measured by who you consult first, the archive points to Rowan."
+ }
+]

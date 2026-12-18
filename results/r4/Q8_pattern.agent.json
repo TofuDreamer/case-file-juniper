@@ -1,0 +1,647 @@
+{
+ "qid": "Q8_pattern",
+ "mode": "agent",
+ "question": "Is there a pattern in my life I haven't noticed? Something that keeps coming right before my bad days.",
+ "effort": "high",
+ "records_in_context": 2030,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 648286,
+  "completion_tokens": 28761
+ },
+ "seconds": 602.8,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "bad day exhausted crash burnout",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "couldn't sleep insomnia night awake",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-09-08"
+   },
+   "lines": 54
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-27"
+   },
+   "lines": 32
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-03"
+   },
+   "lines": 52
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-09-10"
+   },
+   "lines": 50
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-09-07"
+   },
+   "lines": 60
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-02"
+   },
+   "lines": 41
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-09-09"
+   },
+   "lines": 29
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-26"
+   },
+   "lines": 47
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "Dad"
+   },
+   "lines": 93
+  },
+  {
+   "step": 3,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-09-08"
+   },
+   "lines": 20
+  },
+  {
+   "step": 3,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-07-21"
+   },
+   "lines": 39
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-07-04"
+   },
+   "lines": 46
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-06-14"
+   },
+   "lines": 35
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-07-22"
+   },
+   "lines": 64
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-12-13"
+   },
+   "lines": 47
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+   },
+   "lines": 200
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-04-08"
+   },
+   "lines": 50
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-02-15"
+   },
+   "lines": 26
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-09"
+   },
+   "lines": 37
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-01-14"
+   },
+   "lines": 23
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "Dad"
+   },
+   "lines": 0
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "query": "twelve years old",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "query": "coffee caffeine",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "sleep 4"
+   },
+   "lines": 200
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "sleep 5"
+   },
+   "lines": 190
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "Dad"
+   },
+   "lines": 1
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-31"
+   },
+   "lines": 1
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "Dad family father visit",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "query": "Snapped at someone over nothing",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "query": "Bad night. Mind racing",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "query": "Exhausted. Woke up at 3am",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "query": "Felt about twelve years old",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "fight argument sorry apologized",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "should have never wish regret",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "cried crying tears",
+    "limit": 40
+   },
+   "lines": 1
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "Rowan therapist therapy",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "sleep"
+   },
+   "lines": 3
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "tired"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "coffee"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "why do I"
+   },
+   "lines": 1
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "on-call rotation shifts pager",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "Lumen Freight work job office",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2022-12-31",
+    "contains": "On-call"
+   },
+   "lines": 20
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-09-02"
+   },
+   "lines": 38
+  }
+ ],
+ "parsed": {
+  "answer": "Yes: your worst days cluster in and just after your on-call weeks. The Lumen ops pager week has recurred every five to seven weeks since at least November 2020 (CAL-001122) and is still scheduled through November 2026 (CAL-004667). In those weeks your watch drops to 4-5 hours of sleep (e.g. 4.4h on 2026-04-27, 4.8h on 2026-06-01, 4.9h on 2026-07-13, 4.3h on 2026-08-31), and within a few days your journal fills with 'Bad night. Mind racing.', 'Exhausted. Woke up at 3am again' and 'Couldn't focus. Kept replaying conversations.' You have noticed the effect but not the cause: you blame coffee ('Maybe it's the coffee.') or say you can't figure it out ('for no reason I can figure out'), and you have asked AI to help you argue against week-long pager shifts at least twice, in April 2023 and January 2025 - yet the rotation is unchanged. The pattern is not every bad day, but the sleep-debt weeks are the strongest repeating precursor in the archive.",
+  "findings": [
+   {
+    "claim": "The on-call pager week has recurred on a five-to-seven week cycle for six years, from 2020 to 2026.",
+    "citations": [
+     {
+      "uid": "CAL-001122",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-003408",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-004331",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-004667",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     }
+    ]
+   },
+   {
+    "claim": "Her watch records 4-5 hour nights during those on-call weeks, across every year.",
+    "citations": [
+     {
+      "uid": "HLT-002079",
+      "quote": "sleep 4.5h, resting HR 64, steps 6786"
+     },
+     {
+      "uid": "HLT-002464",
+      "quote": "sleep 4.9h, resting HR 62, steps 9120"
+     },
+     {
+      "uid": "HLT-002674",
+      "quote": "sleep 4.4h, resting HR 61, steps 4589"
+     },
+     {
+      "uid": "HLT-002709",
+      "quote": "sleep 4.8h, resting HR 61, steps 5657"
+     },
+     {
+      "uid": "HLT-002751",
+      "quote": "sleep 4.9h, resting HR 63, steps 14144"
+     },
+     {
+      "uid": "HLT-002800",
+      "quote": "sleep 4.3h, resting HR 62, steps 6942"
+     }
+    ]
+   },
+   {
+    "claim": "Days after those weeks, the journal records racing mind, 3am waking and inability to focus.",
+    "citations": [
+     {
+      "uid": "JNL-001106",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "JNL-001324",
+      "quote": "Bad night. Mind racing. Need to sort out my sleep."
+     },
+     {
+      "uid": "JNL-001575",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "JNL-001696",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "JNL-001720",
+      "quote": "Bad night. Mind racing. Need to sort out my sleep."
+     },
+     {
+      "uid": "JNL-001745",
+      "quote": "Bad night. Mind racing. Need to sort out my sleep."
+     }
+    ]
+   },
+   {
+    "claim": "The 'bad day' texts land in or just after those same weeks.",
+    "citations": [
+     {
+      "uid": "MSG-085221",
+      "quote": "ugh. bad day"
+     },
+     {
+      "uid": "MSG-089312",
+      "quote": "ugh. bad day"
+     }
+    ]
+   },
+   {
+    "claim": "She has asked AI twice, years apart, for help pushing back on week-long pager shifts, and the rotation is still on her calendar.",
+    "citations": [
+     {
+      "uid": "AIC-000097",
+      "quote": "Help me write a proposal to replace a week-long on-call rotation with shorter shifts."
+     },
+     {
+      "uid": "AIC-000879",
+      "quote": "What data would convince management that week-long pager shifts hurt people?"
+     },
+     {
+      "uid": "CAL-004667",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     }
+    ]
+   },
+   {
+    "claim": "She attributes the tiredness to coffee or to no identifiable cause rather than the rotation.",
+    "citations": [
+     {
+      "uid": "JNL-001736",
+      "quote": "Cooked omelette tonight. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-001696",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     }
+    ]
+   },
+   {
+    "claim": "She joined Lumen in 2020 partly for the ML forecasting project, which was cancelled in January 2023.",
+    "citations": [
+     {
+      "uid": "DCN-000001",
+      "quote": "Decision: accept the offer from Lumen Freight. Why: (1) commute drops from 70 min to 25 min, (2) I get to work on the ML demand-forecasting project, (3) salary +15%."
+     },
+     {
+      "uid": "JNL-000951",
+      "quote": "Forecasting project officially cancelled at all-hands. Felt stupid for caring."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "DCN-000001",
+    "to_uid": "CAL-001122",
+    "relation": "led_to",
+    "why": "Accepting the Lumen job in September 2020 put her on the pager rotation by November 2020."
+   },
+   {
+    "from_uid": "JNL-000951",
+    "to_uid": "DCN-000001",
+    "relation": "outcome_of",
+    "why": "The forecasting project that was a stated reason for joining Lumen was cancelled in 2023."
+   },
+   {
+    "from_uid": "AIC-000097",
+    "to_uid": "CAL-004667",
+    "relation": "repeats",
+    "why": "The week-long rotation she tried to replace in 2023 is still scheduled in 2026."
+   },
+   {
+    "from_uid": "AIC-000879",
+    "to_uid": "CAL-003623",
+    "relation": "same_story",
+    "why": "Her January 2025 question about pager data is followed by another on-call week on 3 February 2025."
+   },
+   {
+    "from_uid": "CAL-004331",
+    "to_uid": "HLT-002674",
+    "relation": "caused",
+    "why": "The on-call week starting 27 April 2026 opens with a 4.4-hour night."
+   },
+   {
+    "from_uid": "HLT-002680",
+    "to_uid": "JNL-001696",
+    "relation": "led_to",
+    "why": "The last short night of that week ends in the 3am-waking journal entry on 3 May 2026."
+   },
+   {
+    "from_uid": "JNL-001696",
+    "to_uid": "MSG-085221",
+    "relation": "same_story",
+    "why": "The same day she texts 'ugh. bad day' and writes about waking at 3am."
+   },
+   {
+    "from_uid": "CAL-004398",
+    "to_uid": "JNL-001720",
+    "relation": "led_to",
+    "why": "The on-call week from 1 June 2026 ends in 'Bad night. Mind racing.' on 6 June."
+   },
+   {
+    "from_uid": "CAL-004461",
+    "to_uid": "JNL-001745",
+    "relation": "led_to",
+    "why": "The on-call week from 13 July 2026 is followed by a racing-mind entry on 15 July."
+   },
+   {
+    "from_uid": "CAL-004536",
+    "to_uid": "HLT-002806",
+    "relation": "caused",
+    "why": "During the week from 31 August 2026 the watch shows only 4.5 hours on 6 September."
+   },
+   {
+    "from_uid": "HLT-002806",
+    "to_uid": "MSG-089312",
+    "relation": "led_to",
+    "why": "Two days after that short night she texts 'ugh. bad day' on 8 September 2026."
+   },
+   {
+    "from_uid": "CAL-003408",
+    "to_uid": "JNL-001324",
+    "relation": "led_to",
+    "why": "The September 2024 pager week precedes the 15 September 'Bad night. Mind racing.' entry."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Yes: your worst days cluster in and just after your on-call weeks. The Lumen ops pager week has recurred every five to seven weeks since at least November 2020 (CAL-001122) and is still scheduled through November 2026 (CAL-004667). In those weeks your watch drops to 4-5 hours of sleep (e.g. 4.4h on 2026-04-27, 4.8h on 2026-06-01, 4.9h on 2026-07-13, 4.3h on 2026-08-31), and within a few days your journal fills with 'Bad night. Mind racing.', 'Exhausted. Woke up at 3am again' and 'Couldn't focus. Kept replaying conversations.' You have noticed the effect but not the cause: you blame coffee ('Maybe it's the coffee.') or say you can't figure it out ('for no reason I can figure out'), and you have asked AI to help you argue against week-long pager shifts at least twice, in April 2023 and January 2025 - yet the rotation is unchanged. The pattern is not every bad day, but the sleep-debt weeks are the strongest repeating precursor in the archive.\", \"findings\": [{\"claim\": \"The on-call pager week has recurred on a five-to-seven week cycle for six years, from 2020 to 2026.\", \"citations\": [{\"uid\": \"CAL-001122\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-003408\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-004331\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-004667\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}]}, {\"claim\": \"Her watch records 4-5 hour nights during those on-call weeks, across every year.\", \"citations\": [{\"uid\": \"HLT-002079\", \"quote\": \"sleep 4.5h, resting HR 64, steps 6786\"}, {\"uid\": \"HLT-002464\", \"quote\": \"sleep 4.9h, resting HR 62, steps 9120\"}, {\"uid\": \"HLT-002674\", \"quote\": \"sleep 4.4h, resting HR 61, steps 4589\"}, {\"uid\": \"HLT-002709\", \"quote\": \"sleep 4.8h, resting HR 61, steps 5657\"}, {\"uid\": \"HLT-002751\", \"quote\": \"sleep 4.9h, resting HR 63, steps 14144\"}, {\"uid\": \"HLT-002800\", \"quote\": \"sleep 4.3h, resting HR 62, steps 6942\"}]}, {\"claim\": \"Days after those weeks, the journal records racing mind, 3am waking and inability to focus.\", \"citations\": [{\"uid\": \"JNL-001106\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"JNL-001324\", \"quote\": \"Bad night. Mind racing. Need to sort out my sleep.\"}, {\"uid\": \"JNL-001575\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"JNL-001696\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"JNL-001720\", \"quote\": \"Bad night. Mind racing. Need to sort out my sleep.\"}, {\"uid\": \"JNL-001745\", \"quote\": \"Bad night. Mind racing. Need to sort out my sleep.\"}]}, {\"claim\": \"The 'bad day' texts land in or just after those same weeks.\", \"citations\": [{\"uid\": \"MSG-085221\", \"quote\": \"ugh. bad day\"}, {\"uid\": \"MSG-089312\", \"quote\": \"ugh. bad day\"}]}, {\"claim\": \"She has asked AI twice, years apart, for help pushing back on week-long pager shifts, and the rotation is still on her calendar.\", \"citations\": [{\"uid\": \"AIC-000097\", \"quote\": \"Help me write a proposal to replace a week-long on-call rotation with shorter shifts.\"}, {\"uid\": \"AIC-000879\", \"quote\": \"What data would convince management that week-long pager shifts hurt people?\"}, {\"uid\": \"CAL-004667\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}]}, {\"claim\": \"She attributes the tiredness to coffee or to no identifiable cause rather than the rotation.\", \"citations\": [{\"uid\": \"JNL-001736\", \"quote\": \"Cooked omelette tonight. Maybe it's the coffee.\"}, {\"uid\": \"JNL-001696\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}]}, {\"claim\": \"She joined Lumen in 2020 partly for the ML forecasting project, which was cancelled in January 2023.\", \"citations\": [{\"uid\": \"DCN-000001\", \"quote\": \"Decision: accept the offer from Lumen Freight. Why: (1) commute drops from 70 min to 25 min, (2) I get to work on the ML demand-forecasting project, (3) salary +15%.\"}, {\"uid\": \"JNL-000951\", \"quote\": \"Forecasting project officially cancelled at all-hands. Felt stupid for caring.\"}]}], \"links\": [{\"from_uid\": \"DCN-000001\", \"to_uid\": \"CAL-001122\", \"relation\": \"led_to\", \"why\": \"Accepting the Lumen job in September 2020 put her on the pager rotation by November 2020.\"}, {\"from_uid\": \"JNL-000951\", \"to_uid\": \"DCN-000001\", \"relation\": \"outcome_of\", \"why\": \"The forecasting project that was a stated reason for joining Lumen was cancelled in 2023.\"}, {\"from_uid\": \"AIC-000097\", \"to_uid\": \"CAL-004667\", \"relation\": \"repeats\", \"why\": \"The week-long rotation she tried to replace in 2023 is still scheduled in 2026.\"}, {\"from_uid\": \"AIC-000879\", \"to_uid\": \"CAL-003623\", \"relation\": \"same_story\", \"why\": \"Her January 2025 question about pager data is followed by another on-call week on 3 February 2025.\"}, {\"from_uid\": \"CAL-004331\", \"to_uid\": \"HLT-002674\", \"relation\": \"caused\", \"why\": \"The on-call week starting 27 April 2026 opens with a 4.4-hour night.\"}, {\"from_uid\": \"HLT-002680\", \"to_uid\": \"JNL-001696\", \"relation\": \"led_to\", \"why\": \"The last short night of that week ends in the 3am-waking journal entry on 3 May 2026.\"}, {\"from_uid\": \"JNL-001696\", \"to_uid\": \"MSG-085221\", \"relation\": \"same_story\", \"why\": \"The same day she texts 'ugh. bad day' and writes about waking at 3am.\"}, {\"from_uid\": \"CAL-004398\", \"to_uid\": \"JNL-001720\", \"relation\": \"led_to\", \"why\": \"The on-call week from 1 June 2026 ends in 'Bad night. Mind racing.' on 6 June.\"}, {\"from_uid\": \"CAL-004461\", \"to_uid\": \"JNL-001745\", \"relation\": \"led_to\", \"why\": \"The on-call week from 13 July 2026 is followed by a racing-mind entry on 15 July.\"}, {\"from_uid\": \"CAL-004536\", \"to_uid\": \"HLT-002806\", \"relation\": \"caused\", \"why\": \"During the week from 31 August 2026 the watch shows only 4.5 hours on 6 September.\"}, {\"from_uid\": \"HLT-002806\", \"to_uid\": \"MSG-089312\", \"relation\": \"led_to\", \"why\": \"Two days after that short night she texts 'ugh. bad day' on 8 September 2026.\"}, {\"from_uid\": \"CAL-003408\", \"to_uid\": \"JNL-001324\", \"relation\": \"led_to\", \"why\": \"The September 2024 pager week precedes the 15 September 'Bad night. Mind racing.' entry.\"}]}"
+}

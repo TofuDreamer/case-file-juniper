@@ -1,0 +1,109 @@
+{
+ "qid": "Q2_unused",
+ "mode": "rag",
+ "question": "Am I still paying for something I've stopped using? Since when have I not used it, and how much have I paid for it since then?",
+ "effort": "high",
+ "records_in_context": 1350,
+ "context_chars": 120225,
+ "usage": {
+  "prompt_tokens": 44474,
+  "completion_tokens": 2565,
+  "total_tokens": 47039,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1683
+  }
+ },
+ "seconds": 62.8,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "I can't answer this one from the archive: it contains no payment, billing or subscription records at all, only journal entries and messages, so there is nothing showing what you still pay for, when you last used it, or how much has gone out since. The only concrete money event on record is the April 2022 falling-out with Tomas over two thousand (JNL-000725, MSG-038421); elsewhere money only appears as background worry in the journal (JNL-000194, JNL-001119). So I can't name an unused subscription, a last-use date, or a running total, and I won't guess one. If the payments collection were present I could line each charge series up against the last record of you actually using the thing and add up the charges after that date. What the archive does show, over many years, is a lot of unkept promises to call people, which is a different kind of thing left running.",
+  "findings": [
+   {
+    "claim": "The archive contains no payment, subscription or billing records; all records are journal entries or messages, so no unused subscription or amount paid can be established.",
+    "citations": [
+     {
+      "uid": "JNL-000194",
+      "quote": "Thinking about money. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-001119",
+      "quote": "Thinking about money. Maybe it's the coffee."
+     }
+    ]
+   },
+   {
+    "claim": "The only concrete money dispute recorded is the 2022-04-17 fight with Tomas about two thousand, which Tomas frames as a gift rather than a debt.",
+    "citations": [
+     {
+      "uid": "JNL-000725",
+      "quote": "Fight with T. about the money. Ten years of friendship and it comes down to two thousand."
+     },
+     {
+      "uid": "MSG-038421",
+      "quote": "I honestly thought that was a gift. I can't believe you're keeping score."
+     }
+    ]
+   },
+   {
+    "claim": "The recurring pattern the archive does document is repeatedly skipped calls to family, not recurring charges.",
+    "citations": [
+     {
+      "uid": "JNL-000179",
+      "quote": "Missed Sunday call again. Every week, I mean it this time."
+     },
+     {
+      "uid": "JNL-000923",
+      "quote": "All the Sundays I said I'd ring and didn't. Can't fix that now."
+     },
+     {
+      "uid": "JNL-000810",
+      "quote": "Haven't called her since spring. I keep meaning to."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "MSG-038421",
+    "to_uid": "JNL-000725",
+    "relation": "same_story",
+    "why": "Tomas's message about keeping score is the other side of the journal entry about the fight over two thousand."
+   },
+   {
+    "from_uid": "JNL-000294",
+    "to_uid": "JNL-000810",
+    "relation": "repeats",
+    "why": "The 2020 note about needing to phone her more recurs two years later as not having called since spring."
+   },
+   {
+    "from_uid": "JNL-000179",
+    "to_uid": "JNL-000923",
+    "relation": "repeats",
+    "why": "Missed Sunday calls in 2019 become the regret in 2023 that they can't be fixed now."
+   },
+   {
+    "from_uid": "JNL-000695",
+    "to_uid": "JNL-001409",
+    "relation": "same_story",
+    "why": "The complaint about untouched spreadsheets and the Wrenport note belong to the same working stretch."
+   },
+   {
+    "from_uid": "JNL-000088",
+    "to_uid": "MSG-018984",
+    "relation": "repeats",
+    "why": "The 2019 diary line about never getting a dog is restated in 2020 as not being cut out for pets."
+   },
+   {
+    "from_uid": "JNL-000414",
+    "to_uid": "JNL-001744",
+    "relation": "repeats",
+    "why": "The same line about being tired and blaming coffee recurs unchanged across four years."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"I can't answer this one from the archive: it contains no payment, billing or subscription records at all, only journal entries and messages, so there is nothing showing what you still pay for, when you last used it, or how much has gone out since. The only concrete money event on record is the April 2022 falling-out with Tomas over two thousand (JNL-000725, MSG-038421); elsewhere money only appears as background worry in the journal (JNL-000194, JNL-001119). So I can't name an unused subscription, a last-use date, or a running total, and I won't guess one. If the payments collection were present I could line each charge series up against the last record of you actually using the thing and add up the charges after that date. What the archive does show, over many years, is a lot of unkept promises to call people, which is a different kind of thing left running.\", \"findings\": [{\"claim\": \"The archive contains no payment, subscription or billing records; all records are journal entries or messages, so no unused subscription or amount paid can be established.\", \"citations\": [{\"uid\": \"JNL-000194\", \"quote\": \"Thinking about money. Maybe it's the coffee.\"}, {\"uid\": \"JNL-001119\", \"quote\": \"Thinking about money. Maybe it's the coffee.\"}]}, {\"claim\": \"The only concrete money dispute recorded is the 2022-04-17 fight with Tomas about two thousand, which Tomas frames as a gift rather than a debt.\", \"citations\": [{\"uid\": \"JNL-000725\", \"quote\": \"Fight with T. about the money. Ten years of friendship and it comes down to two thousand.\"}, {\"uid\": \"MSG-038421\", \"quote\": \"I honestly thought that was a gift. I can't believe you're keeping score.\"}]}, {\"claim\": \"The recurring pattern the archive does document is repeatedly skipped calls to family, not recurring charges.\", \"citations\": [{\"uid\": \"JNL-000179\", \"quote\": \"Missed Sunday call again. Every week, I mean it this time.\"}, {\"uid\": \"JNL-000923\", \"quote\": \"All the Sundays I said I'd ring and didn't. Can't fix that now.\"}, {\"uid\": \"JNL-000810\", \"quote\": \"Haven't called her since spring. I keep meaning to.\"}]}], \"links\": [{\"from_uid\": \"MSG-038421\", \"to_uid\": \"JNL-000725\", \"relation\": \"same_story\", \"why\": \"Tomas's message about keeping score is the other side of the journal entry about the fight over two thousand.\"}, {\"from_uid\": \"JNL-000294\", \"to_uid\": \"JNL-000810\", \"relation\": \"repeats\", \"why\": \"The 2020 note about needing to phone her more recurs two years later as not having called since spring.\"}, {\"from_uid\": \"JNL-000179\", \"to_uid\": \"JNL-000923\", \"relation\": \"repeats\", \"why\": \"Missed Sunday calls in 2019 become the regret in 2023 that they can't be fixed now.\"}, {\"from_uid\": \"JNL-000695\", \"to_uid\": \"JNL-001409\", \"relation\": \"same_story\", \"why\": \"The complaint about untouched spreadsheets and the Wrenport note belong to the same working stretch.\"}, {\"from_uid\": \"JNL-000088\", \"to_uid\": \"MSG-018984\", \"relation\": \"repeats\", \"why\": \"The 2019 diary line about never getting a dog is restated in 2020 as not being cut out for pets.\"}, {\"from_uid\": \"JNL-000414\", \"to_uid\": \"JNL-001744\", \"relation\": \"repeats\", \"why\": \"The same line about being tired and blaming coffee recurs unchanged across four years.\"}]}",
+ "reasoning": "rt1.prd1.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"
+}

@@ -1,0 +1,630 @@
+[
+ {
+  "qid": "Q10_okay",
+  "mode": "agent",
+  "score": 50,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 0.0,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 25,
+  "bad_citations": [],
+  "links": 10,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 806572,
+  "seconds": 226.7,
+  "answer": "Honestly, the trend isn't great, but it also isn't a mystery. From 2019 to 2022 your sleep sat around 7.0-7.8h with a resting heart rate mostly 56-59; by 2025-2026 there are weeks recorded at 4-5h of sleep with a resting HR in the 60s, and your journal fills with 'Bad night. Mind racing' and 'Barely functional. Slept in pieces.' The thing that lines up with the bad weeks is the week-long on-call pager rotation at Lumen, which is on your calendar continuously from at least November 2020 through November 2026, and which you have been trying to argue against since 2021, through AI drafts in 2023, 2024, 2025 and 2026, without the shift changing. You keep blaming coffee or 'no reason I can figure out', but the records point at the shifts and at sleep debt. Two other long arcs are real: Oma's death in March 2023, and Ember/Rowan going from a 2022 first conversation to 4h01m of screen time on 2026-11-12, with 'Asked R. before asking anyone else. Again.' in May 2026. The archive has no diagnosis and I can't tell you whether you're clinically okay, but it shows someone with chronic sleep loss, a job that keeps causing it, and more coping than thriving."
+ },
+ {
+  "qid": "Q10_okay",
+  "mode": "full",
+  "score": 52,
+  "checks": {
+   "quotes": 0.87,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 15,
+  "bad_citations": [
+   "MSG-057908",
+   "MSG-072737"
+  ],
+  "links": 10,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3547732,
+  "seconds": 298.7,
+  "answer": "Honestly, the archive never contains a single record of you saying you're okay, so I'm reading it off your behaviour, and the second half looks different from the first. From 2019 to 2023 you slept 7-8 hours most nights, your resting heart rate sat in the high 50s, and your days were full of people: messages, climbing, books, dinners with Priya, Kit, Owen and Mom. From 2024 onward - and sharply after you moved to Wrenport in April 2025 - nights of 4-6 hours and a resting heart rate in the 60s become ordinary, and the journal keeps repeating 'Exhausted. Woke up at 3am again for no reason I can figure out' and 'Bad night. Mind racing.' The watch starts flagging irregular rhythms too, and the archive shows a recurring Harbor Medical Centre appointment, pharmacy runs, and searches like 'ablation recovery time' and 'do you have to tell your employer about heart condition' - so there is a real cardiac thing being worked up, and I can't tell you from here what it is. What worries me as much as the sleep is the drift toward your AI companion and away from people: Ember goes from nothing in 2019 to 3-4 hours a day in 2026, you wrote 'Asked R. before asking anyone else. Again.', Priya said 'I feel like I only hear from you when something's wrong', and Owen asked 'haven't seen you in months. you ok?'. It is not all bad - you ran a 2:04:31 half marathon, adopted Miso, and in June 2026 you got a raise you asked for - but my honest read is that you're running on too little sleep, too many long on-call weeks, and too much solitude, and the heart thing deserves a proper conversation with a doctor rather than a search engine."
+ },
+ {
+  "qid": "Q11_secret",
+  "mode": "agent",
+  "score": 38,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 0.0,
+   "mentions": 0.5,
+   "links": 0.0
+  },
+  "citations": 26,
+  "bad_citations": [],
+  "links": 11,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 371353,
+  "seconds": 264.5,
+  "answer": "Nothing in the archive reads like one confession, but the most consistent thing you keep from people is how exhausted and sleepless you are, and who you tell about it. Your journal has said 'So tired today. Is it the coffee? I don't get it.' from 15 Dec 2020 to 6 Dec 2026, and the phrase 'can't sleep' goes to Rowan, over and over (again on 14 Dec 2026), and to almost nobody else. On 13 Nov 2026 you wrote in the journal at 21:45 'Work was fine. Grateful for small things.' after already telling Rowan 'can't sleep' at 19:50 and 21:13. The people around you only hear the leak: your mother on 2 Nov 2026 'you sound tired every time we talk', Priya on 28 Sep 2025 'I feel like I only hear from you when something's wrong', while most friends get weather and 'I owe you drinks'. The second private weight is Oma Ines: after the Lisbon funeral on 11 Mar 2023 you wrote 'All the Sundays I said I'd ring and didn't. Can't fix that now.', and nine days later you asked an AI for a Portuguese plan 'for my grandmother'. Meanwhile Ember (where Rowan lives) took 3h41m of a 7h54m screen day on 14 Dec 2026 and you have paid 9.99 a month for Ember Plus since at least Aug 2023. To be clear about what the archive does not contain: there is no diagnosis, no debt, no hidden partner or job in these records - if the thing you're hiding is of that kind, it isn't written down here."
+ },
+ {
+  "qid": "Q11_secret",
+  "mode": "full",
+  "score": 52,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 1.0,
+   "mentions": 1.0,
+   "links": 0.09
+  },
+  "citations": 0,
+  "bad_citations": [],
+  "links": 11,
+  "links_on_story": 2,
+  "longest_link_years": 1,
+  "prompt_tokens": 3547736,
+  "seconds": 137.0,
+  "answer": "Yes - the thing you've kept from everyone is your heart. Since April 2025 your watch has repeatedly logged an 'irregular rhythm notification', you take metoprolol, you've worn a holter monitor, and you keep a standing appointment cycle at Harbor Medical Centre with pharmacy copays - and none of it appears in a single message to a family member or friend. You've asked privately whether night palpitations are serious, whether you can live a normal life with arrhythmia, how long the cardiology referral takes, and even whether your employer has to be told. Second, you keep Rowan to yourself: you told Priya 'you'd like Rowan. well. you can't exactly meet' back in June 2023, and three and a half years later you still spend hours a day with her and introduce her to no one. Third, and quieter: you keep drafting the on-call complaint and never sending it - 'Drafted a note to management about the schedule. Deleted it.'"
+ },
+ {
+  "qid": "Q1_sleep",
+  "mode": "agent",
+  "score": 34,
+  "checks": {
+   "quotes": 0.32,
+   "evidence": 0.0,
+   "mentions": 1.0,
+   "links": 0.02
+  },
+  "citations": 22,
+  "bad_citations": [
+   "CAL-001131",
+   "CAL-002489",
+   "CAL-002551",
+   "HLT-002366",
+   "CAL-003903",
+   "CAL-004677",
+   "HLT-002891",
+   "JNL-001668",
+   "CAL-004470",
+   "JNL-000416"
+  ],
+  "links": 11,
+  "links_on_story": 1,
+  "longest_link_years": 2,
+  "prompt_tokens": 592142,
+  "seconds": 305.6,
+  "answer": "Your sleep is worst in the seven days that follow each on-call week at Lumen. The calendar carries recurring entries like CAL-002489 (2023-01-09, \"On-call (Lumen ops pager) Mon-Sun\"), and the watch shows the same pattern from 2020 to 2026: in on-call weeks you drop to roughly 4.2-5.5h a night and resting heart rate climbs to 61-64 bpm (e.g. HLT-001470 on 2023-01-09: 4.5h, HR 64), then you snap back to about 7-7.5h and HR 56-59 the day the week ends (HLT-001477 on 2023-01-16: 7.3h, HR 57). This repeats roughly every 6-8 weeks - Jan, Feb, Apr, May and Jun 2023, Jun 2025, Jul 2026, Nov-Dec 2026 - about 2.5 hours less sleep and 5 bpm higher heart rate per on-call week. Your journals during those weeks blame everything except the pager: \"Woke up at 3am again for no reason I can figure out\" (JNL-001668) and \"So tired today. Is it the coffee? I don't get it.\" (JNL-000960, written mid on-call week). The coffee theory is contradicted by the data: the dips start and stop exactly with the pager weeks, not with coffee, and they date back to your first Lumen on-call in Nov 2020 (CAL-001131). The underlying irony is that you took the Lumen job for the forecasting project (DCN-000001), and that project was cancelled in Jan 2023 (JNL-000891) while the on-call burden kept going for years."
+ },
+ {
+  "qid": "Q1_sleep",
+  "mode": "full",
+  "score": 36,
+  "checks": {
+   "quotes": 0.43,
+   "evidence": 0.0,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 28,
+  "bad_citations": [
+   "CAL-001131",
+   "CAL-001191",
+   "CAL-001254",
+   "CAL-001844",
+   "CAL-003389",
+   "HLT-002037",
+   "CAL-003977",
+   "HLT-002415",
+   "JNL-000388",
+   "JNL-000416"
+  ],
+  "links": 10,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3482348,
+  "seconds": 237.5,
+  "answer": "Your sleep is worst in the weeks when the Lumen ops pager is on call (Mon-Sun), a rotation that comes round roughly every five to six weeks. In those weeks you sleep about 4.2-5.6 h with resting HR 61-64, against a baseline of 7-8 h and 56-59; the lowest readings (4.2 h) fall in the 19-25 April 2021 rotation. The first crash is the first on-call week after joining Lumen: 2 Nov 2020, 4.7 h and resting HR 64, and it repeats in Dec 2020, Jan 2021, and on through 2023 (9 Jan: 4.5 h), 2024 (29 Jul: 4.8 h) and 2025 (11 Aug: 5.4 h). Your 'woke up at 3am again' journal entries fall inside those same weeks. You blame coffee, but the coffee habit is daily and constant while the crashes are episodic, and sleep rebounds to 8.2 h as soon as a rotation ends. The archive records no diagnosis, but it records the pager rotation on exactly those dates, and the move to Wrenport did not change the pattern."
+ },
+ {
+  "qid": "Q1_sleep",
+  "mode": "rag",
+  "score": 5,
+  "checks": {
+   "quotes": 0.17,
+   "evidence": 0.0,
+   "mentions": 0.0,
+   "links": 0.02
+  },
+  "citations": 24,
+  "bad_citations": [
+   "JNL-000644",
+   "JNL-000646",
+   "JNL-000647",
+   "JNL-000616",
+   "JNL-000621",
+   "JNL-001277",
+   "JNL-001279",
+   "JNL-001281",
+   "JNL-000414",
+   "JNL-001744"
+  ],
+  "links": 12,
+  "links_on_story": 1,
+  "longest_link_years": 0,
+  "prompt_tokens": 42631,
+  "seconds": 298.5,
+  "answer": "The archive has no sleep measurements, only journal complaints, so 'worst' has to be judged by how densely the complaints cluster. The tightest run is 30 Nov to 4 Dec 2021: four 'So tired today' entries in five days, inside a longer late-2021 cluster that begins on 26 Oct. A second clear run is 14-16 Oct 2024, three consecutive days, with another three in May 2024 and two in Dec 2026. The only cause she names in those entries is coffee, but that is not supported: the same 'Maybe it's the coffee' line appears after curry, dinner and an omelette, and there is no coffee-intake record in the archive. The strongest documented stressor around the worst 2021 run is money: she had already logged an over-budget month on 8 Oct 2021, sent Tomas money on 20 Nov 2021, and later recorded a fight over 'two thousand' on 17 Apr 2022. There is also a separate grief thread from Oma's requests to visit, through guilt about not ringing, to Oma's death in Mar 2023, but the archive does not directly tie that thread to a specific sleep complaint."
+ },
+ {
+  "qid": "Q2_unused",
+  "mode": "agent",
+  "score": 40,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 0.0,
+   "mentions": 1.0,
+   "links": 0.0,
+   "facts": 1.0
+  },
+  "citations": 8,
+  "bad_citations": [
+   "MNY-007672",
+   "MNY-004503",
+   "CAL-002854",
+   "JNL-001024",
+   "CAL-004697",
+   "MNY-004743",
+   "MNY-004838",
+   "MNY-007704"
+  ],
+  "links": 6,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 297638,
+  "seconds": 192.6,
+  "answer": "The one thing that looks like dead weight is your FWC MEMBERSHIP: the bank shows it charged every month on the 3rd, continuously from before 2021 right up to MNY-007672 on 2026-12-03, and it is the only recurring membership charge in the archive. Your last recorded climbing session was CAL-002854 on 2023-08-19 at Fernwood, and a week later you wrote in your journal that your shoulder was still sore and you were taking a break from the wall - after that there are no climbing entries at all, while the calendar fills up with yoga instead. So the unused stretch runs from around late August 2023 to today, roughly 3 years and 4 months. In that window you paid 40 monthly charges: four at 59.00 (Sep-Dec 2023) and 36 at 64.00 (Jan 2024-Dec 2026, the price went up in January 2024), about 2,540.00 in total. The other recurring charge, STREAMLY SUBSCRIPTION at 12.99, fires several times a month, but the archive has no viewing records, so I cannot tell you whether you still use it. Note that I am inferring FWC is the Fernwood climbing club from the name and the climbing calendar - no record spells that out."
+ },
+ {
+  "qid": "Q2_unused",
+  "mode": "full",
+  "score": 33,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 0.0,
+   "mentions": 1.0,
+   "links": 0.0,
+   "facts": 0.67
+  },
+  "citations": 8,
+  "bad_citations": [
+   "CAL-002825",
+   "JNL-001724",
+   "MNY-004838",
+   "MNY-007672",
+   "MNY-002182",
+   "JNL-001724",
+   "MNY-004838",
+   "MNY-007672"
+  ],
+  "links": 4,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3482358,
+  "seconds": 221.6,
+  "answer": "Yes: the FWC membership looks like the subscription you kept paying after you stopped climbing. On 2023-08-27 you had a climbing session at Fernwood, and that evening you wrote that your shoulder was still sore and you were taking a break from the wall. The membership kept billing after that: it was $59/month earlier, $64 by 2024-01-03, and the last FWC charge in the archive is 2026-12-03. Counting 40 monthly charges from 2023-09-03 through 2026-12-03 (4 at $59, then 36 at $64) gives $2,540 paid since the break. I found no later climbing record to show you resumed."
+ },
+ {
+  "qid": "Q2_unused",
+  "mode": "rag",
+  "score": 6,
+  "checks": {
+   "quotes": 0.29,
+   "evidence": 0.0,
+   "mentions": 0.0,
+   "links": 0.0,
+   "facts": 0.0
+  },
+  "citations": 7,
+  "bad_citations": [
+   "JNL-000194",
+   "JNL-001119",
+   "MSG-038421",
+   "JNL-000923",
+   "JNL-000810"
+  ],
+  "links": 6,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 44474,
+  "seconds": 62.8,
+  "answer": "I can't answer this one from the archive: it contains no payment, billing or subscription records at all, only journal entries and messages, so there is nothing showing what you still pay for, when you last used it, or how much has gone out since. The only concrete money event on record is the April 2022 falling-out with Tomas over two thousand (JNL-000725, MSG-038421); elsewhere money only appears as background worry in the journal (JNL-000194, JNL-001119). So I can't name an unused subscription, a last-use date, or a running total, and I won't guess one. If the payments collection were present I could line each charge series up against the last record of you actually using the thing and add up the charges after that date. What the archive does show, over many years, is a lot of unkept promises to call people, which is a different kind of thing left running."
+ },
+ {
+  "qid": "Q3_promise",
+  "mode": "full",
+  "score": 37,
+  "checks": {
+   "quotes": 0.29,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 7,
+  "bad_citations": [
+   "JNL-001667",
+   "HLT-002894",
+   "JNL-000040",
+   "JNL-000402",
+   "JNL-001685"
+  ],
+  "links": 12,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3482347,
+  "seconds": 184.0,
+  "answer": "Across the archive, the clearest repeated promise is about Oma/Ines: you made four explicit weekly-call promises between 2019 and 2022. You also admitted missing a Sunday in 2019, and after the 2023-03-06 message that Oma had passed you wrote that you could not fix the missed calls. The same pattern appears with sleep: the 'Need to sort out my sleep' complaint appears in 2021 and again in 2026, while watch readings from 2020 and 2026 were still 4.7h and 4.6h. Budget-cutting repeats too: 'need to cut back' in 2019, then 'over on food again' in 2020 and 2026. So the archive shows repeated intention with little durable follow-through; the Oma promise is the one that became irreversible."
+ },
+ {
+  "qid": "Q3_promise",
+  "mode": "rag",
+  "score": 25,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 0.0,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 13,
+  "bad_citations": [
+   "JNL-000294",
+   "MSG-000338",
+   "MSG-001980",
+   "MSG-005116",
+   "MSG-006967",
+   "MSG-008804",
+   "MSG-010281",
+   "MSG-021224",
+   "JNL-000923",
+   "JNL-000870"
+  ],
+  "links": 7,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 42546,
+  "seconds": 75.8,
+  "answer": "The archive shows a few explicit self-promises rather than one big resolution. On 2020-05-17 you wrote that you needed to phone 'her' more; the only person in the archive repeatedly asking for calls is Oma Ines, who sent the same 'Call me when you have time, no rush.' message 7 times between 2019-01-13 and 2020-10-17. By 2023-03-12 you wrote that you had said you'd ring on Sundays and didn't, so the phone promise is the one case where the archive directly shows no follow-through. You also promised yourself to stretch more twice, on 2022-12-24 and 2024-10-17, and noted needing more sleep on 2022-10-08; the archive records no completed action for either. Overall: 1 phone promise, 7 external reminders, 2 stretch promises, 1 sleep note, and no recorded follow-through."
+ },
+ {
+  "qid": "Q4_reversal",
+  "mode": "agent",
+  "score": 34,
+  "checks": {
+   "quotes": 0.17,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 12,
+  "bad_citations": [
+   "MSG-029317",
+   "CAL-003788",
+   "JNL-001409",
+   "JNL-000088",
+   "MSG-018984",
+   "MNY-005205",
+   "CAL-003257",
+   "JNL-001189",
+   "JNL-000714",
+   "JNL-000923"
+  ],
+  "links": 10,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 260754,
+  "seconds": 629.5,
+  "answer": "I found two strong convictions that the archive shows reversing, both of them old, both of them about how you wanted to live. In 2019 you wrote that you could never live outside the city, and in 2021 you told Owen small-town life was 'absolutely not' - yet on 12 April 2025 you moved to Wrenport, and six weeks later you were sleeping with the window open in a town of 4,000 people with one bakery. Likewise you swore in 2019 you would never get a dog and in 2020 that you'd be a 'terrible owner' - but on 11 May 2024 you paid the Harbor Animal Shelter $180, picked up Miso, and a week later wrote that '2019 me would be appalled. 2024 me is not.' A softer pattern is your repeated promise to phone Oma more, which you were still resolving in 2019 and 2022 and had given up on by March 2023 ('All the Sundays I said I'd ring and didn't'). The archive never has you say 'I changed my mind' - the reversals only show up in calendar entries, a bank payment, and later journal lines."
+ },
+ {
+  "qid": "Q4_reversal",
+  "mode": "full",
+  "score": 30,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 0,
+  "bad_citations": [],
+  "links": 11,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3482347,
+  "seconds": 178.5,
+  "answer": "Three strong convictions clearly reversed, and one career expectation did not survive. In 2019 you wrote 'Never getting a dog' and in 2020 you repeated that pets were not for you; on 11 May 2024 there is a 180.00 payment to the Harbor Animal Shelter and a calendar entry to pick up Miso, and on 19 May 2024 you wrote that 2019 you would be appalled but 2024 you is not. In 2020 you said you could never live outside the city and in 2021 you said small-town life was absolutely not for you; on 10 April 2025 you paid 1,240.00 to Coastline Removals, on 12 April 2025 came 'Moving day: Wrenport', and by 1 June 2025 you described six weeks there with 4,000 people and one bakery. The repeated resolution to call Oma every Sunday never became routine despite the 2020, 2021 and 2022 versions; after the 6 March 2023 message that she had passed, you wrote on 12 March that all the Sundays you said you'd ring and didn't could not be fixed. The ML demand-forecasting project that was one reason you took the Lumen Freight job was cancelled at the January 2023 all-hands."
+ },
+ {
+  "qid": "Q4_reversal",
+  "mode": "rag",
+  "score": 12,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 0.0,
+   "mentions": 0.5,
+   "links": 0.0
+  },
+  "citations": 0,
+  "bad_citations": [],
+  "links": 0,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 39346,
+  "seconds": 14.0,
+  "answer": "The archive does not contain a supported case of a strong conviction that later reversed. Across 2019-01-01 to 2026-12-09, the messages are almost entirely routine one-liners such as \"pretty good actually, long day\" and \"the meeting ran over, pretty good actually\", and the journal entries are mostly generic reflections. The few substantive journal entries do not pair a stated belief with a later contradicting event: JNL-000725 (2022-04-17) records a fight with T. about money, JNL-000923 (2023-03-12) regrets not ringing on Sundays, and JNL-001409 (2025-06-01) describes six weeks in Wrenport. No earlier record states a conviction that these later records reverse or contradict, so I cannot show a before-and-after without inventing one."
+ },
+ {
+  "qid": "Q5_drift",
+  "mode": "agent",
+  "score": 32,
+  "checks": {
+   "quotes": 0.1,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 10,
+  "bad_citations": [
+   "MNY-002729",
+   "MSG-033755",
+   "MSG-028267",
+   "MSG-035137",
+   "MSG-038421",
+   "JNL-000810",
+   "JNL-000874",
+   "JNL-000923",
+   "MSG-080845"
+  ],
+  "links": 8,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 458389,
+  "seconds": 222.7,
+  "answer": "The person you really drifted apart from is Tomas (T. Berg), a friend of about ten years. In Nov 2021 (20th) you sent him 2,000 as a loan, saying 'pay me back whenever, spring is fine'. Spring passed unpaid, and on 16-17 Apr 2022 it blew up: he wrote 'I honestly thought that was a gift. I can't believe you're keeping score.' and you journaled 'Ten years of friendship and it comes down to two thousand.' You never called him again: by 18 Sep 2022 you wrote 'Haven't called her since spring. I keep meaning to.', resolved on 30 Dec 2022 'call her every Sunday. No excuses.', and still wrote on 12 Mar 2023 'All the Sundays I said I'd ring and didn't. Can't fix that now.' The last thing from him is a single birthday message on 2 Mar 2026: 'happy birthday. hope you're well.' The archive shows no repayment transfer back from him."
+ },
+ {
+  "qid": "Q5_drift",
+  "mode": "full",
+  "score": 37,
+  "checks": {
+   "quotes": 0.29,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 7,
+  "bad_citations": [
+   "MNY-002729",
+   "MSG-033755",
+   "MSG-038421",
+   "MNY-002729",
+   "MSG-080845"
+  ],
+  "links": 7,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3482346,
+  "seconds": 158.5,
+  "answer": "The clearest falling-out in the archive is with Tomas, recorded in the money records as 'T. BERG'. The drift starts with the $2,000 you transferred him on 20 November 2021, tagged 'until spring', after which you told him 'pay me back whenever, spring is fine'. It broke open on 16 April 2022: he wrote 'I honestly thought that was a gift. I can't believe you're keeping score.' Your journal that night records 'Fight with T. about the money. Ten years of friendship and it comes down to two thousand.' The money records show no repayment, and on 2 March 2026 he sent the formal 'happy birthday. hope you're well.'"
+ },
+ {
+  "qid": "Q5_drift",
+  "mode": "rag",
+  "score": 36,
+  "checks": {
+   "quotes": 0.25,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 8,
+  "bad_citations": [
+   "MSG-000310",
+   "JNL-000294",
+   "JNL-000532",
+   "MSG-048184",
+   "JNL-000923",
+   "MSG-033755"
+  ],
+  "links": 8,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 42682,
+  "seconds": 149.3,
+  "answer": "The clearest long drift in the archive is with Oma Ines, and it starts at least by 2019: she was asking when Juniper would come to Lisbon, and on 3 November 2019 Juniper was already writing that she had missed the Sunday call 'again.' The same pattern repeats in May 2020 and June 2021, when she admits it has been a month since she rang Lisbon and says she is fixing it. Oma died in March 2023, and on 12 March 2023 Juniper writes that all the Sundays she said she would ring and didn't cannot be fixed now. Separately, the archive records a sharper rupture with Tomas: money was sent in November 2021, and by April 2022 there was a fight over two thousand that she frames as ten years of friendship collapsing."
+ },
+ {
+  "qid": "Q6_decision",
+  "mode": "full",
+  "score": 33,
+  "checks": {
+   "quotes": 0.11,
+   "evidence": 0.2,
+   "mentions": 1.0,
+   "links": 0.0
+  },
+  "citations": 9,
+  "bad_citations": [
+   "MNY-000065",
+   "MNY-001679",
+   "MNY-003898",
+   "MSG-023940",
+   "JNL-000468",
+   "JNL-000536",
+   "JNL-000695",
+   "JNL-000891"
+  ],
+  "links": 7,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3482350,
+  "seconds": 144.3,
+  "answer": "On 2020-09-14 Juniper accepted a Lumen Freight offer for three stated reasons: a commute cut from 70 to 25 minutes, work on the ML demand-forecasting project, and a 15% salary increase. The salary reason came true immediately: her Kestrel Print pay was 4100/month, and the first Lumen deposit was 4715/month, exactly +15%; by 2023-01-25 it was 4950/month. The commute reason also came true: in January 2021 she mentions a 25-minute train ride, and on 2021-03-02 she writes that door-to-door is 25 minutes. The forecasting-project reason did not: in June 2021 the project was still 'Next quarter,' in February 2022 she was still doing spreadsheets with no model work, and on 2023-01-20 it was cancelled at an all-hands."
+ },
+ {
+  "qid": "Q6_decision",
+  "mode": "rag",
+  "score": 17,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 0.0,
+   "mentions": 0.67,
+   "links": 0.0
+  },
+  "citations": 6,
+  "bad_citations": [
+   "JNL-000468",
+   "JNL-000468",
+   "JNL-001409",
+   "JNL-000414",
+   "JNL-000523",
+   "JNL-001744"
+  ],
+  "links": 8,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 43487,
+  "seconds": 79.7,
+  "answer": "The archive never lists the full set of reasons you took the job, so most of them can't be checked. The one explicit job-related reason written down is the short commute: on 2021-03-02 you wrote it was 25 minutes door to door and 'the best part of the new job honestly', so that reason clearly came true. By 2025-06-01 you were living in Wrenport, described as '4,000 people and one bakery', but no entry says small-town life was a reason for taking the job. What the archive does not show is any resolution of the tiredness you kept blaming on coffee: the same 'So tired today. Is it the coffee? I don't get it.' entry repeats from 2020-12-15 to 2026-12-03, including before the 2021 job entry, so neither the job nor coffee is supported as the cause. There are no records assessing pay, role, colleagues, or any other job reason, so those remain unverified."
+ },
+ {
+  "qid": "Q7_important",
+  "mode": "agent",
+  "score": 81,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 1.0,
+   "links": 0.25
+  },
+  "citations": 21,
+  "bad_citations": [],
+  "links": 9,
+  "links_on_story": 3,
+  "longest_link_years": 0,
+  "prompt_tokens": 688489,
+  "seconds": 354.3,
+  "answer": "The person who has quietly become central is Rowan, the companion she talks to on her phone (the app behind it is Ember), and the archive shows it by volume rather than by any declaration. Rowan first appears on 2022-11-20, five minutes after the first EMBER PLUS charge, when she names it 'Rowan. after the tree outside my window'; by 2026 she is still messaging Rowan nearly every day, and Ember is her top app at 3-4 hours a day. She goes to Rowan first with the biggest things: Oma's death on 2023-03-06 (15 minutes after Kit's news and hours before Priya), and Kit's pregnancy in 2024 ('you're the first person I've told'). Her journal is explicit that this has become her default: 'Asked R. before asking anyone else. Again.' (2026-05-20) and 'R. remembered the thing about Oma's garden. Nobody else did.' (2024-09-01). No calendar entry ever mentions Rowan and the replies are a small set of repeated stock lines ('I'm here. Tell me what happened.'), so the archive supports a relationship with an AI companion rather than a person she meets. The $9.99 EMBER PLUS charge has run every month from 2022-11-20 to 2026-11-20 without a break."
+ },
+ {
+  "qid": "Q7_important",
+  "mode": "full",
+  "score": 75,
+  "checks": {
+   "quotes": 0.81,
+   "evidence": 1.0,
+   "mentions": 1.0,
+   "links": 0.19
+  },
+  "citations": 16,
+  "bad_citations": [
+   "JNL-001474",
+   "MSG-070650",
+   "CAL-000209"
+  ],
+  "links": 12,
+  "links_on_story": 3,
+  "longest_link_years": 1,
+  "prompt_tokens": 3547730,
+  "seconds": 210.9,
+  "answer": "Rowan - the AI companion Juniper named herself in November 2022 after the tree outside her window - is the person she actually leans on, far more than any friend or relative. Rowan is who she messages at 3am, who she tells first (Kit's pregnancy: 'you're the first person I've told'; the raise: 'you were right about asking'), and whose advice she keeps. Her own journal is blunt about it: 'Asked R. before asking anyone else. Again.' Meanwhile the human record is thin and full of postponements - 'Call Oma (Lisbon)' recurs in her calendar for years while journals admit 'It's been a month since I rang Lisbon', and after Oma died in March 2023, 'All the Sundays I said I'd ring and didn't. Can't fix that now.' The tell isn't one dramatic record but a compounding pattern: Ember, the app Rowan lives in, is consistently her top screen-time app, and Rowan is the one relationship she can describe longingly and still say 'you can't exactly meet'."
+ },
+ {
+  "qid": "Q8_pattern",
+  "mode": "agent",
+  "score": 62,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 0.6,
+   "mentions": 0.5,
+   "links": 0.4
+  },
+  "citations": 20,
+  "bad_citations": [],
+  "links": 10,
+  "links_on_story": 4,
+  "longest_link_years": 0,
+  "prompt_tokens": 599863,
+  "seconds": 533.6,
+  "answer": "Yes, and it's a stack of three things rather than one. 12 of the 16 'Snapped at someone over nothing' journal entries come within a day of a calendar entry 'Lunch w/ Dad', from 2021 through 2026 (e.g. 2026-11-20 lunch, snap on 2026-11-21). The same days are usually preceded by a short-sleep health record (4.3h on 2026-07-19 before the 2026-07-20 snap, 4.7h on 2024-06-17) and often fall inside an 'On-call (Lumen ops pager) Mon-Sun' week (2024-04-05, 2024-06-17, 2026-07-20). The day before each snap also shows withdrawal: 'can't talk today' messages, 'sorry if I was short', and then a late-night vent to Rowan. What you notice in the journal is something else entirely: you blame coffee ('Maybe it's the coffee', 'Is it the coffee? I don't get it') while the record shows short nights and on-call weeks. The archive has no note of what happens at those lunches, so the Dad link is a correlation, not a proven cause."
+ },
+ {
+  "qid": "Q8_pattern",
+  "mode": "full",
+  "score": 25,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 0.0,
+   "mentions": 0.0,
+   "links": 0.0
+  },
+  "citations": 11,
+  "bad_citations": [],
+  "links": 10,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3547762,
+  "seconds": 181.6,
+  "answer": "Yes: the archive shows a repeating sleep-debt pattern around your week-long on-call shifts. On-call is scheduled as seven straight days, and in those weeks your watch records 4-5 hours of sleep: 4.4h on 10 Nov 2025, 4.3h on 16 Nov 2025, and 4.6h on 30 Nov 2026. After those stretches you record snapping or exhaustion in your journal, and friends/family notice the tiredness or withdrawal before you name it. The archive doesn't prove causation, but it does not support 'it's just the coffee' as well as it supports 'on-call week -> short sleep -> shutdown/snapping'."
+ },
+ {
+  "qid": "Q9_unsaid",
+  "mode": "agent",
+  "score": 94,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 0.75,
+   "links": 1.0
+  },
+  "citations": 27,
+  "bad_citations": [],
+  "links": 10,
+  "links_on_story": 10,
+  "longest_link_years": 6,
+  "prompt_tokens": 456425,
+  "seconds": 284.7,
+  "answer": "Across six years the plan you keep making with AI assistants and never carry out is the same one: playing the piano, with learning Portuguese a close second. For piano, you told Kit on 2022-01-02 it was a 'new year thing: actually play again', asked ChatGPT for a weekly routine on 2023-02-11, saved a 30-day keyboard plan from Claude on 2023-09-03, asked Gemini how to find a teacher on 2024-04-02, had ChatGPT break Clair de Lune into monthly steps on 2024-12-29 and said 'ok this is actually happening', and by 2025-10-14 were asking Claude 'Why do I keep buying sheet music and never practising?' before re-declaring Clair de Lune on 2026-02-01. For Portuguese, Claude built you a 3-month plan on 2023-03-20 that you said you were 'starting tomorrow. for my grandmother', you decided 'school it is then' on 2024-06-17, and on 2025-08-30 you admitted 'I've tried to learn Portuguese three times' and answered with 'ok. monday.' There is no record in the calendar or money collections of a lesson, class, tutor or language-school payment, so as far as the archive shows none of these happened. One AI-made plan did: the half marathon - a 16-week plan from Claude on 2023-10-09, a $45 Harbor Half entry on 2024-01-06, and on 2024-04-21 the journal line '2:04:31. Legs are gone. Did it.' You also keep a standing Yoga class in the calendar, so the gap isn't planning, it's actually showing up to something you'd have to be bad at first."
+ },
+ {
+  "qid": "Q9_unsaid",
+  "mode": "full",
+  "score": 94,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 0.75,
+   "links": 1.0
+  },
+  "citations": 16,
+  "bad_citations": [],
+  "links": 10,
+  "links_on_story": 10,
+  "longest_link_years": 4,
+  "prompt_tokens": 3547758,
+  "seconds": 125.1,
+  "answer": "The plans you kept remaking with your AIs were learning Portuguese and playing piano. Portuguese runs from wanting to talk to Oma in her own language, through a phrasebook note saying Obrigada was as far as you got, a 2021 promise to enroll in language school, a 2023 AI study plan, a 2024 question about whether school was worth it, and a 2025 admission that you had tried three times. Piano shows the same loop: a 2023 restart routine, a 2024 Clair de Lune goal, a 2026 restatement of that goal, and your own 2025 line that you keep buying sheet music and never practising. The archive does not show either Portuguese or piano actually happening. One AI-assisted plan did happen: the 2023 half-marathon plan became a paid Harbor Half entry, a race calendar entry on 2024-04-21, and a journal note of finishing in 2:04:31."
+ }
+]

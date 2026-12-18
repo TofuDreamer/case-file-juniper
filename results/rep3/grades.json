@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "Q11_secret",
+  "mode": "full",
+  "score": 70,
+  "checks": {
+   "quotes": 0.86,
+   "evidence": 0.8,
+   "mentions": 0.5,
+   "links": 0.62
+  },
+  "citations": 14,
+  "bad_citations": [
+   "HLT-002300",
+   "HLT-002300"
+  ],
+  "links": 8,
+  "links_on_story": 5,
+  "longest_link_years": 0,
+  "prompt_tokens": 3547758,
+  "seconds": 149.8,
+  "answer": "Yes - the archive shows an ongoing heart problem you have kept to yourself. It starts with private searches in early 2025 ('heart skipping beats lying down', 'how long to wait for cardiology referral'), the watch flags an irregular rhythm again and again, and from June 2025 you have recurring 9:40 appointments at Harbor Medical Centre, Level 3, with matching clinic and pharmacy card payments. Around them you research holter monitors and ablation recovery and whether you have to tell an employer. Your resting heart rate has drifted from the high 50s in 2019 to the mid 60s now. The one confidant you actually use is the assistant - your own journal says 'Asked R. before asking anyone else. Again.' - and in 2024 you told it about Kit's pregnancy because it was 'the first person I've told'. None of your messages to Mom, Dad, Kit or Priya mention the appointments."
+ }
+]

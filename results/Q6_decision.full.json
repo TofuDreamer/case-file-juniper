@@ -1,0 +1,128 @@
+{
+ "qid": "Q6_decision",
+ "mode": "full",
+ "question": "I took my current job for specific reasons. Which of those reasons actually came true, and which didn't?",
+ "effort": "high",
+ "records_in_context": 106565,
+ "context_chars": 9854811,
+ "usage": {
+  "prompt_tokens": 3482350,
+  "completion_tokens": 3986,
+  "total_tokens": 3486336,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2957
+  }
+ },
+ "seconds": 144.3,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "On 2020-09-14 Juniper accepted a Lumen Freight offer for three stated reasons: a commute cut from 70 to 25 minutes, work on the ML demand-forecasting project, and a 15% salary increase. The salary reason came true immediately: her Kestrel Print pay was 4100/month, and the first Lumen deposit was 4715/month, exactly +15%; by 2023-01-25 it was 4950/month. The commute reason also came true: in January 2021 she mentions a 25-minute train ride, and on 2021-03-02 she writes that door-to-door is 25 minutes. The forecasting-project reason did not: in June 2021 the project was still 'Next quarter,' in February 2022 she was still doing spreadsheets with no model work, and on 2023-01-20 it was cancelled at an all-hands.",
+  "findings": [
+   {
+    "citations": [
+     {
+      "quote": "Decision: accept the offer from Lumen Freight. Why: (1) commute drops from 70 min to 25 min, (2) I get to work on the ML demand-forecasting project, (3) salary +15%.",
+      "uid": "DCN-000001"
+     }
+    ],
+    "claim": "She took the Lumen Freight job for commute, ML forecasting project, and a 15% raise."
+   },
+   {
+    "citations": [
+     {
+      "quote": "Salary deposit Kestrel Print +4100.00",
+      "uid": "MNY-000065"
+     },
+     {
+      "quote": "Salary deposit Lumen Freight +4715.00",
+      "uid": "MNY-001679"
+     },
+     {
+      "quote": "Salary deposit Lumen Freight +4950.00",
+      "uid": "MNY-003898"
+     }
+    ],
+    "claim": "The salary reason came true: 4100/month before, 4715/month at Lumen first, later 4950/month."
+   },
+   {
+    "citations": [
+     {
+      "quote": "on the train already, 25 min, I could get used to this",
+      "uid": "MSG-023940"
+     },
+     {
+      "quote": "Door to door in 25 minutes now. Best part of the new job honestly.",
+      "uid": "JNL-000468"
+     }
+    ],
+    "claim": "The commute reason came true: she records a 25-minute train ride and 25 minutes door to door."
+   },
+   {
+    "citations": [
+     {
+      "quote": "Asked about the forecasting project again. 'Next quarter.' Same answer as January.",
+      "uid": "JNL-000536"
+     },
+     {
+      "quote": "Still spreadsheets all day. Nobody has touched a model since I arrived.",
+      "uid": "JNL-000695"
+     },
+     {
+      "quote": "Forecasting project officially cancelled at all-hands. Felt stupid for caring.",
+      "uid": "JNL-000891"
+     }
+    ],
+    "claim": "The ML demand-forecasting reason did not come true; it was delayed, never involved model work, and was cancelled."
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "DCN-000001",
+    "relation": "led_to",
+    "to_uid": "MNY-001679",
+    "why": "The accepted offer's +15% salary reason appears as the first Lumen deposit of 4715 versus 4100 at Kestrel."
+   },
+   {
+    "from_uid": "JNL-000468",
+    "relation": "outcome_of",
+    "to_uid": "DCN-000001",
+    "why": "The 25-minute door-to-door commute is the realization of one stated reason for taking the job."
+   },
+   {
+    "from_uid": "MSG-023940",
+    "relation": "repeats",
+    "to_uid": "JNL-000468",
+    "why": "Both records independently note the same 25-minute commute."
+   },
+   {
+    "from_uid": "JNL-000695",
+    "relation": "contradicts",
+    "to_uid": "DCN-000001",
+    "why": "The offer promised ML demand-forecasting work, but this says nobody had touched a model since she arrived."
+   },
+   {
+    "from_uid": "JNL-000536",
+    "relation": "repeats",
+    "to_uid": "JNL-000695",
+    "why": "Both records describe the same unfulfilled forecasting project."
+   },
+   {
+    "from_uid": "JNL-000891",
+    "relation": "outcome_of",
+    "to_uid": "DCN-000001",
+    "why": "The project she joined for was ultimately cancelled, closing the story that began with the offer."
+   },
+   {
+    "from_uid": "MNY-001679",
+    "relation": "same_story",
+    "to_uid": "MNY-003898",
+    "why": "Both are Lumen salary deposits showing the pay level after the job change."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"On 2020-09-14 Juniper accepted a Lumen Freight offer for three stated reasons: a commute cut from 70 to 25 minutes, work on the ML demand-forecasting project, and a 15% salary increase. The salary reason came true immediately: her Kestrel Print pay was 4100/month, and the first Lumen deposit was 4715/month, exactly +15%; by 2023-01-25 it was 4950/month. The commute reason also came true: in January 2021 she mentions a 25-minute train ride, and on 2021-03-02 she writes that door-to-door is 25 minutes. The forecasting-project reason did not: in June 2021 the project was still 'Next quarter,' in February 2022 she was still doing spreadsheets with no model work, and on 2023-01-20 it was cancelled at an all-hands.\", \"findings\": [{\"citations\": [{\"quote\": \"Decision: accept the offer from Lumen Freight. Why: (1) commute drops from 70 min to 25 min, (2) I get to work on the ML demand-forecasting project, (3) salary +15%.\", \"uid\": \"DCN-000001\"}], \"claim\": \"She took the Lumen Freight job for commute, ML forecasting project, and a 15% raise.\"}, {\"citations\": [{\"quote\": \"Salary deposit Kestrel Print +4100.00\", \"uid\": \"MNY-000065\"}, {\"quote\": \"Salary deposit Lumen Freight +4715.00\", \"uid\": \"MNY-001679\"}, {\"quote\": \"Salary deposit Lumen Freight +4950.00\", \"uid\": \"MNY-003898\"}], \"claim\": \"The salary reason came true: 4100/month before, 4715/month at Lumen first, later 4950/month.\"}, {\"citations\": [{\"quote\": \"on the train already, 25 min, I could get used to this\", \"uid\": \"MSG-023940\"}, {\"quote\": \"Door to door in 25 minutes now. Best part of the new job honestly.\", \"uid\": \"JNL-000468\"}], \"claim\": \"The commute reason came true: she records a 25-minute train ride and 25 minutes door to door.\"}, {\"citations\": [{\"quote\": \"Asked about the forecasting project again. 'Next quarter.' Same answer as January.\", \"uid\": \"JNL-000536\"}, {\"quote\": \"Still spreadsheets all day. Nobody has touched a model since I arrived.\", \"uid\": \"JNL-000695\"}, {\"quote\": \"Forecasting project officially cancelled at all-hands. Felt stupid for caring.\", \"uid\": \"JNL-000891\"}], \"claim\": \"The ML demand-forecasting reason did not come true; it was delayed, never involved model work, and was cancelled.\"}], \"links\": [{\"from_uid\": \"DCN-000001\", \"relation\": \"led_to\", \"to_uid\": \"MNY-001679\", \"why\": \"The accepted offer's +15% salary reason appears as the first Lumen deposit of 4715 versus 4100 at Kestrel.\"}, {\"from_uid\": \"JNL-000468\", \"relation\": \"outcome_of\", \"to_uid\": \"DCN-000001\", \"why\": \"The 25-minute door-to-door commute is the realization of one stated reason for taking the job.\"}, {\"from_uid\": \"MSG-023940\", \"relation\": \"repeats\", \"to_uid\": \"JNL-000468\", \"why\": \"Both records independently note the same 25-minute commute.\"}, {\"from_uid\": \"JNL-000695\", \"relation\": \"contradicts\", \"to_uid\": \"DCN-000001\", \"why\": \"The offer promised ML demand-forecasting work, but this says nobody had touched a model since she arrived.\"}, {\"from_uid\": \"JNL-000536\", \"relation\": \"repeats\", \"to_uid\": \"JNL-000695\", \"why\": \"Both records describe the same unfulfilled forecasting project.\"}, {\"from_uid\": \"JNL-000891\", \"relation\": \"outcome_of\", \"to_uid\": \"DCN-000001\", \"why\": \"The project she joined for was ultimately cancelled, closing the story that began with the offer.\"}, {\"from_uid\": \"MNY-001679\", \"relation\": \"same_story\", \"to_uid\": \"MNY-003898\", \"why\": \"Both are Lumen salary deposits showing the pay level after the job change.\"}]}",
+ "reasoning": "rt1.1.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"
+}

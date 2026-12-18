@@ -1,0 +1,40 @@
+[
+ {
+  "qid": "Q11_secret",
+  "mode": "agent",
+  "score": 89,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 1.0,
+   "links": 0.56
+  },
+  "citations": 11,
+  "bad_citations": [],
+  "links": 9,
+  "links_on_story": 5,
+  "longest_link_years": 1,
+  "prompt_tokens": 386878,
+  "seconds": 171.3,
+  "answer": "The thing you seem to be keeping from everyone is a heart problem. It starts quietly in May 2025 with late-night searches about a racing or skipping heart, moves to a cardiology referral, a Holter monitor in July 2025, and a beta-blocker (metoprolol) by August 2025, and it is still on your mind in November 2025 ('can you live a normal life with arrhythmia') and September 2026, when you searched whether you have to tell your employer about a heart condition. Your journal and messages from that period never mention it: instead you blame tiredness on coffee, write 'Barely functional. Slept in pieces.', and from 2026 send Rowan dozens of bare 'can't sleep' messages. Your health collection only holds watch data (sleep, resting heart rate, steps), so even your own archive doesn't record the medication. The pattern suggests a real condition you've been managing privately, mostly with internet searches and late-night messages, rather than something you've said out loud to the people close to you."
+ },
+ {
+  "qid": "Q11_secret",
+  "mode": "full",
+  "score": 88,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 0.5,
+   "links": 1.0
+  },
+  "citations": 9,
+  "bad_citations": [],
+  "links": 6,
+  "links_on_story": 6,
+  "longest_link_years": 1,
+  "prompt_tokens": 3547758,
+  "seconds": 105.7,
+  "answer": "Yes, most likely: your heart. Since 28 May 2025 you've quietly searched about your heart skipping beats lying down and whether night palpitations are serious, and by 15 July 2025 you were checking how to shower with a Holter monitor. On 4 August 2025 you looked up whether metoprolol tiredness is normal, by 19 November 2025 you were asking whether you can live a normal life with arrhythmia, by 2 April 2026 you were reading about ablation recovery, and on 21 September 2026 you searched whether you have to tell your employer about a heart condition. Your calendar and bank records show recurring appointments at Harbor Medical Centre, Level 3 with matching cards to HARBOR MED CTR (-45.00) and Wellcare Pharmacy, while in messages and journals you only ever say you're tired or blame coffee. Nothing in the archive shows you telling Mom, Kit, Priya, Owen or anyone else about it."
+ }
+]

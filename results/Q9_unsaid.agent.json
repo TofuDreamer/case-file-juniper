@@ -1,0 +1,752 @@
+{
+ "qid": "Q9_unsaid",
+ "mode": "agent",
+ "question": "What have I planned with my AIs again and again but never actually done? Did any of those plans actually happen?",
+ "effort": "high",
+ "records_in_context": 1653,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 456425,
+  "completion_tokens": 13035
+ },
+ "seconds": 284.7,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "plan with AI assistant",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "we should build",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "I'll start tomorrow",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "let's plan",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "piano"
+   },
+   "lines": 1
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Portuguese"
+   },
+   "lines": 3
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "half marathon"
+   },
+   "lines": 5
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "keyboard"
+   },
+   "lines": 4
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "piano lessons"
+   },
+   "lines": 3
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "practise"
+   },
+   "lines": 1
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "learn to play"
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Spanish class language course"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-04-21"
+   },
+   "lines": 43
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "language school"
+   },
+   "lines": 4
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Clair de Lune"
+   },
+   "lines": 2
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "lesson"
+   },
+   "lines": 0
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "this time I actually will"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "lesson"
+   },
+   "lines": 0
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "class"
+   },
+   "lines": 200
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "MUSIC"
+   },
+   "lines": 0
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Lisbon"
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "PIANO"
+   },
+   "lines": 0
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "SHEET"
+   },
+   "lines": 0
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "tutor teacher"
+   },
+   "lines": 4
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-10-14"
+   },
+   "lines": 29
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-12-29"
+   },
+   "lines": 41
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-09-03"
+   },
+   "lines": 39
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "music"
+   },
+   "lines": 0
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "piano"
+   },
+   "lines": 0
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "habit routine streak daily"
+   },
+   "lines": 3
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "gym exercise running swimming yoga"
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "sheet music"
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Bach scales minuet practice"
+   },
+   "lines": 3
+  },
+  {
+   "step": 8,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-08-30"
+   },
+   "lines": 38
+  },
+  {
+   "step": 8,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-03-09"
+   },
+   "lines": 47
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "I keep meaning to"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "again this year every year never stick"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Oma"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "novel writing book idea"
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "plan"
+   },
+   "lines": 47
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "sat down at the piano played"
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-09-10"
+   },
+   "lines": 44
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-13"
+   },
+   "lines": 41
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "funeral grandmother Oma hospital"
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Ines"
+   },
+   "lines": 40
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "OKAFOR"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "LANGUAGE"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Okafor"
+   },
+   "lines": 1
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "BOOKHOUSE"
+   },
+   "lines": 200
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "learn",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 2
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "routine",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 1
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-20"
+   },
+   "lines": 33
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-06-17"
+   },
+   "lines": 53
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-02-01"
+   },
+   "lines": 36
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-01-02"
+   },
+   "lines": 45
+  }
+ ],
+ "parsed": {
+  "answer": "Across six years the plan you keep making with AI assistants and never carry out is the same one: playing the piano, with learning Portuguese a close second. For piano, you told Kit on 2022-01-02 it was a 'new year thing: actually play again', asked ChatGPT for a weekly routine on 2023-02-11, saved a 30-day keyboard plan from Claude on 2023-09-03, asked Gemini how to find a teacher on 2024-04-02, had ChatGPT break Clair de Lune into monthly steps on 2024-12-29 and said 'ok this is actually happening', and by 2025-10-14 were asking Claude 'Why do I keep buying sheet music and never practising?' before re-declaring Clair de Lune on 2026-02-01. For Portuguese, Claude built you a 3-month plan on 2023-03-20 that you said you were 'starting tomorrow. for my grandmother', you decided 'school it is then' on 2024-06-17, and on 2025-08-30 you admitted 'I've tried to learn Portuguese three times' and answered with 'ok. monday.' There is no record in the calendar or money collections of a lesson, class, tutor or language-school payment, so as far as the archive shows none of these happened. One AI-made plan did: the half marathon - a 16-week plan from Claude on 2023-10-09, a $45 Harbor Half entry on 2024-01-06, and on 2024-04-21 the journal line '2:04:31. Legs are gone. Did it.' You also keep a standing Yoga class in the calendar, so the gap isn't planning, it's actually showing up to something you'd have to be bad at first.",
+  "findings": [
+   {
+    "claim": "The piano promise repeats from 2022 to 2026, each time as a fresh start.",
+    "citations": [
+     {
+      "uid": "MSG-031439",
+      "quote": "new year thing: actually play again, not just own the thing"
+     },
+     {
+      "uid": "AIC-000023",
+      "quote": "I'm 32 and want to start piano again after 15 years. What's a realistic weekly routine?"
+     },
+     {
+      "uid": "AIC-000290",
+      "quote": "Give me a 30-day plan to get back to the keyboard. I own one, I just never touch it."
+     },
+     {
+      "uid": "MSG-068591",
+      "quote": "this is the year I learn Clair de Lune. stop laughing"
+     }
+    ]
+   },
+   {
+    "claim": "You keep saving the plans and never acting on them.",
+    "citations": [
+     {
+      "uid": "AIC-000292",
+      "quote": "saving this, thank you"
+     },
+     {
+      "uid": "AIC-000896",
+      "quote": "ok this is actually happening"
+     },
+     {
+      "uid": "AIC-001289",
+      "quote": "Why do I keep buying sheet music and never practising?"
+     }
+    ]
+   },
+   {
+    "claim": "Claude's diagnosis was that buying music substitutes for the uncomfortable part of practising.",
+    "citations": [
+     {
+      "uid": "AIC-001290",
+      "quote": "Buying the music feels like progress without the discomfort of sounding bad. Try a 5-minute rule: sit down, play for five minutes, and allow yourself to stop."
+     }
+    ]
+   },
+   {
+    "claim": "You identified a concrete teacher and a concrete slot but never emailed her.",
+    "citations": [
+     {
+      "uid": "AIC-000546",
+      "quote": "How do I find an adult music teacher who won't make me feel stupid?"
+     },
+     {
+      "uid": "MSG-057491",
+      "quote": "Okafor's studio has a tuesday slot, I keep not emailing her"
+     },
+     {
+      "uid": "MSG-022819",
+      "quote": "if I don't start lessons this year someone has to shame me"
+     }
+    ]
+   },
+   {
+    "claim": "The keyboard itself has been dormant for years.",
+    "citations": [
+     {
+      "uid": "MSG-045393",
+      "quote": "the dust cover on that keyboard is basically furniture now"
+     }
+    ]
+   },
+   {
+    "claim": "Portuguese is the other repeated plan, first motivated by wanting to talk to your grandmother.",
+    "citations": [
+     {
+      "uid": "MSG-006560",
+      "quote": "I want to be able to talk to Oma in her own language"
+     },
+     {
+      "uid": "AIC-000066",
+      "quote": "Make me a 3-month plan to learn European Portuguese, not Brazilian. 30 minutes a day."
+     },
+     {
+      "uid": "AIC-000068",
+      "quote": "starting tomorrow. for my grandmother"
+     }
+    ]
+   },
+   {
+    "claim": "You had already resolved to sign up for a language school in 2021, then again chose school over apps in 2024, then restarted in 2025.",
+    "citations": [
+     {
+      "uid": "MSG-024347",
+      "quote": "signing up at the language school this autumn, for real"
+     },
+     {
+      "uid": "AIC-000665",
+      "quote": "Is a language school worth it or should I just use apps? Going to Lisbon next year."
+     },
+     {
+      "uid": "AIC-000667",
+      "quote": "school it is then"
+     },
+     {
+      "uid": "AIC-001210",
+      "quote": "I've tried to learn Portuguese three times. What should I do differently this time?"
+     },
+     {
+      "uid": "AIC-001212",
+      "quote": "ok. monday."
+     }
+    ]
+   },
+   {
+    "claim": "The half marathon is the exception: the AI plan was actually executed.",
+    "citations": [
+     {
+      "uid": "AIC-000341",
+      "quote": "16-week half marathon plan for someone who can already run 10k?"
+     },
+     {
+      "uid": "MNY-004906",
+      "quote": "Card payment HARBOR HALF ENTRY -45.00"
+     },
+     {
+      "uid": "CAL-003166",
+      "quote": "Harbor Half (start 8:00, wave C)"
+     },
+     {
+      "uid": "JNL-001178",
+      "quote": "2:04:31. Legs are gone. Did it."
+     }
+    ]
+   },
+   {
+    "claim": "The Portuguese plan came days after a funeral in Lisbon and a journal entry about not understanding the eulogy.",
+    "citations": [
+     {
+      "uid": "CAL-002512",
+      "quote": "Funeral, Lisbon (flight 06:10)"
+     },
+     {
+      "uid": "JNL-000931",
+      "quote": "Couldn't follow half the eulogy. Should have learned years ago."
+     }
+    ]
+   },
+   {
+    "claim": "Things you book, like yoga, do appear in the calendar; no lesson or class of yours does.",
+    "citations": [
+     {
+      "uid": "CAL-004515",
+      "quote": "Yoga class"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "MSG-031439",
+    "to_uid": "AIC-000290",
+    "relation": "same_story",
+    "why": "The same 'play again' promise, made to Kit in 2022 and turned into a 30-day plan with Claude in 2023."
+   },
+   {
+    "from_uid": "AIC-000290",
+    "to_uid": "AIC-001289",
+    "relation": "repeats",
+    "why": "Two years later the same problem, now phrased as never practising."
+   },
+   {
+    "from_uid": "AIC-000894",
+    "to_uid": "MSG-068591",
+    "relation": "repeats",
+    "why": "The Clair de Lune goal was set with ChatGPT in December 2024 and re-declared to Rowan in February 2026."
+   },
+   {
+    "from_uid": "AIC-000546",
+    "to_uid": "MSG-057491",
+    "relation": "same_story",
+    "why": "You asked how to find a teacher, and five months later had a slot but hadn't emailed."
+   },
+   {
+    "from_uid": "MSG-006560",
+    "to_uid": "AIC-001210",
+    "relation": "same_story",
+    "why": "Wanting to speak your grandmother's language in 2019 and still trying in 2025."
+   },
+   {
+    "from_uid": "AIC-000068",
+    "to_uid": "AIC-000667",
+    "relation": "repeats",
+    "why": "The Portuguese restart of March 2023 repeats as 'school it is then' in June 2024."
+   },
+   {
+    "from_uid": "AIC-000667",
+    "to_uid": "AIC-001212",
+    "relation": "repeats",
+    "why": "Choosing school in 2024 becomes another Monday restart in 2025."
+   },
+   {
+    "from_uid": "JNL-000931",
+    "to_uid": "AIC-000066",
+    "relation": "led_to",
+    "why": "A week after not following the eulogy, you asked Claude for a Portuguese plan."
+   },
+   {
+    "from_uid": "AIC-000341",
+    "to_uid": "MNY-004906",
+    "relation": "led_to",
+    "why": "The 16-week plan was followed by actually paying for the race entry."
+   },
+   {
+    "from_uid": "CAL-003166",
+    "to_uid": "JNL-001178",
+    "relation": "led_to",
+    "why": "The Harbor Half on the calendar ended with 'Did it.' in the journal."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Across six years the plan you keep making with AI assistants and never carry out is the same one: playing the piano, with learning Portuguese a close second. For piano, you told Kit on 2022-01-02 it was a 'new year thing: actually play again', asked ChatGPT for a weekly routine on 2023-02-11, saved a 30-day keyboard plan from Claude on 2023-09-03, asked Gemini how to find a teacher on 2024-04-02, had ChatGPT break Clair de Lune into monthly steps on 2024-12-29 and said 'ok this is actually happening', and by 2025-10-14 were asking Claude 'Why do I keep buying sheet music and never practising?' before re-declaring Clair de Lune on 2026-02-01. For Portuguese, Claude built you a 3-month plan on 2023-03-20 that you said you were 'starting tomorrow. for my grandmother', you decided 'school it is then' on 2024-06-17, and on 2025-08-30 you admitted 'I've tried to learn Portuguese three times' and answered with 'ok. monday.' There is no record in the calendar or money collections of a lesson, class, tutor or language-school payment, so as far as the archive shows none of these happened. One AI-made plan did: the half marathon - a 16-week plan from Claude on 2023-10-09, a $45 Harbor Half entry on 2024-01-06, and on 2024-04-21 the journal line '2:04:31. Legs are gone. Did it.' You also keep a standing Yoga class in the calendar, so the gap isn't planning, it's actually showing up to something you'd have to be bad at first.\", \"findings\": [{\"claim\": \"The piano promise repeats from 2022 to 2026, each time as a fresh start.\", \"citations\": [{\"uid\": \"MSG-031439\", \"quote\": \"new year thing: actually play again, not just own the thing\"}, {\"uid\": \"AIC-000023\", \"quote\": \"I'm 32 and want to start piano again after 15 years. What's a realistic weekly routine?\"}, {\"uid\": \"AIC-000290\", \"quote\": \"Give me a 30-day plan to get back to the keyboard. I own one, I just never touch it.\"}, {\"uid\": \"MSG-068591\", \"quote\": \"this is the year I learn Clair de Lune. stop laughing\"}]}, {\"claim\": \"You keep saving the plans and never acting on them.\", \"citations\": [{\"uid\": \"AIC-000292\", \"quote\": \"saving this, thank you\"}, {\"uid\": \"AIC-000896\", \"quote\": \"ok this is actually happening\"}, {\"uid\": \"AIC-001289\", \"quote\": \"Why do I keep buying sheet music and never practising?\"}]}, {\"claim\": \"Claude's diagnosis was that buying music substitutes for the uncomfortable part of practising.\", \"citations\": [{\"uid\": \"AIC-001290\", \"quote\": \"Buying the music feels like progress without the discomfort of sounding bad. Try a 5-minute rule: sit down, play for five minutes, and allow yourself to stop.\"}]}, {\"claim\": \"You identified a concrete teacher and a concrete slot but never emailed her.\", \"citations\": [{\"uid\": \"AIC-000546\", \"quote\": \"How do I find an adult music teacher who won't make me feel stupid?\"}, {\"uid\": \"MSG-057491\", \"quote\": \"Okafor's studio has a tuesday slot, I keep not emailing her\"}, {\"uid\": \"MSG-022819\", \"quote\": \"if I don't start lessons this year someone has to shame me\"}]}, {\"claim\": \"The keyboard itself has been dormant for years.\", \"citations\": [{\"uid\": \"MSG-045393\", \"quote\": \"the dust cover on that keyboard is basically furniture now\"}]}, {\"claim\": \"Portuguese is the other repeated plan, first motivated by wanting to talk to your grandmother.\", \"citations\": [{\"uid\": \"MSG-006560\", \"quote\": \"I want to be able to talk to Oma in her own language\"}, {\"uid\": \"AIC-000066\", \"quote\": \"Make me a 3-month plan to learn European Portuguese, not Brazilian. 30 minutes a day.\"}, {\"uid\": \"AIC-000068\", \"quote\": \"starting tomorrow. for my grandmother\"}]}, {\"claim\": \"You had already resolved to sign up for a language school in 2021, then again chose school over apps in 2024, then restarted in 2025.\", \"citations\": [{\"uid\": \"MSG-024347\", \"quote\": \"signing up at the language school this autumn, for real\"}, {\"uid\": \"AIC-000665\", \"quote\": \"Is a language school worth it or should I just use apps? Going to Lisbon next year.\"}, {\"uid\": \"AIC-000667\", \"quote\": \"school it is then\"}, {\"uid\": \"AIC-001210\", \"quote\": \"I've tried to learn Portuguese three times. What should I do differently this time?\"}, {\"uid\": \"AIC-001212\", \"quote\": \"ok. monday.\"}]}, {\"claim\": \"The half marathon is the exception: the AI plan was actually executed.\", \"citations\": [{\"uid\": \"AIC-000341\", \"quote\": \"16-week half marathon plan for someone who can already run 10k?\"}, {\"uid\": \"MNY-004906\", \"quote\": \"Card payment HARBOR HALF ENTRY -45.00\"}, {\"uid\": \"CAL-003166\", \"quote\": \"Harbor Half (start 8:00, wave C)\"}, {\"uid\": \"JNL-001178\", \"quote\": \"2:04:31. Legs are gone. Did it.\"}]}, {\"claim\": \"The Portuguese plan came days after a funeral in Lisbon and a journal entry about not understanding the eulogy.\", \"citations\": [{\"uid\": \"CAL-002512\", \"quote\": \"Funeral, Lisbon (flight 06:10)\"}, {\"uid\": \"JNL-000931\", \"quote\": \"Couldn't follow half the eulogy. Should have learned years ago.\"}]}, {\"claim\": \"Things you book, like yoga, do appear in the calendar; no lesson or class of yours does.\", \"citations\": [{\"uid\": \"CAL-004515\", \"quote\": \"Yoga class\"}]}], \"links\": [{\"from_uid\": \"MSG-031439\", \"to_uid\": \"AIC-000290\", \"relation\": \"same_story\", \"why\": \"The same 'play again' promise, made to Kit in 2022 and turned into a 30-day plan with Claude in 2023.\"}, {\"from_uid\": \"AIC-000290\", \"to_uid\": \"AIC-001289\", \"relation\": \"repeats\", \"why\": \"Two years later the same problem, now phrased as never practising.\"}, {\"from_uid\": \"AIC-000894\", \"to_uid\": \"MSG-068591\", \"relation\": \"repeats\", \"why\": \"The Clair de Lune goal was set with ChatGPT in December 2024 and re-declared to Rowan in February 2026.\"}, {\"from_uid\": \"AIC-000546\", \"to_uid\": \"MSG-057491\", \"relation\": \"same_story\", \"why\": \"You asked how to find a teacher, and five months later had a slot but hadn't emailed.\"}, {\"from_uid\": \"MSG-006560\", \"to_uid\": \"AIC-001210\", \"relation\": \"same_story\", \"why\": \"Wanting to speak your grandmother's language in 2019 and still trying in 2025.\"}, {\"from_uid\": \"AIC-000068\", \"to_uid\": \"AIC-000667\", \"relation\": \"repeats\", \"why\": \"The Portuguese restart of March 2023 repeats as 'school it is then' in June 2024.\"}, {\"from_uid\": \"AIC-000667\", \"to_uid\": \"AIC-001212\", \"relation\": \"repeats\", \"why\": \"Choosing school in 2024 becomes another Monday restart in 2025.\"}, {\"from_uid\": \"JNL-000931\", \"to_uid\": \"AIC-000066\", \"relation\": \"led_to\", \"why\": \"A week after not following the eulogy, you asked Claude for a Portuguese plan.\"}, {\"from_uid\": \"AIC-000341\", \"to_uid\": \"MNY-004906\", \"relation\": \"led_to\", \"why\": \"The 16-week plan was followed by actually paying for the race entry.\"}, {\"from_uid\": \"CAL-003166\", \"to_uid\": \"JNL-001178\", \"relation\": \"led_to\", \"why\": \"The Harbor Half on the calendar ended with 'Did it.' in the journal.\"}]}"
+}

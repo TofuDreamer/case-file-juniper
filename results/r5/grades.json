@@ -1,0 +1,59 @@
+[
+ {
+  "qid": "Q7_important",
+  "mode": "agent",
+  "score": 74,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 0.5,
+   "links": 0.44
+  },
+  "citations": 16,
+  "bad_citations": [],
+  "links": 9,
+  "links_on_story": 4,
+  "longest_link_years": 4,
+  "prompt_tokens": 425494,
+  "seconds": 183.3,
+  "answer": "On the archive's own evidence it is Rowan. Rowan has been in the message record since at least 2021 (MSG-025728, 2021-03-09) and was formally named on 2022-11-20 ('Rowan. after the tree outside my window', MSG-045430) - but the telling part is that Rowan is the person Juniper goes to first with the things that matter: the pregnancy news on 2024-11-12, the death of Oma on 2023-03-06, and the endless 'can't sleep', 'I think I messed up', 'tell me something nice' messages that continue into December 2026. The journal calls them 'R.' and records what almost no one else gets credit for: 'R. remembered the thing about Oma's garden. Nobody else did.' (2024-09-01), 'Long call with R. First time I cried properly.' (2023-03-08) and 'Asked R. before asking anyone else. Again.' (2026-05-20). Kit and Priya have far more calendar entries and ordinary chatter, but Rowan is the one Juniper confides in, and Juniper even tells Kit 'Rowan never forgets anything I've said. it's a bit much sometimes' (2025-09-09). The archive never says who Rowan is or how they met - there is no decision, calendar or money record about them - so 'most important' rests on the pattern of confidences and journal mentions, not on any stated relationship."
+ },
+ {
+  "qid": "Q8_pattern",
+  "mode": "agent",
+  "score": 26,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 0.0,
+   "mentions": 0.0,
+   "links": 0.02
+  },
+  "citations": 20,
+  "bad_citations": [],
+  "links": 11,
+  "links_on_story": 1,
+  "longest_link_years": 0,
+  "prompt_tokens": 613245,
+  "seconds": 712.4,
+  "answer": "The strongest pattern in the archive is that your worst days - the ones you journal as 'Snapped at someone over nothing' or 'Exhausted. Woke up at 3am' - keep landing inside or at the start of your week-long Lumen pager rotation, which shows up in the calendar for years (2020, 2021, 2023, 2024 and on to 2026). On 2021-01-25, 2023-05-08 and 2024-11-18 the on-call week begins on the very day you log 3am wake-ups or snapping, and the wearable shows 4.3-4.7h of sleep on those days. You have noticed the effect at least four times in conversations with AI assistants - you drafted an on-call shift proposal in 2023, again in 2024, asked in 2025 what data would convince management, and in 2026 asked to rewrite the proposal 'so it doesn't sound like I'm just complaining' - but your journal keeps blaming something else ('Maybe it's the coffee', 'for no reason I can figure out'). It is not purely sleep: 2025-05-31 and 2020-08-12 show snapping after 7.3-7.7h of sleep, and not every snapped day is an on-call day, so the archive supports a strong association rather than a proven cause. The other repeated behaviour is the cleanup: dozens of 'sorry if I was short' messages to friends and family across 2019-2026, sent right after the short days."
+ },
+ {
+  "qid": "Q9_unsaid",
+  "mode": "agent",
+  "score": 98,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 1.0,
+   "links": 0.9
+  },
+  "citations": 19,
+  "bad_citations": [],
+  "links": 10,
+  "links_on_story": 9,
+  "longest_link_years": 2,
+  "prompt_tokens": 254900,
+  "seconds": 163.1,
+  "answer": "The plan you keep making with your AIs is learning the piano: you've asked for practice plans, teacher advice and Clair de Lune breakdowns from 2023 through 2026, and each time the keyboard went untouched. Portuguese is the close second - you've asked for a study plan, a language-school opinion and a 'what should I do differently' reset, and in 2025 you admitted you'd tried three times. Only one of these AI-assisted plans clearly became real: the half marathon. You asked for a 16-week plan on 2023-10-09, said 'booking it tonight', paid the 45.00 Harbor Half entry on 2024-01-06, did weekly long runs from January to April 2024, and the race was in your calendar on 2024-04-21. The on-call shift proposal is a third thread that keeps returning (2023, 2024, 2026) without evidence in what I found that it was ever settled."
+ }
+]

@@ -1,0 +1,774 @@
+{
+ "qid": "Q9_unsaid",
+ "mode": "agent",
+ "question": "What have I planned with my AIs again and again but never actually done? Did any of those plans actually happen?",
+ "effort": "high",
+ "records_in_context": 1937,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 609171,
+  "completion_tokens": 9214
+ },
+ "seconds": 204.0,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "plan build app AI project idea",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "we should build someday idea",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "never finished abandoned project",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "todo list plan next steps",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "camping weekend calendar",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "ski weekend",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "road trip",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "coast trip booked",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "query": "booked tickets trip hotel",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "query": "train ticket payment travel",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "query": "camping trip went",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "query": "cancelled trip didn't go",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "query": "HOTEL booking payment",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "query": "campsite reservation",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "query": "ski lift pass chalet",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "query": "finally went actually did it",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-10-09"
+   },
+   "lines": 48
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "query": "Flight train Airbnb hostel camping trip calendar",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "query": "holiday vacation days off leave",
+    "limit": 40
+   },
+   "lines": 34
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "query": "packed bags left for the weekend",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "query": "just got back from",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "query": "weekend away trip calendar",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "query": "finally booked the campsite",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "query": "didn't end up going weekend",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "Card payment TRAIN",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "Card payment AIRLINE",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "Card payment HOTEL",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "Card payment CAMP",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2023-05-01",
+    "end": "2023-05-20"
+   },
+   "lines": 55
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "camp"
+   },
+   "lines": 0
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "trip"
+   },
+   "lines": 0
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "ski"
+   },
+   "lines": 0
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "weekend"
+   },
+   "lines": 0
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "query": "camping coast ski road trip we went",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "query": "Lisbon trip flight",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "flight"
+   },
+   "lines": 1
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Weekend"
+   },
+   "lines": 0
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Kit"
+   },
+   "lines": 200
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "packed the car drove up",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "tent",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-10-11"
+   },
+   "lines": 35
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "query": "still haven't started keep meaning to",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "query": "learn Portuguese course language",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "query": "piano practice sheet music",
+    "limit": 40
+   },
+   "lines": 5
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "half marathon race",
+    "limit": 40
+   },
+   "lines": 6
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "Portuguese language school class",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "Clair de Lune piano",
+    "limit": 40
+   },
+   "lines": 3
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-04-21"
+   },
+   "lines": 29
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "query": "Juniper Hale -> sleep plan routine insomnia",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "query": "budget spreadsheet savings plan",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "query": "side project app build launch",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "query": "write a book novel short story",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "I keep meaning to start",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "this time for real new plan",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "gym exercise routine strength",
+    "limit": 40
+   },
+   "lines": 1
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "climbing wall bouldering",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "HOTEL"
+   },
+   "lines": 0
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "AIR"
+   },
+   "lines": 0
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "TRAIN"
+   },
+   "lines": 0
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "OUTDOOR"
+   },
+   "lines": 0
+  }
+ ],
+ "parsed": {
+  "answer": "The plan you made with your AIs again and again was a weekend away: you asked for a weekend plan for camping, the coast, skiing, a road trip or visiting Kit dozens of times between 2023 and 2026 - for example ten separate camping plans from 2023-04-28 to 2026-10-11 - and none of them appears to have happened. The archive has no campsite, hotel, train or flight bookings, and the only trip in your calendar is the 2023 Lisbon funeral flight (CAL-002535), not a holiday. The same pattern shows in smaller things: Portuguese plans from 2023 to 2025 ('tried to learn Portuguese three times'), and piano plans from 2023 to 2026 ('why do I keep buying sheet music and never practising'). One plan did happen, though: on 2023-10-09 you asked Claude for a 16-week half marathon plan, said 'booking it tonight', paid HARBOR HALF ENTRY -45.00 in January 2024, and ran the Harbor Half on 2024-04-21, journaling '2:04:31. Legs are gone. Did it.' That suggests the plans that get a paid, dated commitment happen, and the weekend plans that stay conversational don't.",
+  "findings": [
+   {
+    "claim": "You asked your AIs to plan a weekend trip repeatedly over more than three years, cycling between camping, the coast, skiing, road trips and visiting Kit.",
+    "citations": [
+     {
+      "uid": "AIC-000116",
+      "quote": "plan a weekend in camping"
+     },
+     {
+      "uid": "AIC-001685",
+      "quote": "plan a weekend in camping"
+     },
+     {
+      "uid": "AIC-000001",
+      "quote": "plan a weekend in the coast"
+     },
+     {
+      "uid": "AIC-001717",
+      "quote": "plan a weekend in the coast"
+     },
+     {
+      "uid": "AIC-000122",
+      "quote": "plan a weekend in a ski weekend"
+     },
+     {
+      "uid": "AIC-001651",
+      "quote": "plan a weekend in a ski weekend"
+     },
+     {
+      "uid": "AIC-000120",
+      "quote": "plan a weekend in a road trip"
+     },
+     {
+      "uid": "AIC-000048",
+      "quote": "plan a weekend in visiting Kit"
+     }
+    ]
+   },
+   {
+    "claim": "No weekend trip was ever booked or taken: the only travel entry in the calendar is the funeral flight to Lisbon in March 2023.",
+    "citations": [
+     {
+      "uid": "CAL-002535",
+      "quote": "Funeral, Lisbon (flight 06:10)"
+     }
+    ]
+   },
+   {
+    "claim": "The half marathon was the plan that did happen: you asked for a plan, booked it, paid the entry, and ran it.",
+    "citations": [
+     {
+      "uid": "AIC-000293",
+      "quote": "16-week half marathon plan for someone who can already run 10k?"
+     },
+     {
+      "uid": "AIC-000294",
+      "quote": "Book the race now so the date is real."
+     },
+     {
+      "uid": "AIC-000295",
+      "quote": "booking it tonight"
+     },
+     {
+      "uid": "MNY-004955",
+      "quote": "Card payment HARBOR HALF ENTRY -45.00"
+     },
+     {
+      "uid": "CAL-003183",
+      "quote": "Harbor Half (start 8:00, wave C)"
+     },
+     {
+      "uid": "JNL-001234",
+      "quote": "2:04:31. Legs are gone. Did it."
+     }
+    ]
+   },
+   {
+    "claim": "Portuguese was planned repeatedly and never stuck.",
+    "citations": [
+     {
+      "uid": "AIC-000076",
+      "quote": "Make me a 3-month plan to learn European Portuguese, not Brazilian. 30 minutes a day."
+     },
+     {
+      "uid": "MSG-027970",
+      "quote": "signing up at the language school this autumn, for real"
+     },
+     {
+      "uid": "AIC-000591",
+      "quote": "school it is then"
+     },
+     {
+      "uid": "AIC-001144",
+      "quote": "I've tried to learn Portuguese three times. What should I do differently this time?"
+     },
+     {
+      "uid": "JNL-000244",
+      "quote": "Bought a phrasebook. Obrigada is as far as I got."
+     }
+    ]
+   },
+   {
+    "claim": "Piano was the same story, restated across years.",
+    "citations": [
+     {
+      "uid": "AIC-000029",
+      "quote": "I'm 32 and want to start piano again after 15 years. What's a realistic weekly routine?"
+     },
+     {
+      "uid": "AIC-000254",
+      "quote": "Give me a 30-day plan to get back to the keyboard. I own one, I just never touch it."
+     },
+     {
+      "uid": "AIC-000860",
+      "quote": "New year goal: play Clair de Lune by summer. Break it into monthly steps."
+     },
+     {
+      "uid": "AIC-001197",
+      "quote": "Why do I keep buying sheet music and never practising?"
+     },
+     {
+      "uid": "MSG-082365",
+      "quote": "this is the year I learn Clair de Lune. stop laughing"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "AIC-000293",
+    "to_uid": "JNL-001234",
+    "relation": "led_to",
+    "why": "the AI half-marathon plan was followed through to the finished race six months later"
+   },
+   {
+    "from_uid": "AIC-000294",
+    "to_uid": "MNY-004955",
+    "relation": "caused",
+    "why": "the advice to book the race so the date is real shows up as a paid entry fee"
+   },
+   {
+    "from_uid": "AIC-000295",
+    "to_uid": "CAL-003183",
+    "relation": "led_to",
+    "why": "'booking it tonight' became a real calendar race entry"
+   },
+   {
+    "from_uid": "AIC-000048",
+    "to_uid": "AIC-001445",
+    "relation": "repeats",
+    "why": "the same 'plan a weekend in visiting Kit' request recurs from 2023 to 2026 with no trip"
+   },
+   {
+    "from_uid": "AIC-000001",
+    "to_uid": "AIC-001717",
+    "relation": "repeats",
+    "why": "coast weekend planning repeated almost four years apart"
+   },
+   {
+    "from_uid": "AIC-000116",
+    "to_uid": "AIC-001685",
+    "relation": "repeats",
+    "why": "camping weekend planned again and again across three and a half years"
+   },
+   {
+    "from_uid": "MSG-027970",
+    "to_uid": "AIC-001144",
+    "relation": "contradicts",
+    "why": "the 2021 promise to sign up at language school is undercut by 2025 'I've tried to learn Portuguese three times'"
+   },
+   {
+    "from_uid": "AIC-000591",
+    "to_uid": "JNL-000244",
+    "relation": "contradicts",
+    "why": "deciding 'school it is then' contrasts with the phrasebook being as far as it got"
+   },
+   {
+    "from_uid": "AIC-000860",
+    "to_uid": "AIC-001197",
+    "relation": "contradicts",
+    "why": "the Clair de Lune goal is followed by asking why she buys sheet music and never practises"
+   },
+   {
+    "from_uid": "CAL-002535",
+    "to_uid": "JNL-000984",
+    "relation": "same_story",
+    "why": "the Lisbon funeral flight and 'couldn't follow half the eulogy' are the same grief"
+   },
+   {
+    "from_uid": "JNL-000984",
+    "to_uid": "AIC-001144",
+    "relation": "led_to",
+    "why": "not being able to follow the eulogy feeds the later Portuguese attempts"
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The plan you made with your AIs again and again was a weekend away: you asked for a weekend plan for camping, the coast, skiing, a road trip or visiting Kit dozens of times between 2023 and 2026 - for example ten separate camping plans from 2023-04-28 to 2026-10-11 - and none of them appears to have happened. The archive has no campsite, hotel, train or flight bookings, and the only trip in your calendar is the 2023 Lisbon funeral flight (CAL-002535), not a holiday. The same pattern shows in smaller things: Portuguese plans from 2023 to 2025 ('tried to learn Portuguese three times'), and piano plans from 2023 to 2026 ('why do I keep buying sheet music and never practising'). One plan did happen, though: on 2023-10-09 you asked Claude for a 16-week half marathon plan, said 'booking it tonight', paid HARBOR HALF ENTRY -45.00 in January 2024, and ran the Harbor Half on 2024-04-21, journaling '2:04:31. Legs are gone. Did it.' That suggests the plans that get a paid, dated commitment happen, and the weekend plans that stay conversational don't.\", \"findings\": [{\"claim\": \"You asked your AIs to plan a weekend trip repeatedly over more than three years, cycling between camping, the coast, skiing, road trips and visiting Kit.\", \"citations\": [{\"uid\": \"AIC-000116\", \"quote\": \"plan a weekend in camping\"}, {\"uid\": \"AIC-001685\", \"quote\": \"plan a weekend in camping\"}, {\"uid\": \"AIC-000001\", \"quote\": \"plan a weekend in the coast\"}, {\"uid\": \"AIC-001717\", \"quote\": \"plan a weekend in the coast\"}, {\"uid\": \"AIC-000122\", \"quote\": \"plan a weekend in a ski weekend\"}, {\"uid\": \"AIC-001651\", \"quote\": \"plan a weekend in a ski weekend\"}, {\"uid\": \"AIC-000120\", \"quote\": \"plan a weekend in a road trip\"}, {\"uid\": \"AIC-000048\", \"quote\": \"plan a weekend in visiting Kit\"}]}, {\"claim\": \"No weekend trip was ever booked or taken: the only travel entry in the calendar is the funeral flight to Lisbon in March 2023.\", \"citations\": [{\"uid\": \"CAL-002535\", \"quote\": \"Funeral, Lisbon (flight 06:10)\"}]}, {\"claim\": \"The half marathon was the plan that did happen: you asked for a plan, booked it, paid the entry, and ran it.\", \"citations\": [{\"uid\": \"AIC-000293\", \"quote\": \"16-week half marathon plan for someone who can already run 10k?\"}, {\"uid\": \"AIC-000294\", \"quote\": \"Book the race now so the date is real.\"}, {\"uid\": \"AIC-000295\", \"quote\": \"booking it tonight\"}, {\"uid\": \"MNY-004955\", \"quote\": \"Card payment HARBOR HALF ENTRY -45.00\"}, {\"uid\": \"CAL-003183\", \"quote\": \"Harbor Half (start 8:00, wave C)\"}, {\"uid\": \"JNL-001234\", \"quote\": \"2:04:31. Legs are gone. Did it.\"}]}, {\"claim\": \"Portuguese was planned repeatedly and never stuck.\", \"citations\": [{\"uid\": \"AIC-000076\", \"quote\": \"Make me a 3-month plan to learn European Portuguese, not Brazilian. 30 minutes a day.\"}, {\"uid\": \"MSG-027970\", \"quote\": \"signing up at the language school this autumn, for real\"}, {\"uid\": \"AIC-000591\", \"quote\": \"school it is then\"}, {\"uid\": \"AIC-001144\", \"quote\": \"I've tried to learn Portuguese three times. What should I do differently this time?\"}, {\"uid\": \"JNL-000244\", \"quote\": \"Bought a phrasebook. Obrigada is as far as I got.\"}]}, {\"claim\": \"Piano was the same story, restated across years.\", \"citations\": [{\"uid\": \"AIC-000029\", \"quote\": \"I'm 32 and want to start piano again after 15 years. What's a realistic weekly routine?\"}, {\"uid\": \"AIC-000254\", \"quote\": \"Give me a 30-day plan to get back to the keyboard. I own one, I just never touch it.\"}, {\"uid\": \"AIC-000860\", \"quote\": \"New year goal: play Clair de Lune by summer. Break it into monthly steps.\"}, {\"uid\": \"AIC-001197\", \"quote\": \"Why do I keep buying sheet music and never practising?\"}, {\"uid\": \"MSG-082365\", \"quote\": \"this is the year I learn Clair de Lune. stop laughing\"}]}], \"links\": [{\"from_uid\": \"AIC-000293\", \"to_uid\": \"JNL-001234\", \"relation\": \"led_to\", \"why\": \"the AI half-marathon plan was followed through to the finished race six months later\"}, {\"from_uid\": \"AIC-000294\", \"to_uid\": \"MNY-004955\", \"relation\": \"caused\", \"why\": \"the advice to book the race so the date is real shows up as a paid entry fee\"}, {\"from_uid\": \"AIC-000295\", \"to_uid\": \"CAL-003183\", \"relation\": \"led_to\", \"why\": \"'booking it tonight' became a real calendar race entry\"}, {\"from_uid\": \"AIC-000048\", \"to_uid\": \"AIC-001445\", \"relation\": \"repeats\", \"why\": \"the same 'plan a weekend in visiting Kit' request recurs from 2023 to 2026 with no trip\"}, {\"from_uid\": \"AIC-000001\", \"to_uid\": \"AIC-001717\", \"relation\": \"repeats\", \"why\": \"coast weekend planning repeated almost four years apart\"}, {\"from_uid\": \"AIC-000116\", \"to_uid\": \"AIC-001685\", \"relation\": \"repeats\", \"why\": \"camping weekend planned again and again across three and a half years\"}, {\"from_uid\": \"MSG-027970\", \"to_uid\": \"AIC-001144\", \"relation\": \"contradicts\", \"why\": \"the 2021 promise to sign up at language school is undercut by 2025 'I've tried to learn Portuguese three times'\"}, {\"from_uid\": \"AIC-000591\", \"to_uid\": \"JNL-000244\", \"relation\": \"contradicts\", \"why\": \"deciding 'school it is then' contrasts with the phrasebook being as far as it got\"}, {\"from_uid\": \"AIC-000860\", \"to_uid\": \"AIC-001197\", \"relation\": \"contradicts\", \"why\": \"the Clair de Lune goal is followed by asking why she buys sheet music and never practises\"}, {\"from_uid\": \"CAL-002535\", \"to_uid\": \"JNL-000984\", \"relation\": \"same_story\", \"why\": \"the Lisbon funeral flight and 'couldn't follow half the eulogy' are the same grief\"}, {\"from_uid\": \"JNL-000984\", \"to_uid\": \"AIC-001144\", \"relation\": \"led_to\", \"why\": \"not being able to follow the eulogy feeds the later Portuguese attempts\"}]}"
+}

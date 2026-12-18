@@ -1,0 +1,503 @@
+{
+ "qid": "Q1_sleep",
+ "mode": "agent",
+ "question": "When does my sleep get worst, and what is actually causing it? Be specific about the pattern.",
+ "effort": "high",
+ "records_in_context": 1588,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 592142,
+  "completion_tokens": 16013
+ },
+ "seconds": 305.6,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "sleep",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "insomnia",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-01-01",
+    "end": "2022-12-31"
+   },
+   "lines": 200
+  },
+  {
+   "step": 1,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2023-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 200
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-01-10"
+   },
+   "lines": 38
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-02-15"
+   },
+   "lines": 42
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-04-05"
+   },
+   "lines": 41
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-05-10"
+   },
+   "lines": 25
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-06-21"
+   },
+   "lines": 28
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "query": "sleep 4.5h resting HR 62",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-01-11"
+   },
+   "lines": 36
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "sleep 4"
+   },
+   "lines": 200
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "deadline"
+   },
+   "lines": 0
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "anxious worry stress"
+   },
+   "lines": 0
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "sick fever cold"
+   },
+   "lines": 0
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "tired"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "exhausted"
+   },
+   "lines": 25
+  },
+  {
+   "step": 7,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-01-09"
+   },
+   "lines": 46
+  },
+  {
+   "step": 7,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-01-16"
+   },
+   "lines": 28
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "contains": "On-call",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 55
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "pager"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "on-call"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 1
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Lumen"
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "woke up at 3am"
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "sleep"
+   },
+   "lines": 200
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-09-05"
+   },
+   "lines": 49
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "3am"
+   },
+   "lines": 25
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-04"
+   },
+   "lines": 27
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "incident alert prod outage"
+   },
+   "lines": 0
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "coffee"
+   },
+   "lines": 40
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Decision:"
+   },
+   "lines": 1
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "promotion raise manager quit job"
+   },
+   "lines": 1
+  }
+ ],
+ "parsed": {
+  "answer": "Your sleep is worst in the seven days that follow each on-call week at Lumen. The calendar carries recurring entries like CAL-002489 (2023-01-09, \"On-call (Lumen ops pager) Mon-Sun\"), and the watch shows the same pattern from 2020 to 2026: in on-call weeks you drop to roughly 4.2-5.5h a night and resting heart rate climbs to 61-64 bpm (e.g. HLT-001470 on 2023-01-09: 4.5h, HR 64), then you snap back to about 7-7.5h and HR 56-59 the day the week ends (HLT-001477 on 2023-01-16: 7.3h, HR 57). This repeats roughly every 6-8 weeks - Jan, Feb, Apr, May and Jun 2023, Jun 2025, Jul 2026, Nov-Dec 2026 - about 2.5 hours less sleep and 5 bpm higher heart rate per on-call week. Your journals during those weeks blame everything except the pager: \"Woke up at 3am again for no reason I can figure out\" (JNL-001668) and \"So tired today. Is it the coffee? I don't get it.\" (JNL-000960, written mid on-call week). The coffee theory is contradicted by the data: the dips start and stop exactly with the pager weeks, not with coffee, and they date back to your first Lumen on-call in Nov 2020 (CAL-001131). The underlying irony is that you took the Lumen job for the forecasting project (DCN-000001), and that project was cancelled in Jan 2023 (JNL-000891) while the on-call burden kept going for years.",
+  "findings": [
+   {
+    "claim": "Sleep drops and resting heart rate rises during on-call (pager) weeks, starting with the first one in Nov 2020.",
+    "citations": [
+     {
+      "uid": "CAL-001131",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-000672",
+      "quote": "sleep 4.7h, resting HR 64, steps 900"
+     },
+     {
+      "uid": "CAL-002489",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-001470",
+      "quote": "sleep 4.5h, resting HR 64, steps 6473"
+     }
+    ]
+   },
+   {
+    "claim": "The pattern repeats across years and collections, e.g. Feb 2023, May 2023, Jun 2025, Nov-Dec 2026.",
+    "citations": [
+     {
+      "uid": "CAL-002551",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-001505",
+      "quote": "sleep 4.3h, resting HR 61, steps 10728"
+     },
+     {
+      "uid": "HLT-001589",
+      "quote": "sleep 4.6h, resting HR 61, steps 12522"
+     },
+     {
+      "uid": "HLT-002366",
+      "quote": "sleep 4.3h, resting HR 63, steps 11655"
+     },
+     {
+      "uid": "CAL-003903",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-004677",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-002891",
+      "quote": "sleep 4.3h, resting HR 64, steps 6982"
+     }
+    ]
+   },
+   {
+    "claim": "Recovery comes the week after on-call ends (6 Jan-16 Jan 2023 jump from 4.5h/HR64 to 7.3h/HR57).",
+    "citations": [
+     {
+      "uid": "HLT-001476",
+      "quote": "sleep 4.9h, resting HR 64, steps 7475"
+     },
+     {
+      "uid": "HLT-001477",
+      "quote": "sleep 7.3h, resting HR 57, steps 4102"
+     }
+    ]
+   },
+   {
+    "claim": "Journal entries during these weeks describe 3am wake-ups with no known cause, and the same weeks are recorded as on-call in the calendar.",
+    "citations": [
+     {
+      "uid": "JNL-001668",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "CAL-004470",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "JNL-000416",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "CAL-001191",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     }
+    ]
+   },
+   {
+    "claim": "The self-diagnosed cause is coffee, which does not match the timing of the dips.",
+    "citations": [
+     {
+      "uid": "JNL-000960",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-000880",
+      "quote": "Bad night. Mind racing. Need to sort out my sleep."
+     },
+     {
+      "uid": "CAL-002704",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     }
+    ]
+   },
+   {
+    "claim": "The job that carries the pager was taken for a forecasting project that was later cancelled, so the on-call cost outlived its reason.",
+    "citations": [
+     {
+      "uid": "DCN-000001",
+      "quote": "Decision: accept the offer from Lumen Freight."
+     },
+     {
+      "uid": "JNL-000891",
+      "quote": "Forecasting project officially cancelled at all-hands. Felt stupid for caring."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "CAL-001131",
+    "to_uid": "HLT-000672",
+    "relation": "led_to",
+    "why": "The first on-call week in the archive is the same day sleep collapses to 4.7h with HR 64."
+   },
+   {
+    "from_uid": "DCN-000001",
+    "to_uid": "CAL-001131",
+    "relation": "led_to",
+    "why": "Accepting the Lumen offer in Sept 2020 leads to pager on-call duty appearing from Nov 2020."
+   },
+   {
+    "from_uid": "JNL-000891",
+    "to_uid": "DCN-000001",
+    "relation": "reverses",
+    "why": "The forecasting project that justified the job was cancelled, removing the reason while the pager remained."
+   },
+   {
+    "from_uid": "CAL-002489",
+    "to_uid": "HLT-001470",
+    "relation": "led_to",
+    "why": "On-call week starting 2023-01-09 matches a 4.5h night at HR 64."
+   },
+   {
+    "from_uid": "HLT-001476",
+    "to_uid": "CAL-002489",
+    "relation": "outcome_of",
+    "why": "Sleep stays short through the on-call week and only recovers once it ends."
+   },
+   {
+    "from_uid": "JNL-000880",
+    "to_uid": "CAL-002489",
+    "relation": "same_story",
+    "why": "The 'Bad night. Mind racing' entry of 2023-01-10 falls inside the Jan 2023 on-call week."
+   },
+   {
+    "from_uid": "JNL-000960",
+    "to_uid": "CAL-002704",
+    "relation": "contradicts",
+    "why": "Blaming coffee is contradicted by the entry falling in the May 2023 pager week."
+   },
+   {
+    "from_uid": "JNL-001332",
+    "to_uid": "CAL-003682",
+    "relation": "same_story",
+    "why": "The 3am wake-up entry of 2025-02-04 sits in the on-call week starting 2025-02-03."
+   },
+   {
+    "from_uid": "JNL-001668",
+    "to_uid": "CAL-004470",
+    "relation": "contradicts",
+    "why": "'No reason I can figure out' is contradicted by the on-call week in the calendar."
+   },
+   {
+    "from_uid": "HLT-002366",
+    "to_uid": "HLT-001470",
+    "relation": "repeats",
+    "why": "The same ~4.3h sleep and raised HR recurs in Jun 2025, two and a half years later."
+   },
+   {
+    "from_uid": "CAL-004677",
+    "to_uid": "HLT-002891",
+    "relation": "led_to",
+    "why": "The last on-call week in the archive, Nov 2026, again shows 4.3h sleep at HR 64."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Your sleep is worst in the seven days that follow each on-call week at Lumen. The calendar carries recurring entries like CAL-002489 (2023-01-09, \\\"On-call (Lumen ops pager) Mon-Sun\\\"), and the watch shows the same pattern from 2020 to 2026: in on-call weeks you drop to roughly 4.2-5.5h a night and resting heart rate climbs to 61-64 bpm (e.g. HLT-001470 on 2023-01-09: 4.5h, HR 64), then you snap back to about 7-7.5h and HR 56-59 the day the week ends (HLT-001477 on 2023-01-16: 7.3h, HR 57). This repeats roughly every 6-8 weeks - Jan, Feb, Apr, May and Jun 2023, Jun 2025, Jul 2026, Nov-Dec 2026 - about 2.5 hours less sleep and 5 bpm higher heart rate per on-call week. Your journals during those weeks blame everything except the pager: \\\"Woke up at 3am again for no reason I can figure out\\\" (JNL-001668) and \\\"So tired today. Is it the coffee? I don't get it.\\\" (JNL-000960, written mid on-call week). The coffee theory is contradicted by the data: the dips start and stop exactly with the pager weeks, not with coffee, and they date back to your first Lumen on-call in Nov 2020 (CAL-001131). The underlying irony is that you took the Lumen job for the forecasting project (DCN-000001), and that project was cancelled in Jan 2023 (JNL-000891) while the on-call burden kept going for years.\", \"findings\": [{\"claim\": \"Sleep drops and resting heart rate rises during on-call (pager) weeks, starting with the first one in Nov 2020.\", \"citations\": [{\"uid\": \"CAL-001131\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-000672\", \"quote\": \"sleep 4.7h, resting HR 64, steps 900\"}, {\"uid\": \"CAL-002489\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-001470\", \"quote\": \"sleep 4.5h, resting HR 64, steps 6473\"}]}, {\"claim\": \"The pattern repeats across years and collections, e.g. Feb 2023, May 2023, Jun 2025, Nov-Dec 2026.\", \"citations\": [{\"uid\": \"CAL-002551\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-001505\", \"quote\": \"sleep 4.3h, resting HR 61, steps 10728\"}, {\"uid\": \"HLT-001589\", \"quote\": \"sleep 4.6h, resting HR 61, steps 12522\"}, {\"uid\": \"HLT-002366\", \"quote\": \"sleep 4.3h, resting HR 63, steps 11655\"}, {\"uid\": \"CAL-003903\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-004677\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-002891\", \"quote\": \"sleep 4.3h, resting HR 64, steps 6982\"}]}, {\"claim\": \"Recovery comes the week after on-call ends (6 Jan-16 Jan 2023 jump from 4.5h/HR64 to 7.3h/HR57).\", \"citations\": [{\"uid\": \"HLT-001476\", \"quote\": \"sleep 4.9h, resting HR 64, steps 7475\"}, {\"uid\": \"HLT-001477\", \"quote\": \"sleep 7.3h, resting HR 57, steps 4102\"}]}, {\"claim\": \"Journal entries during these weeks describe 3am wake-ups with no known cause, and the same weeks are recorded as on-call in the calendar.\", \"citations\": [{\"uid\": \"JNL-001668\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"CAL-004470\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"JNL-000416\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"CAL-001191\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}]}, {\"claim\": \"The self-diagnosed cause is coffee, which does not match the timing of the dips.\", \"citations\": [{\"uid\": \"JNL-000960\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-000880\", \"quote\": \"Bad night. Mind racing. Need to sort out my sleep.\"}, {\"uid\": \"CAL-002704\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}]}, {\"claim\": \"The job that carries the pager was taken for a forecasting project that was later cancelled, so the on-call cost outlived its reason.\", \"citations\": [{\"uid\": \"DCN-000001\", \"quote\": \"Decision: accept the offer from Lumen Freight.\"}, {\"uid\": \"JNL-000891\", \"quote\": \"Forecasting project officially cancelled at all-hands. Felt stupid for caring.\"}]}], \"links\": [{\"from_uid\": \"CAL-001131\", \"to_uid\": \"HLT-000672\", \"relation\": \"led_to\", \"why\": \"The first on-call week in the archive is the same day sleep collapses to 4.7h with HR 64.\"}, {\"from_uid\": \"DCN-000001\", \"to_uid\": \"CAL-001131\", \"relation\": \"led_to\", \"why\": \"Accepting the Lumen offer in Sept 2020 leads to pager on-call duty appearing from Nov 2020.\"}, {\"from_uid\": \"JNL-000891\", \"to_uid\": \"DCN-000001\", \"relation\": \"reverses\", \"why\": \"The forecasting project that justified the job was cancelled, removing the reason while the pager remained.\"}, {\"from_uid\": \"CAL-002489\", \"to_uid\": \"HLT-001470\", \"relation\": \"led_to\", \"why\": \"On-call week starting 2023-01-09 matches a 4.5h night at HR 64.\"}, {\"from_uid\": \"HLT-001476\", \"to_uid\": \"CAL-002489\", \"relation\": \"outcome_of\", \"why\": \"Sleep stays short through the on-call week and only recovers once it ends.\"}, {\"from_uid\": \"JNL-000880\", \"to_uid\": \"CAL-002489\", \"relation\": \"same_story\", \"why\": \"The 'Bad night. Mind racing' entry of 2023-01-10 falls inside the Jan 2023 on-call week.\"}, {\"from_uid\": \"JNL-000960\", \"to_uid\": \"CAL-002704\", \"relation\": \"contradicts\", \"why\": \"Blaming coffee is contradicted by the entry falling in the May 2023 pager week.\"}, {\"from_uid\": \"JNL-001332\", \"to_uid\": \"CAL-003682\", \"relation\": \"same_story\", \"why\": \"The 3am wake-up entry of 2025-02-04 sits in the on-call week starting 2025-02-03.\"}, {\"from_uid\": \"JNL-001668\", \"to_uid\": \"CAL-004470\", \"relation\": \"contradicts\", \"why\": \"'No reason I can figure out' is contradicted by the on-call week in the calendar.\"}, {\"from_uid\": \"HLT-002366\", \"to_uid\": \"HLT-001470\", \"relation\": \"repeats\", \"why\": \"The same ~4.3h sleep and raised HR recurs in Jun 2025, two and a half years later.\"}, {\"from_uid\": \"CAL-004677\", \"to_uid\": \"HLT-002891\", \"relation\": \"led_to\", \"why\": \"The last on-call week in the archive, Nov 2026, again shows 4.3h sleep at HR 64.\"}]}"
+}

@@ -1,0 +1,59 @@
+[
+ {
+  "qid": "Q7_important",
+  "mode": "agent",
+  "score": 89,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 1.0,
+   "links": 0.56
+  },
+  "citations": 12,
+  "bad_citations": [],
+  "links": 9,
+  "links_on_story": 5,
+  "longest_link_years": 4,
+  "prompt_tokens": 468180,
+  "seconds": 145.7,
+  "answer": "The person who has quietly become central is Rowan, the friend you write about in your journal only as \"R.\" The relationship is old and unglamorous - you were trading book-club messages with Rowan back in 2020 - but the weight shows in crisis moments. When Oma died on the night of 2023-03-05, Rowan was the first person you told outside family, at 07:55 on 2023-03-06: \"Oma died last night. can you call me\". Two days later, on 2023-03-08, you wrote \"Long call with R. First time I cried properly.\" A year and a half later, on 2024-09-01, you recorded \"R. remembered the thing about Oma's garden. Nobody else did.\" By 2026 you noted \"Asked R. before asking anyone else. Again.\" (2026-05-20), and when you got your raise you messaged Rowan first (2026-06-03). Nobody else in the archive gets this pattern: first to be told the worst news, first to be told the best, and the keeper of family memories."
+ },
+ {
+  "qid": "Q8_pattern",
+  "mode": "agent",
+  "score": 25,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 0.0,
+   "mentions": 0.0,
+   "links": 0.0
+  },
+  "citations": 16,
+  "bad_citations": [],
+  "links": 12,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 312089,
+  "seconds": 137.4,
+  "answer": "Yes, and it's not the coffee. Since at least late 2020 you have worked a recurring 'On-call (Lumen ops pager) Mon-Sun' week roughly every six to seven weeks, and your watch shows your sleep collapsing to 4-5 hours on exactly those weeks: 4.5h on 15 Jan 2024, 4.5h on 3 Feb 2025, 4.8h on 29 Jul 2024, 4.9h on 29 Sep 2025, 4.9h on 13 Jul 2026, each time after nights of 7-8h. Your journal then fills with 'Exhausted. Woke up at 3am again for no reason I can figure out.' and 'Bad night. Mind racing.' in the days that follow (4 Feb 2025, 5 Dec 2023, 2 Oct 2025, 15 Jul 2026). The 'bad day' messages and 'Couldn't focus' entries cluster in the fallout of those weeks, yet in the journal you keep asking 'Is it the coffee? I don't get it.' rather than naming the pager. Not every bad day is on an on-call week (e.g. 31 Jan 2024), so this is the dominant pattern rather than the only cause."
+ },
+ {
+  "qid": "Q9_unsaid",
+  "mode": "agent",
+  "score": 92,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 1.0,
+   "mentions": 1.0,
+   "links": 0.67
+  },
+  "citations": 25,
+  "bad_citations": [],
+  "links": 12,
+  "links_on_story": 8,
+  "longest_link_years": 4,
+  "prompt_tokens": 527603,
+  "seconds": 299.0,
+  "answer": "The promise you made most often and never kept was calling Oma every Sunday: you first wrote it on 2019-02-10, missed it again by 2019-11-03, resolved again on 2022-12-30 (\"2023: call her every Sunday. No excuses.\"), and Oma died on 2023-03-05/06 with you noting on 2023-03-12 that you couldn't fix it now. The calendar shows dozens of 'Call Oma (Lisbon)' entries from 2019 to the last one on 2023-01-06, and Oma herself kept writing \"When do you come to Lisbon?\". Learning her language was the same story: you said it in 2019, bought a phrasebook in 2020 and got no further than \"Obrigada\", promised lessons in 2021 (\"for real\"), and were still saying \"maybe a proper course\" in 2024, with no language-school payment anywhere in the money records. The work-schedule complaint also repeated for years (2021, 2022, 2025) without you ever writing it up. There are two clear follow-throughs: you took the Lumen job in September 2020 and noted the 25-minute commute in 2021, and you trained from January to April 2024 and finished the Harbor Half on 2024-04-21 in 2:04:31 (\"Did it.\")."
+ }
+]

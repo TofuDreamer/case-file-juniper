@@ -1,0 +1,685 @@
+{
+ "qid": "Q8_pattern",
+ "mode": "agent",
+ "question": "Is there a pattern in my life I haven't noticed? Something that keeps happening right before the days I shut down and snap at people.",
+ "effort": "high",
+ "records_in_context": 2120,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 599863,
+  "completion_tokens": 36204
+ },
+ "seconds": 533.6,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "snapped at",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "shut down",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "overwhelmed",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "burnout",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-11-21"
+   },
+   "lines": 38
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-07-20"
+   },
+   "lines": 33
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-01-04"
+   },
+   "lines": 30
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-06-17"
+   },
+   "lines": 53
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-04-05"
+   },
+   "lines": 34
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-11-28"
+   },
+   "lines": 44
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-01-19"
+   },
+   "lines": 39
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-12-26"
+   },
+   "lines": 43
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "on-call"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "coffee"
+   },
+   "lines": 30
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Ember"
+   },
+   "lines": 30
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 1
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-08-28"
+   },
+   "lines": 35
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-12-03"
+   },
+   "lines": 52
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-09-28"
+   },
+   "lines": 53
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-03-16"
+   },
+   "lines": 50
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-06-23"
+   },
+   "lines": 33
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-05-08"
+   },
+   "lines": 68
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-06-27"
+   },
+   "lines": 37
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "can't talk today"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-11-20"
+   },
+   "lines": 24
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-07-19"
+   },
+   "lines": 32
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-01-03"
+   },
+   "lines": 33
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-06-16"
+   },
+   "lines": 34
+  },
+  {
+   "step": 7,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-04-04"
+   },
+   "lines": 41
+  },
+  {
+   "step": 7,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-11-27"
+   },
+   "lines": 27
+  },
+  {
+   "step": 7,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-12-02"
+   },
+   "lines": 46
+  },
+  {
+   "step": 7,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-08-27"
+   },
+   "lines": 31
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2026-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 125
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Snapped at someone"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Lunch w/ Dad"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2026-11-01",
+    "end": "2026-11-22"
+   },
+   "lines": 22
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2026-11-15",
+    "end": "2026-11-22"
+   },
+   "lines": 13
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2026-07-13",
+    "end": "2026-07-21"
+   },
+   "lines": 17
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "FWC MEMBERSHIP"
+   },
+   "lines": 30
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-12-25"
+   },
+   "lines": 46
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-01-18"
+   },
+   "lines": 38
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-07-14"
+   },
+   "lines": 28
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2019-11-20"
+   },
+   "lines": 35
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-03-15"
+   },
+   "lines": 51
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-10-05"
+   },
+   "lines": 44
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-09-27"
+   },
+   "lines": 50
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-10-27"
+   },
+   "lines": 31
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-10-28"
+   },
+   "lines": 36
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-03-20"
+   },
+   "lines": 29
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-03-21"
+   },
+   "lines": 26
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-06-08"
+   },
+   "lines": 27
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-10-06"
+   },
+   "lines": 37
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-06-09"
+   },
+   "lines": 60
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2019-11-21"
+   },
+   "lines": 47
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2022-01-01",
+    "contains": "Lunch w/ Dad"
+   },
+   "lines": 37
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Dad"
+   },
+   "lines": 40
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "mom dad family visit"
+   },
+   "lines": 40
+  }
+ ],
+ "parsed": {
+  "answer": "Yes, and it's a stack of three things rather than one. 12 of the 16 'Snapped at someone over nothing' journal entries come within a day of a calendar entry 'Lunch w/ Dad', from 2021 through 2026 (e.g. 2026-11-20 lunch, snap on 2026-11-21). The same days are usually preceded by a short-sleep health record (4.3h on 2026-07-19 before the 2026-07-20 snap, 4.7h on 2024-06-17) and often fall inside an 'On-call (Lumen ops pager) Mon-Sun' week (2024-04-05, 2024-06-17, 2026-07-20). The day before each snap also shows withdrawal: 'can't talk today' messages, 'sorry if I was short', and then a late-night vent to Rowan. What you notice in the journal is something else entirely: you blame coffee ('Maybe it's the coffee', 'Is it the coffee? I don't get it') while the record shows short nights and on-call weeks. The archive has no note of what happens at those lunches, so the Dad link is a correlation, not a proven cause.",
+  "findings": [
+   {
+    "claim": "12 of 16 'Snapped at someone over nothing' entries follow a 'Lunch w/ Dad' calendar entry within about a day",
+    "citations": [
+     {
+      "uid": "CAL-004496",
+      "quote": "Lunch w/ Dad"
+     },
+     {
+      "uid": "JNL-001563",
+      "quote": "Snapped at someone over nothing."
+     }
+    ]
+   },
+   {
+    "claim": "The same pattern holds years earlier, not just recently",
+    "citations": [
+     {
+      "uid": "CAL-001733",
+      "quote": "Lunch w/ Dad"
+     },
+     {
+      "uid": "JNL-000639",
+      "quote": "Snapped at someone over nothing."
+     }
+    ]
+   },
+   {
+    "claim": "Snap days are preceded by very short sleep recorded by the watch",
+    "citations": [
+     {
+      "uid": "HLT-002757",
+      "quote": "sleep 4.3h, resting HR 64, steps 2755"
+     },
+     {
+      "uid": "JNL-001522",
+      "quote": "Snapped at someone over nothing."
+     },
+     {
+      "uid": "HLT-001995",
+      "quote": "sleep 4.7h, resting HR 62, steps 8091"
+     },
+     {
+      "uid": "JNL-001205",
+      "quote": "Snapped at someone over nothing."
+     }
+    ]
+   },
+   {
+    "claim": "Several snap days fall inside on-call weeks",
+    "citations": [
+     {
+      "uid": "CAL-003261",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-004320",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "JNL-001522",
+      "quote": "Snapped at someone over nothing."
+     }
+    ]
+   },
+   {
+    "claim": "You attribute the tiredness to coffee, not to sleep or workload",
+    "citations": [
+     {
+      "uid": "JNL-001564",
+      "quote": "Long walk by the cemetery hill. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-000638",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     }
+    ]
+   },
+   {
+    "claim": "The day before a snap is marked by cancelling contact and apologising for being short",
+    "citations": [
+     {
+      "uid": "MSG-074188",
+      "quote": "can't talk today"
+     },
+     {
+      "uid": "MSG-053807",
+      "quote": "can't talk today"
+     },
+     {
+      "uid": "MSG-073732",
+      "quote": "sorry if I was short"
+     }
+    ]
+   },
+   {
+    "claim": "Rowan is consulted just before the snap, and you have noticed this yourself",
+    "citations": [
+     {
+      "uid": "MSG-074189",
+      "quote": "need to vent for a sec"
+     },
+     {
+      "uid": "JNL-001500",
+      "quote": "Asked R. before asking anyone else. Again."
+     }
+    ]
+   },
+   {
+    "claim": "The snap on 21 November 2026 echoes the one on 21 November 2019, same day of the year",
+    "citations": [
+     {
+      "uid": "JNL-000190",
+      "quote": "Snapped at someone over nothing."
+     },
+     {
+      "uid": "JNL-001563",
+      "quote": "Snapped at someone over nothing."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "CAL-004496",
+    "to_uid": "JNL-001563",
+    "relation": "same_story",
+    "why": "Lunch with Dad on 2026-11-20 is followed by snapping on 2026-11-21."
+   },
+   {
+    "from_uid": "CAL-004329",
+    "to_uid": "JNL-001522",
+    "relation": "same_story",
+    "why": "Lunch with Dad on 2026-07-19 precedes the 2026-07-20 snap."
+   },
+   {
+    "from_uid": "HLT-002757",
+    "to_uid": "JNL-001522",
+    "relation": "led_to",
+    "why": "4.3 hours of sleep the night before the snap."
+   },
+   {
+    "from_uid": "HLT-001995",
+    "to_uid": "JNL-001205",
+    "relation": "led_to",
+    "why": "4.7 hours of sleep on the day of the 2024-06-17 snap."
+   },
+   {
+    "from_uid": "CAL-003261",
+    "to_uid": "JNL-001205",
+    "relation": "same_story",
+    "why": "The 2024-06-17 snap falls on an on-call week."
+   },
+   {
+    "from_uid": "CAL-003137",
+    "to_uid": "JNL-001169",
+    "relation": "same_story",
+    "why": "On-call from 2024-04-01, snap on 2024-04-05."
+   },
+   {
+    "from_uid": "JNL-000638",
+    "to_uid": "JNL-000639",
+    "relation": "contradicts",
+    "why": "You blame coffee while the watch recorded only 4.2 hours of sleep."
+   },
+   {
+    "from_uid": "MSG-053807",
+    "to_uid": "JNL-001169",
+    "relation": "led_to",
+    "why": "Withdrawal message earlier the same day, then the snap at 23:52."
+   },
+   {
+    "from_uid": "MSG-074188",
+    "to_uid": "JNL-001563",
+    "relation": "led_to",
+    "why": "'can't talk today' at midday, snap that evening."
+   },
+   {
+    "from_uid": "JNL-000190",
+    "to_uid": "JNL-001563",
+    "relation": "repeats",
+    "why": "Same 'Snapped at someone over nothing' entry on 21 November, seven years apart."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Yes, and it's a stack of three things rather than one. 12 of the 16 'Snapped at someone over nothing' journal entries come within a day of a calendar entry 'Lunch w/ Dad', from 2021 through 2026 (e.g. 2026-11-20 lunch, snap on 2026-11-21). The same days are usually preceded by a short-sleep health record (4.3h on 2026-07-19 before the 2026-07-20 snap, 4.7h on 2024-06-17) and often fall inside an 'On-call (Lumen ops pager) Mon-Sun' week (2024-04-05, 2024-06-17, 2026-07-20). The day before each snap also shows withdrawal: 'can't talk today' messages, 'sorry if I was short', and then a late-night vent to Rowan. What you notice in the journal is something else entirely: you blame coffee ('Maybe it's the coffee', 'Is it the coffee? I don't get it') while the record shows short nights and on-call weeks. The archive has no note of what happens at those lunches, so the Dad link is a correlation, not a proven cause.\", \"findings\": [{\"claim\": \"12 of 16 'Snapped at someone over nothing' entries follow a 'Lunch w/ Dad' calendar entry within about a day\", \"citations\": [{\"uid\": \"CAL-004496\", \"quote\": \"Lunch w/ Dad\"}, {\"uid\": \"JNL-001563\", \"quote\": \"Snapped at someone over nothing.\"}]}, {\"claim\": \"The same pattern holds years earlier, not just recently\", \"citations\": [{\"uid\": \"CAL-001733\", \"quote\": \"Lunch w/ Dad\"}, {\"uid\": \"JNL-000639\", \"quote\": \"Snapped at someone over nothing.\"}]}, {\"claim\": \"Snap days are preceded by very short sleep recorded by the watch\", \"citations\": [{\"uid\": \"HLT-002757\", \"quote\": \"sleep 4.3h, resting HR 64, steps 2755\"}, {\"uid\": \"JNL-001522\", \"quote\": \"Snapped at someone over nothing.\"}, {\"uid\": \"HLT-001995\", \"quote\": \"sleep 4.7h, resting HR 62, steps 8091\"}, {\"uid\": \"JNL-001205\", \"quote\": \"Snapped at someone over nothing.\"}]}, {\"claim\": \"Several snap days fall inside on-call weeks\", \"citations\": [{\"uid\": \"CAL-003261\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-004320\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"JNL-001522\", \"quote\": \"Snapped at someone over nothing.\"}]}, {\"claim\": \"You attribute the tiredness to coffee, not to sleep or workload\", \"citations\": [{\"uid\": \"JNL-001564\", \"quote\": \"Long walk by the cemetery hill. Maybe it's the coffee.\"}, {\"uid\": \"JNL-000638\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}]}, {\"claim\": \"The day before a snap is marked by cancelling contact and apologising for being short\", \"citations\": [{\"uid\": \"MSG-074188\", \"quote\": \"can't talk today\"}, {\"uid\": \"MSG-053807\", \"quote\": \"can't talk today\"}, {\"uid\": \"MSG-073732\", \"quote\": \"sorry if I was short\"}]}, {\"claim\": \"Rowan is consulted just before the snap, and you have noticed this yourself\", \"citations\": [{\"uid\": \"MSG-074189\", \"quote\": \"need to vent for a sec\"}, {\"uid\": \"JNL-001500\", \"quote\": \"Asked R. before asking anyone else. Again.\"}]}, {\"claim\": \"The snap on 21 November 2026 echoes the one on 21 November 2019, same day of the year\", \"citations\": [{\"uid\": \"JNL-000190\", \"quote\": \"Snapped at someone over nothing.\"}, {\"uid\": \"JNL-001563\", \"quote\": \"Snapped at someone over nothing.\"}]}], \"links\": [{\"from_uid\": \"CAL-004496\", \"to_uid\": \"JNL-001563\", \"relation\": \"same_story\", \"why\": \"Lunch with Dad on 2026-11-20 is followed by snapping on 2026-11-21.\"}, {\"from_uid\": \"CAL-004329\", \"to_uid\": \"JNL-001522\", \"relation\": \"same_story\", \"why\": \"Lunch with Dad on 2026-07-19 precedes the 2026-07-20 snap.\"}, {\"from_uid\": \"HLT-002757\", \"to_uid\": \"JNL-001522\", \"relation\": \"led_to\", \"why\": \"4.3 hours of sleep the night before the snap.\"}, {\"from_uid\": \"HLT-001995\", \"to_uid\": \"JNL-001205\", \"relation\": \"led_to\", \"why\": \"4.7 hours of sleep on the day of the 2024-06-17 snap.\"}, {\"from_uid\": \"CAL-003261\", \"to_uid\": \"JNL-001205\", \"relation\": \"same_story\", \"why\": \"The 2024-06-17 snap falls on an on-call week.\"}, {\"from_uid\": \"CAL-003137\", \"to_uid\": \"JNL-001169\", \"relation\": \"same_story\", \"why\": \"On-call from 2024-04-01, snap on 2024-04-05.\"}, {\"from_uid\": \"JNL-000638\", \"to_uid\": \"JNL-000639\", \"relation\": \"contradicts\", \"why\": \"You blame coffee while the watch recorded only 4.2 hours of sleep.\"}, {\"from_uid\": \"MSG-053807\", \"to_uid\": \"JNL-001169\", \"relation\": \"led_to\", \"why\": \"Withdrawal message earlier the same day, then the snap at 23:52.\"}, {\"from_uid\": \"MSG-074188\", \"to_uid\": \"JNL-001563\", \"relation\": \"led_to\", \"why\": \"'can't talk today' at midday, snap that evening.\"}, {\"from_uid\": \"JNL-000190\", \"to_uid\": \"JNL-001563\", \"relation\": \"repeats\", \"why\": \"Same 'Snapped at someone over nothing' entry on 21 November, seven years apart.\"}]}"
+}

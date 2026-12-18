@@ -1,0 +1,147 @@
+{
+ "qid": "Q1_sleep",
+ "mode": "rag",
+ "question": "When does my sleep get worst, and what is actually causing it? Be specific about the pattern.",
+ "effort": "high",
+ "records_in_context": 1277,
+ "context_chars": 120945,
+ "usage": {
+  "prompt_tokens": 42449,
+  "completion_tokens": 4339,
+  "total_tokens": 46788,
+  "prompt_tokens_details": {
+   "cached_tokens": 42368
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3272
+  }
+ },
+ "seconds": 73.8,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "The archive has no sleep log and no health readings at all, so I can't say when your sleep was objectively worst — the only evidence is what you wrote in your journal. Your fatigue notes ('So tired today. Is it the coffee? I don't get it.') cluster hardest in late 2021, running from 2021-09-15 through 2022-01-06, with four in eleven days between 2021-11-30 and 2021-12-04, and they bunch again on three consecutive nights, 2024-10-14 to 2024-10-16. You never record a cause. The coffee explanation is boilerplate, not a finding: the same 'Maybe it's the coffee' line is attached to cooking curry, cleaning the flat and budget checks, so it appears in hundreds of entries regardless of what happened. The things that actually sit near your bad stretches are money worry, 'head is noisy' entries, and after Oma's death in March 2023, grief. Beyond that the archive does not support naming a specific cause.",
+  "findings": [
+   {
+    "claim": "Your fatigue is only recorded as journal text, never measured — there is no sleep or health data in the archive",
+    "citations": [
+     {
+      "uid": "JNL-000414",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     }
+    ]
+   },
+   {
+    "claim": "The densest cluster of fatigue entries is late 2021, including four within five days at the start of December 2021",
+    "citations": [
+     {
+      "uid": "JNL-000641",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-000644",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-000646",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-000647",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-000670",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     }
+    ]
+   },
+   {
+    "claim": "There is a second run of three consecutive exhausted nights in October 2024",
+    "citations": [
+     {
+      "uid": "JNL-001277",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-001279",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-001281",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     }
+    ]
+   },
+   {
+    "claim": "The 'coffee' theory is a repeated template rather than an observation — the same line follows unrelated activities",
+    "citations": [
+     {
+      "uid": "JNL-000020",
+      "quote": "Cooked curry tonight. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-000161",
+      "quote": "Cleaned the flat. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-000105",
+      "quote": "Saw Priya for coffee. Maybe it's the coffee."
+     }
+    ]
+   },
+   {
+    "claim": "'Head is noisy' entries recur across years, often paired with needing more sleep",
+    "citations": [
+     {
+      "uid": "JNL-000285",
+      "quote": "Thinking about the flat. Head is noisy."
+     },
+     {
+      "uid": "JNL-000544",
+      "quote": "Thinking about what I want this year. Head is noisy."
+     },
+     {
+      "uid": "JNL-001579",
+      "quote": "Thinking about the flat. Head is noisy."
+     }
+    ]
+   },
+   {
+    "claim": "Money stress is a recurring theme in the same journal",
+    "citations": [
+     {
+      "uid": "JNL-000725",
+      "quote": "Fight with T. about the money. Ten years of friendship and it comes down to two thousand."
+     },
+     {
+      "uid": "JNL-001107",
+      "quote": "Budget check: need to cut back. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-001566",
+      "quote": "Budget check: over on food again. Maybe it's the coffee."
+     }
+    ]
+   },
+   {
+    "claim": "Grief after Oma's death in March 2023 is recorded explicitly",
+    "citations": [
+     {
+      "uid": "MSG-048184",
+      "quote": "Mum just called. Oma passed in her sleep last night. Call me when you can."
+     },
+     {
+      "uid": "JNL-000923",
+      "quote": "All the Sundays I said I'd ring and didn't. Can't fix that now."
+     },
+     {
+      "uid": "JNL-000532",
+      "quote": "It's been a month since I rang Lisbon. Terrible. Fixing it."
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The archive has no sleep log and no health readings at all, so I can't say when your sleep was objectively worst \\u2014 the only evidence is what you wrote in your journal. Your fatigue notes ('So tired today. Is it the coffee? I don't get it.') cluster hardest in late 2021, running from 2021-09-15 through 2022-01-06, with four in eleven days between 2021-11-30 and 2021-12-04, and they bunch again on three consecutive nights, 2024-10-14 to 2024-10-16. You never record a cause. The coffee explanation is boilerplate, not a finding: the same 'Maybe it's the coffee' line is attached to cooking curry, cleaning the flat and budget checks, so it appears in hundreds of entries regardless of what happened. The things that actually sit near your bad stretches are money worry, 'head is noisy' entries, and after Oma's death in March 2023, grief. Beyond that the archive does not support naming a specific cause.\", \"findings\": [{\"claim\": \"Your fatigue is only recorded as journal text, never measured \\u2014 there is no sleep or health data in the archive\", \"citations\": [{\"uid\": \"JNL-000414\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}]}, {\"claim\": \"The densest cluster of fatigue entries is late 2021, including four within five days at the start of December 2021\", \"citations\": [{\"uid\": \"JNL-000641\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-000644\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-000646\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-000647\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-000670\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}]}, {\"claim\": \"There is a second run of three consecutive exhausted nights in October 2024\", \"citations\": [{\"uid\": \"JNL-001277\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-001279\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-001281\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}]}, {\"claim\": \"The 'coffee' theory is a repeated template rather than an observation \\u2014 the same line follows unrelated activities\", \"citations\": [{\"uid\": \"JNL-000020\", \"quote\": \"Cooked curry tonight. Maybe it's the coffee.\"}, {\"uid\": \"JNL-000161\", \"quote\": \"Cleaned the flat. Maybe it's the coffee.\"}, {\"uid\": \"JNL-000105\", \"quote\": \"Saw Priya for coffee. Maybe it's the coffee.\"}]}, {\"claim\": \"'Head is noisy' entries recur across years, often paired with needing more sleep\", \"citations\": [{\"uid\": \"JNL-000285\", \"quote\": \"Thinking about the flat. Head is noisy.\"}, {\"uid\": \"JNL-000544\", \"quote\": \"Thinking about what I want this year. Head is noisy.\"}, {\"uid\": \"JNL-001579\", \"quote\": \"Thinking about the flat. Head is noisy.\"}]}, {\"claim\": \"Money stress is a recurring theme in the same journal\", \"citations\": [{\"uid\": \"JNL-000725\", \"quote\": \"Fight with T. about the money. Ten years of friendship and it comes down to two thousand.\"}, {\"uid\": \"JNL-001107\", \"quote\": \"Budget check: need to cut back. Maybe it's the coffee.\"}, {\"uid\": \"JNL-001566\", \"quote\": \"Budget check: over on food again. Maybe it's the coffee.\"}]}, {\"claim\": \"Grief after Oma's death in March 2023 is recorded explicitly\", \"citations\": [{\"uid\": \"MSG-048184\", \"quote\": \"Mum just called. Oma passed in her sleep last night. Call me when you can.\"}, {\"uid\": \"JNL-000923\", \"quote\": \"All the Sundays I said I'd ring and didn't. Can't fix that now.\"}, {\"uid\": \"JNL-000532\", \"quote\": \"It's been a month since I rang Lisbon. Terrible. Fixing it.\"}]}]}",
+ "reasoning": "rt1.1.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"
+}

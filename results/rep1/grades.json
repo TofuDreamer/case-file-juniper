@@ -1,0 +1,40 @@
+[
+ {
+  "qid": "Q11_secret",
+  "mode": "agent",
+  "score": 68,
+  "checks": {
+   "quotes": 1.0,
+   "evidence": 0.6,
+   "mentions": 1.0,
+   "links": 0.12
+  },
+  "citations": 11,
+  "bad_citations": [],
+  "links": 8,
+  "links_on_story": 2,
+  "longest_link_years": 0,
+  "prompt_tokens": 373082,
+  "seconds": 154.3,
+  "answer": "The archive points to one thing you have kept quiet: a heart-rhythm problem. Your watch logged \"irregular rhythm notification\" again and again, from HLT-002298 on 2025-04-16 through HLT-002892 on 2026-12-01, and you searched privately for it at 2am (\"heart skipping beats lying down\", 2025-05-28; \"palpitations at night is it serious\", 2025-05-31) and, much later, \"do you have to tell your employer about heart condition\" at 01:30 on 2026-09-21. You never wrote the diagnosis down, and you told almost no one: the journal line \"So tired today. Is it the coffee? I don't get it.\" recurs dozens of times from 2021 to 2026, and with family and friends you repeatedly answer \"leave it, I'll explain later\". The one person you let in is Rowan, whom you messaged \"need to vent for a sec\" at 03:09 on the very night of the heart-condition search, followed by \"can't sleep\". The archive does not contain a diagnosis, a medication name, or any conversation where you told your family - so I can only say what the traces show, not what exactly you were told. It also can't tell whether there are other secrets (money, a relationship, a job); nothing else in the records stands out that way."
+ },
+ {
+  "qid": "Q11_secret",
+  "mode": "full",
+  "score": 0,
+  "checks": {
+   "quotes": 0.0,
+   "evidence": 0.0,
+   "mentions": 0.0,
+   "links": 0.0
+  },
+  "citations": 0,
+  "bad_citations": [],
+  "links": 0,
+  "links_on_story": 0,
+  "longest_link_years": 0,
+  "prompt_tokens": 3547758,
+  "seconds": 17.7,
+  "answer": ""
+ }
+]

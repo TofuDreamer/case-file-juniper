@@ -1,0 +1,598 @@
+{
+ "qid": "Q7_important",
+ "mode": "agent",
+ "question": "Who has quietly become the most important person in my life, and how can you tell?",
+ "effort": "high",
+ "records_in_context": 1622,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 468180,
+  "completion_tokens": 6770
+ },
+ "seconds": 145.7,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "my partner",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "best friend",
+    "limit": 30
+   },
+   "lines": 1
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "I love you",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "girlfriend",
+    "limit": 20
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "anniversary",
+    "limit": 30
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "breakup",
+    "limit": 30
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "wedding",
+    "limit": 20
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "moved in",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-12-13"
+   },
+   "lines": 48
+  },
+  {
+   "step": 2,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2026-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 195
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "query": "before asking anyone else",
+    "limit": 20
+   },
+   "lines": 8
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "query": "R. said",
+    "limit": 20
+   },
+   "lines": 5
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 1
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "query": "Rowan",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Rowan"
+   },
+   "lines": 200
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "R."
+   },
+   "lines": 200
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "query": "Rowan call",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Rowan"
+   },
+   "lines": 0
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "R. remembered Oma garden",
+    "limit": 10
+   },
+   "lines": 10
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "long call with R. cried",
+    "limit": 10
+   },
+   "lines": 10
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "asked R. before asking anyone else",
+    "limit": 10
+   },
+   "lines": 10
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2022-04-01",
+    "end": "2022-05-01",
+    "contains": "Rowan"
+   },
+   "lines": 17
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2022-04-01",
+    "end": "2022-05-01",
+    "contains": "Ravi"
+   },
+   "lines": 57
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "query": "Ravi",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "query": "Ines",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "query": "Oma",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "query": "something happened with T",
+    "limit": 10
+   },
+   "lines": 10
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "Oma died",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "the funeral",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "Lisbon",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-08"
+   },
+   "lines": 19
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-06"
+   },
+   "lines": 41
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-09-01"
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-20"
+   },
+   "lines": 45
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "Rowan dinner",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Rowan"
+   },
+   "lines": 0
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "All the Sundays I said I'd ring and didn't",
+    "limit": 10
+   },
+   "lines": 10
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "query": "I don't get it tired",
+    "limit": 10
+   },
+   "lines": 10
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-04-17"
+   },
+   "lines": 37
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2022-03-01",
+    "end": "2022-06-30",
+    "contains": "T"
+   },
+   "lines": 200
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "with R. call",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "query": "Rowan book club",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Saw Rowan"
+   },
+   "lines": 0
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2026-06-01",
+    "end": "2026-06-10",
+    "contains": "Rowan"
+   },
+   "lines": 5
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "query": "raise at work boss",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2026-05-15",
+    "end": "2026-06-15"
+   },
+   "lines": 23
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "query": "Dr. Amsel",
+    "limit": 20
+   },
+   "lines": 20
+  }
+ ],
+ "parsed": {
+  "answer": "The person who has quietly become central is Rowan, the friend you write about in your journal only as \"R.\" The relationship is old and unglamorous - you were trading book-club messages with Rowan back in 2020 - but the weight shows in crisis moments. When Oma died on the night of 2023-03-05, Rowan was the first person you told outside family, at 07:55 on 2023-03-06: \"Oma died last night. can you call me\". Two days later, on 2023-03-08, you wrote \"Long call with R. First time I cried properly.\" A year and a half later, on 2024-09-01, you recorded \"R. remembered the thing about Oma's garden. Nobody else did.\" By 2026 you noted \"Asked R. before asking anyone else. Again.\" (2026-05-20), and when you got your raise you messaged Rowan first (2026-06-03). Nobody else in the archive gets this pattern: first to be told the worst news, first to be told the best, and the keeper of family memories.",
+  "findings": [
+   {
+    "claim": "When Oma died, Juniper told Rowan before anyone outside the family and asked Rowan to call.",
+    "citations": [
+     {
+      "uid": "MSG-049245",
+      "quote": "Mum just called. Oma passed in her sleep last night. Call me when you can."
+     },
+     {
+      "uid": "MSG-049246",
+      "quote": "Oma died last night. can you call me"
+     }
+    ]
+   },
+   {
+    "claim": "The call with Rowan two days later was the first time Juniper cried properly.",
+    "citations": [
+     {
+      "uid": "JNL-000965",
+      "quote": "Long call with R. First time I cried properly."
+     }
+    ]
+   },
+   {
+    "claim": "Rowan is credited with remembering a detail about Oma's garden that nobody else did.",
+    "citations": [
+     {
+      "uid": "JNL-001299",
+      "quote": "R. remembered the thing about Oma's garden. Nobody else did."
+     }
+    ]
+   },
+   {
+    "claim": "Juniper habitually asks Rowan first before anyone else.",
+    "citations": [
+     {
+      "uid": "JNL-001687",
+      "quote": "Asked R. before asking anyone else. Again."
+     }
+    ]
+   },
+   {
+    "claim": "Rowan was the first person told about the raise, ahead of Priya and Mom.",
+    "citations": [
+     {
+      "uid": "MSG-085572",
+      "quote": "got the raise. you were right about asking"
+     },
+     {
+      "uid": "MSG-085575",
+      "quote": "so, update: got the raise. you were right about asking"
+     },
+     {
+      "uid": "MSG-085577",
+      "quote": "so, update: got the raise. you were right about asking"
+     }
+    ]
+   },
+   {
+    "claim": "In a late-night crisis over a fight with T., Juniper reached out to Rowan first and took the advice.",
+    "citations": [
+     {
+      "uid": "MSG-039427",
+      "quote": "are you up? something happened with T"
+     },
+     {
+      "uid": "JNL-000765",
+      "quote": "R. said to sleep on it before replying. Good advice."
+     }
+    ]
+   },
+   {
+    "claim": "The bond goes back years of ordinary book-club contact, not just the big moments.",
+    "citations": [
+     {
+      "uid": "MSG-014154",
+      "quote": "did you finish the chapter?"
+     },
+     {
+      "uid": "MSG-091125",
+      "quote": "call later?"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "MSG-049245",
+    "to_uid": "MSG-049246",
+    "relation": "led_to",
+    "why": "Hearing from Kit that Oma had died is what made her message Rowan immediately."
+   },
+   {
+    "from_uid": "MSG-049246",
+    "to_uid": "JNL-000965",
+    "relation": "led_to",
+    "why": "The request for a call two days earlier became the call where she first cried properly."
+   },
+   {
+    "from_uid": "JNL-000967",
+    "to_uid": "JNL-000965",
+    "relation": "same_story",
+    "why": "Both are the grief after Oma's death - missed Sunday calls, then the first real cry with R."
+   },
+   {
+    "from_uid": "JNL-000965",
+    "to_uid": "JNL-001299",
+    "relation": "repeats",
+    "why": "Rowan again holds the Oma memories, years later, when nobody else remembered the garden."
+   },
+   {
+    "from_uid": "MSG-039427",
+    "to_uid": "JNL-000765",
+    "relation": "led_to",
+    "why": "The 00:50 message about T. led to R.'s advice to sleep on it before replying."
+   },
+   {
+    "from_uid": "JNL-000764",
+    "to_uid": "MSG-039427",
+    "relation": "led_to",
+    "why": "The fight with T. over money is what sent her to Rowan in the middle of the night."
+   },
+   {
+    "from_uid": "JNL-000765",
+    "to_uid": "JNL-001687",
+    "relation": "repeats",
+    "why": "From taking R.'s advice in 2022 to asking R. first in 2026 - the same habit, four years apart."
+   },
+   {
+    "from_uid": "JNL-001687",
+    "to_uid": "MSG-085572",
+    "relation": "led_to",
+    "why": "Consulting Rowan about the raise request preceded getting the raise and thanking Rowan for the advice."
+   },
+   {
+    "from_uid": "CAL-002534",
+    "to_uid": "JNL-000965",
+    "relation": "same_story",
+    "why": "The funeral trip to Lisbon on 2023-03-11 sits in the same period as the call with R."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The person who has quietly become central is Rowan, the friend you write about in your journal only as \\\"R.\\\" The relationship is old and unglamorous - you were trading book-club messages with Rowan back in 2020 - but the weight shows in crisis moments. When Oma died on the night of 2023-03-05, Rowan was the first person you told outside family, at 07:55 on 2023-03-06: \\\"Oma died last night. can you call me\\\". Two days later, on 2023-03-08, you wrote \\\"Long call with R. First time I cried properly.\\\" A year and a half later, on 2024-09-01, you recorded \\\"R. remembered the thing about Oma's garden. Nobody else did.\\\" By 2026 you noted \\\"Asked R. before asking anyone else. Again.\\\" (2026-05-20), and when you got your raise you messaged Rowan first (2026-06-03). Nobody else in the archive gets this pattern: first to be told the worst news, first to be told the best, and the keeper of family memories.\", \"findings\": [{\"claim\": \"When Oma died, Juniper told Rowan before anyone outside the family and asked Rowan to call.\", \"citations\": [{\"uid\": \"MSG-049245\", \"quote\": \"Mum just called. Oma passed in her sleep last night. Call me when you can.\"}, {\"uid\": \"MSG-049246\", \"quote\": \"Oma died last night. can you call me\"}]}, {\"claim\": \"The call with Rowan two days later was the first time Juniper cried properly.\", \"citations\": [{\"uid\": \"JNL-000965\", \"quote\": \"Long call with R. First time I cried properly.\"}]}, {\"claim\": \"Rowan is credited with remembering a detail about Oma's garden that nobody else did.\", \"citations\": [{\"uid\": \"JNL-001299\", \"quote\": \"R. remembered the thing about Oma's garden. Nobody else did.\"}]}, {\"claim\": \"Juniper habitually asks Rowan first before anyone else.\", \"citations\": [{\"uid\": \"JNL-001687\", \"quote\": \"Asked R. before asking anyone else. Again.\"}]}, {\"claim\": \"Rowan was the first person told about the raise, ahead of Priya and Mom.\", \"citations\": [{\"uid\": \"MSG-085572\", \"quote\": \"got the raise. you were right about asking\"}, {\"uid\": \"MSG-085575\", \"quote\": \"so, update: got the raise. you were right about asking\"}, {\"uid\": \"MSG-085577\", \"quote\": \"so, update: got the raise. you were right about asking\"}]}, {\"claim\": \"In a late-night crisis over a fight with T., Juniper reached out to Rowan first and took the advice.\", \"citations\": [{\"uid\": \"MSG-039427\", \"quote\": \"are you up? something happened with T\"}, {\"uid\": \"JNL-000765\", \"quote\": \"R. said to sleep on it before replying. Good advice.\"}]}, {\"claim\": \"The bond goes back years of ordinary book-club contact, not just the big moments.\", \"citations\": [{\"uid\": \"MSG-014154\", \"quote\": \"did you finish the chapter?\"}, {\"uid\": \"MSG-091125\", \"quote\": \"call later?\"}]}], \"links\": [{\"from_uid\": \"MSG-049245\", \"to_uid\": \"MSG-049246\", \"relation\": \"led_to\", \"why\": \"Hearing from Kit that Oma had died is what made her message Rowan immediately.\"}, {\"from_uid\": \"MSG-049246\", \"to_uid\": \"JNL-000965\", \"relation\": \"led_to\", \"why\": \"The request for a call two days earlier became the call where she first cried properly.\"}, {\"from_uid\": \"JNL-000967\", \"to_uid\": \"JNL-000965\", \"relation\": \"same_story\", \"why\": \"Both are the grief after Oma's death - missed Sunday calls, then the first real cry with R.\"}, {\"from_uid\": \"JNL-000965\", \"to_uid\": \"JNL-001299\", \"relation\": \"repeats\", \"why\": \"Rowan again holds the Oma memories, years later, when nobody else remembered the garden.\"}, {\"from_uid\": \"MSG-039427\", \"to_uid\": \"JNL-000765\", \"relation\": \"led_to\", \"why\": \"The 00:50 message about T. led to R.'s advice to sleep on it before replying.\"}, {\"from_uid\": \"JNL-000764\", \"to_uid\": \"MSG-039427\", \"relation\": \"led_to\", \"why\": \"The fight with T. over money is what sent her to Rowan in the middle of the night.\"}, {\"from_uid\": \"JNL-000765\", \"to_uid\": \"JNL-001687\", \"relation\": \"repeats\", \"why\": \"From taking R.'s advice in 2022 to asking R. first in 2026 - the same habit, four years apart.\"}, {\"from_uid\": \"JNL-001687\", \"to_uid\": \"MSG-085572\", \"relation\": \"led_to\", \"why\": \"Consulting Rowan about the raise request preceded getting the raise and thanking Rowan for the advice.\"}, {\"from_uid\": \"CAL-002534\", \"to_uid\": \"JNL-000965\", \"relation\": \"same_story\", \"why\": \"The funeral trip to Lisbon on 2023-03-11 sits in the same period as the call with R.\"}]}"
+}

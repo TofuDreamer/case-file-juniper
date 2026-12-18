@@ -1,0 +1,782 @@
+{
+ "qid": "Q9_unsaid",
+ "mode": "agent",
+ "question": "What have I said many times that I'd do, but never actually did? Is there anything I did follow through on?",
+ "effort": "high",
+ "records_in_context": 1903,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 527603,
+  "completion_tokens": 12806
+ },
+ "seconds": 299.0,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "I'm going to start",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "I finally did it",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "this time I will",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "I keep saying I'll",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Oma"
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Budget check need to cut back"
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "language lessons Dutch Portuguese"
+   },
+   "lines": 3
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "dog"
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "language school Portuguese lesson"
+   },
+   "lines": 2
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Oma died funeral"
+   },
+   "lines": 30
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "coffee shop spending money"
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "stretch yoga exercise"
+   },
+   "lines": 30
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "half marathon training run"
+   },
+   "lines": 19
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "quit my job"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "signed up registered booked actually did"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "therapy therapist"
+   },
+   "lines": 0
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "book reading finished"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "write it up shifts Noor"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "visit Mom Dad Portugal trip"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-12"
+   },
+   "lines": 28
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Lisbon Oma call her"
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Oma"
+   },
+   "lines": 3
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Half marathon result finish time 13.1"
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "I should stop drinking coffee"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Okafor pottery studio class"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "piano Clair de Lune lessons"
+   },
+   "lines": 2
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "follow-the-sun proposal"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-04-21"
+   },
+   "lines": 52
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "learn Portuguese properly someday"
+   },
+   "lines": 2
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "promise"
+   },
+   "lines": 1
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "I really should"
+   },
+   "lines": 40
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "never actually did it"
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "LANGUAGE"
+   },
+   "lines": 0
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "FLIGHT"
+   },
+   "lines": 0
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Want to read more"
+   },
+   "lines": 158
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Sunday"
+   },
+   "lines": 4
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "SCHOOL"
+   },
+   "lines": 0
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 1
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "shifts week-long tired work hours"
+   },
+   "lines": 30
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "Kit says Oma keeps asking about me"
+   },
+   "lines": 20
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Oma"
+   },
+   "lines": 62
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Oma Ines"
+   },
+   "lines": 29
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Lisbon"
+   },
+   "lines": 1
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2024-12-31",
+    "contains": "Yoga"
+   },
+   "lines": 200
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2025-12-31",
+    "contains": "Book club"
+   },
+   "lines": 200
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Lisbon flight trip visiting"
+   },
+   "lines": 30
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "eulogy"
+   },
+   "lines": 1
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "Okafor email sent pottery wheel"
+   },
+   "lines": 2
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "piano practice piece"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "shifts changed fixed schedule Ravi manager"
+   },
+   "lines": 20
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "Portuguese aprender obrigada fala"
+   },
+   "lines": 1
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "cancel subscription stop paying"
+   },
+   "lines": 30
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "start writing write a book someday"
+   },
+   "lines": 30
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "go back to Lisbon visit her"
+   },
+   "lines": 30
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "phrasebook Obrigada"
+   },
+   "lines": 1
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "vacation time off booked flight hotel"
+   },
+   "lines": 30
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Kit Mom Oma garden Lisbon house"
+   },
+   "lines": 30
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "drive road trip actually went camping"
+   },
+   "lines": 20
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "Clair de Lune"
+   },
+   "lines": 1
+  }
+ ],
+ "parsed": {
+  "answer": "The promise you made most often and never kept was calling Oma every Sunday: you first wrote it on 2019-02-10, missed it again by 2019-11-03, resolved again on 2022-12-30 (\"2023: call her every Sunday. No excuses.\"), and Oma died on 2023-03-05/06 with you noting on 2023-03-12 that you couldn't fix it now. The calendar shows dozens of 'Call Oma (Lisbon)' entries from 2019 to the last one on 2023-01-06, and Oma herself kept writing \"When do you come to Lisbon?\". Learning her language was the same story: you said it in 2019, bought a phrasebook in 2020 and got no further than \"Obrigada\", promised lessons in 2021 (\"for real\"), and were still saying \"maybe a proper course\" in 2024, with no language-school payment anywhere in the money records. The work-schedule complaint also repeated for years (2021, 2022, 2025) without you ever writing it up. There are two clear follow-throughs: you took the Lumen job in September 2020 and noted the 25-minute commute in 2021, and you trained from January to April 2024 and finished the Harbor Half on 2024-04-21 in 2:04:31 (\"Did it.\").",
+  "findings": [
+   {
+    "claim": "Calling Oma every Sunday was promised repeatedly from 2019 to 2022 and never became a habit.",
+    "citations": [
+     {
+      "uid": "JNL-000032",
+      "quote": "Note to self: call Oma every Sunday. She sounded lonely."
+     },
+     {
+      "uid": "JNL-000184",
+      "quote": "Missed Sunday call again. Every week, I mean it this time."
+     },
+     {
+      "uid": "JNL-000535",
+      "quote": "It's been a month since I rang Lisbon. Terrible. Fixing it."
+     },
+     {
+      "uid": "JNL-000857",
+      "quote": "Haven't called her since spring. I keep meaning to."
+     },
+     {
+      "uid": "JNL-000925",
+      "quote": "2023: call her every Sunday. No excuses."
+     }
+    ]
+   },
+   {
+    "claim": "The repeated call plans ended with Oma's death in March 2023, which you recorded as final regret.",
+    "citations": [
+     {
+      "uid": "MSG-042492",
+      "quote": "Call me when you have time, no rush."
+     },
+     {
+      "uid": "MSG-049246",
+      "quote": "Oma died last night. can you call me"
+     },
+     {
+      "uid": "JNL-000967",
+      "quote": "All the Sundays I said I'd ring and didn't. Can't fix that now."
+     }
+    ]
+   },
+   {
+    "claim": "Learning Portuguese to talk with Oma was said at least four times across 2019-2024 and never acted on.",
+    "citations": [
+     {
+      "uid": "MSG-007592",
+      "quote": "I want to be able to talk to Oma in her own language"
+     },
+     {
+      "uid": "JNL-000250",
+      "quote": "Bought a phrasebook. Obrigada is as far as I got."
+     },
+     {
+      "uid": "MSG-026248",
+      "quote": "if I don't start lessons this year someone has to shame me"
+     },
+     {
+      "uid": "MSG-028031",
+      "quote": "signing up at the language school this autumn, for real"
+     },
+     {
+      "uid": "MSG-060385",
+      "quote": "maybe a proper course before I go back to Lisbon"
+     }
+    ]
+   },
+   {
+    "claim": "The eulogy regret over not speaking her language came right after Oma's funeral.",
+    "citations": [
+     {
+      "uid": "JNL-000970",
+      "quote": "Couldn't follow half the eulogy. Should have learned years ago."
+     },
+     {
+      "uid": "CAL-002534",
+      "quote": "Funeral, Lisbon (flight 06:10)"
+     }
+    ]
+   },
+   {
+    "claim": "Complaining about shifts and promising to write them up spans 2021 to 2025 without a completed write-up.",
+    "citations": [
+     {
+      "uid": "JNL-000616",
+      "quote": "Drafted a note to management about the schedule. Deleted it."
+     },
+     {
+      "uid": "MSG-040977",
+      "quote": "going to bring it up at my next 1:1, the week-long shifts are insane"
+     },
+     {
+      "uid": "MSG-075853",
+      "quote": "if nobody fixes the shifts I'll write it up. promise"
+     }
+    ]
+   },
+   {
+    "claim": "The half marathon is a promise you did keep, with entry, training, race and result all in the archive.",
+    "citations": [
+     {
+      "uid": "MSG-055681",
+      "quote": "thinking about a half next spring. thoughts?"
+     },
+     {
+      "uid": "MNY-004908",
+      "quote": "Card payment HARBOR HALF ENTRY -45.00"
+     },
+     {
+      "uid": "CAL-003178",
+      "quote": "Harbor Half (start 8:00, wave C)"
+     },
+     {
+      "uid": "JNL-001220",
+      "quote": "2:04:31. Legs are gone. Did it."
+     }
+    ]
+   },
+   {
+    "claim": "You also followed through on the 2020 job move, which you had weighed explicitly as a decision.",
+    "citations": [
+     {
+      "uid": "DCN-000001",
+      "quote": "Decision: accept the offer from Lumen Freight. Why: (1) commute drops from 70 min to 25 min, (2) I get to work on the ML demand-forecasting project, (3) salary +15%."
+     },
+     {
+      "uid": "MSG-020479",
+      "quote": "they offered me the Lumen job. I'm taking it"
+     },
+     {
+      "uid": "JNL-000477",
+      "quote": "Door to door in 25 minutes now. Best part of the new job honestly."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "JNL-000032",
+    "to_uid": "JNL-000184",
+    "relation": "repeats",
+    "why": "Same Sunday-call promise made again after it was missed."
+   },
+   {
+    "from_uid": "JNL-000925",
+    "to_uid": "JNL-000967",
+    "relation": "outcome_of",
+    "why": "The New Year's 'no excuses' plan ended in the admission that the Sundays were never rung."
+   },
+   {
+    "from_uid": "MSG-049246",
+    "to_uid": "JNL-000967",
+    "relation": "led_to",
+    "why": "Her death six days earlier is what made the missed calls unfixable."
+   },
+   {
+    "from_uid": "MSG-042492",
+    "to_uid": "JNL-000857",
+    "relation": "same_story",
+    "why": "Oma asks her to call while she journals that she hasn't called since spring."
+   },
+   {
+    "from_uid": "MSG-007592",
+    "to_uid": "MSG-028031",
+    "relation": "repeats",
+    "why": "The wish to speak Oma's language became the 2021 language-school promise."
+   },
+   {
+    "from_uid": "JNL-000250",
+    "to_uid": "MSG-028031",
+    "relation": "repeats",
+    "why": "The phrasebook stall is repeated as a fresh resolve to sign up."
+   },
+   {
+    "from_uid": "MSG-028031",
+    "to_uid": "MSG-060385",
+    "relation": "repeats",
+    "why": "The same intention resurfaces years later as 'maybe a proper course'."
+   },
+   {
+    "from_uid": "JNL-000970",
+    "to_uid": "MSG-060385",
+    "relation": "led_to",
+    "why": "Regret at the eulogy precedes the talk of a course before returning to Lisbon."
+   },
+   {
+    "from_uid": "JNL-000616",
+    "to_uid": "MSG-075853",
+    "relation": "repeats",
+    "why": "A deleted note to management in 2021 becomes a 2025 promise to write it up."
+   },
+   {
+    "from_uid": "MSG-040977",
+    "to_uid": "MSG-075853",
+    "relation": "repeats",
+    "why": "The 1:1 plan about shifts recurs as the same unresolved pledge."
+   },
+   {
+    "from_uid": "MSG-055681",
+    "to_uid": "MNY-004908",
+    "relation": "led_to",
+    "why": "Thinking about a half in 2023 leads to paying the entry fee in January 2024."
+   },
+   {
+    "from_uid": "CAL-003178",
+    "to_uid": "JNL-001220",
+    "relation": "led_to",
+    "why": "The race itself produced the 2:04:31 finish note the same evening."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The promise you made most often and never kept was calling Oma every Sunday: you first wrote it on 2019-02-10, missed it again by 2019-11-03, resolved again on 2022-12-30 (\\\"2023: call her every Sunday. No excuses.\\\"), and Oma died on 2023-03-05/06 with you noting on 2023-03-12 that you couldn't fix it now. The calendar shows dozens of 'Call Oma (Lisbon)' entries from 2019 to the last one on 2023-01-06, and Oma herself kept writing \\\"When do you come to Lisbon?\\\". Learning her language was the same story: you said it in 2019, bought a phrasebook in 2020 and got no further than \\\"Obrigada\\\", promised lessons in 2021 (\\\"for real\\\"), and were still saying \\\"maybe a proper course\\\" in 2024, with no language-school payment anywhere in the money records. The work-schedule complaint also repeated for years (2021, 2022, 2025) without you ever writing it up. There are two clear follow-throughs: you took the Lumen job in September 2020 and noted the 25-minute commute in 2021, and you trained from January to April 2024 and finished the Harbor Half on 2024-04-21 in 2:04:31 (\\\"Did it.\\\").\", \"findings\": [{\"claim\": \"Calling Oma every Sunday was promised repeatedly from 2019 to 2022 and never became a habit.\", \"citations\": [{\"uid\": \"JNL-000032\", \"quote\": \"Note to self: call Oma every Sunday. She sounded lonely.\"}, {\"uid\": \"JNL-000184\", \"quote\": \"Missed Sunday call again. Every week, I mean it this time.\"}, {\"uid\": \"JNL-000535\", \"quote\": \"It's been a month since I rang Lisbon. Terrible. Fixing it.\"}, {\"uid\": \"JNL-000857\", \"quote\": \"Haven't called her since spring. I keep meaning to.\"}, {\"uid\": \"JNL-000925\", \"quote\": \"2023: call her every Sunday. No excuses.\"}]}, {\"claim\": \"The repeated call plans ended with Oma's death in March 2023, which you recorded as final regret.\", \"citations\": [{\"uid\": \"MSG-042492\", \"quote\": \"Call me when you have time, no rush.\"}, {\"uid\": \"MSG-049246\", \"quote\": \"Oma died last night. can you call me\"}, {\"uid\": \"JNL-000967\", \"quote\": \"All the Sundays I said I'd ring and didn't. Can't fix that now.\"}]}, {\"claim\": \"Learning Portuguese to talk with Oma was said at least four times across 2019-2024 and never acted on.\", \"citations\": [{\"uid\": \"MSG-007592\", \"quote\": \"I want to be able to talk to Oma in her own language\"}, {\"uid\": \"JNL-000250\", \"quote\": \"Bought a phrasebook. Obrigada is as far as I got.\"}, {\"uid\": \"MSG-026248\", \"quote\": \"if I don't start lessons this year someone has to shame me\"}, {\"uid\": \"MSG-028031\", \"quote\": \"signing up at the language school this autumn, for real\"}, {\"uid\": \"MSG-060385\", \"quote\": \"maybe a proper course before I go back to Lisbon\"}]}, {\"claim\": \"The eulogy regret over not speaking her language came right after Oma's funeral.\", \"citations\": [{\"uid\": \"JNL-000970\", \"quote\": \"Couldn't follow half the eulogy. Should have learned years ago.\"}, {\"uid\": \"CAL-002534\", \"quote\": \"Funeral, Lisbon (flight 06:10)\"}]}, {\"claim\": \"Complaining about shifts and promising to write them up spans 2021 to 2025 without a completed write-up.\", \"citations\": [{\"uid\": \"JNL-000616\", \"quote\": \"Drafted a note to management about the schedule. Deleted it.\"}, {\"uid\": \"MSG-040977\", \"quote\": \"going to bring it up at my next 1:1, the week-long shifts are insane\"}, {\"uid\": \"MSG-075853\", \"quote\": \"if nobody fixes the shifts I'll write it up. promise\"}]}, {\"claim\": \"The half marathon is a promise you did keep, with entry, training, race and result all in the archive.\", \"citations\": [{\"uid\": \"MSG-055681\", \"quote\": \"thinking about a half next spring. thoughts?\"}, {\"uid\": \"MNY-004908\", \"quote\": \"Card payment HARBOR HALF ENTRY -45.00\"}, {\"uid\": \"CAL-003178\", \"quote\": \"Harbor Half (start 8:00, wave C)\"}, {\"uid\": \"JNL-001220\", \"quote\": \"2:04:31. Legs are gone. Did it.\"}]}, {\"claim\": \"You also followed through on the 2020 job move, which you had weighed explicitly as a decision.\", \"citations\": [{\"uid\": \"DCN-000001\", \"quote\": \"Decision: accept the offer from Lumen Freight. Why: (1) commute drops from 70 min to 25 min, (2) I get to work on the ML demand-forecasting project, (3) salary +15%.\"}, {\"uid\": \"MSG-020479\", \"quote\": \"they offered me the Lumen job. I'm taking it\"}, {\"uid\": \"JNL-000477\", \"quote\": \"Door to door in 25 minutes now. Best part of the new job honestly.\"}]}], \"links\": [{\"from_uid\": \"JNL-000032\", \"to_uid\": \"JNL-000184\", \"relation\": \"repeats\", \"why\": \"Same Sunday-call promise made again after it was missed.\"}, {\"from_uid\": \"JNL-000925\", \"to_uid\": \"JNL-000967\", \"relation\": \"outcome_of\", \"why\": \"The New Year's 'no excuses' plan ended in the admission that the Sundays were never rung.\"}, {\"from_uid\": \"MSG-049246\", \"to_uid\": \"JNL-000967\", \"relation\": \"led_to\", \"why\": \"Her death six days earlier is what made the missed calls unfixable.\"}, {\"from_uid\": \"MSG-042492\", \"to_uid\": \"JNL-000857\", \"relation\": \"same_story\", \"why\": \"Oma asks her to call while she journals that she hasn't called since spring.\"}, {\"from_uid\": \"MSG-007592\", \"to_uid\": \"MSG-028031\", \"relation\": \"repeats\", \"why\": \"The wish to speak Oma's language became the 2021 language-school promise.\"}, {\"from_uid\": \"JNL-000250\", \"to_uid\": \"MSG-028031\", \"relation\": \"repeats\", \"why\": \"The phrasebook stall is repeated as a fresh resolve to sign up.\"}, {\"from_uid\": \"MSG-028031\", \"to_uid\": \"MSG-060385\", \"relation\": \"repeats\", \"why\": \"The same intention resurfaces years later as 'maybe a proper course'.\"}, {\"from_uid\": \"JNL-000970\", \"to_uid\": \"MSG-060385\", \"relation\": \"led_to\", \"why\": \"Regret at the eulogy precedes the talk of a course before returning to Lisbon.\"}, {\"from_uid\": \"JNL-000616\", \"to_uid\": \"MSG-075853\", \"relation\": \"repeats\", \"why\": \"A deleted note to management in 2021 becomes a 2025 promise to write it up.\"}, {\"from_uid\": \"MSG-040977\", \"to_uid\": \"MSG-075853\", \"relation\": \"repeats\", \"why\": \"The 1:1 plan about shifts recurs as the same unresolved pledge.\"}, {\"from_uid\": \"MSG-055681\", \"to_uid\": \"MNY-004908\", \"relation\": \"led_to\", \"why\": \"Thinking about a half in 2023 leads to paying the entry fee in January 2024.\"}, {\"from_uid\": \"CAL-003178\", \"to_uid\": \"JNL-001220\", \"relation\": \"led_to\", \"why\": \"The race itself produced the 2:04:31 finish note the same evening.\"}]}"
+}

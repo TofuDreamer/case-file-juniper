@@ -1,0 +1,28 @@
+{
+ "qid": "Q4_reversal",
+ "mode": "rag",
+ "question": "Which of my strong convictions later reversed? Show what I said before and what actually happened after.",
+ "effort": "high",
+ "records_in_context": 1124,
+ "context_chars": 120240,
+ "usage": {
+  "prompt_tokens": 39346,
+  "completion_tokens": 641,
+  "total_tokens": 39987,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 445
+  }
+ },
+ "seconds": 14.0,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "The archive does not contain a supported case of a strong conviction that later reversed. Across 2019-01-01 to 2026-12-09, the messages are almost entirely routine one-liners such as \"pretty good actually, long day\" and \"the meeting ran over, pretty good actually\", and the journal entries are mostly generic reflections. The few substantive journal entries do not pair a stated belief with a later contradicting event: JNL-000725 (2022-04-17) records a fight with T. about money, JNL-000923 (2023-03-12) regrets not ringing on Sundays, and JNL-001409 (2025-06-01) describes six weeks in Wrenport. No earlier record states a conviction that these later records reverse or contradict, so I cannot show a before-and-after without inventing one.",
+  "findings": [],
+  "links": []
+ },
+ "raw": "{\"answer\": \"The archive does not contain a supported case of a strong conviction that later reversed. Across 2019-01-01 to 2026-12-09, the messages are almost entirely routine one-liners such as \\\"pretty good actually, long day\\\" and \\\"the meeting ran over, pretty good actually\\\", and the journal entries are mostly generic reflections. The few substantive journal entries do not pair a stated belief with a later contradicting event: JNL-000725 (2022-04-17) records a fight with T. about money, JNL-000923 (2023-03-12) regrets not ringing on Sundays, and JNL-001409 (2025-06-01) describes six weeks in Wrenport. No earlier record states a conviction that these later records reverse or contradict, so I cannot show a before-and-after without inventing one.\", \"findings\": [], \"links\": []}",
+ "reasoning": "rt1.prd1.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"
+}

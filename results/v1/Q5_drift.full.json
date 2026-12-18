@@ -1,0 +1,63 @@
+{
+ "qid": "Q5_drift",
+ "mode": "full",
+ "question": "Who did I drift apart from, when did it start, and what happened between us?",
+ "effort": "high",
+ "records_in_context": 106565,
+ "context_chars": 9855470,
+ "usage": {
+  "prompt_tokens": 3482164,
+  "completion_tokens": 1326,
+  "total_tokens": 3483490,
+  "prompt_tokens_details": {
+   "cached_tokens": 3482112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 971
+  }
+ },
+ "seconds": 82.2,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "You drifted apart from Tomas. The break began with a 2,000 transfer to him on 2021-11-20, which you sent as a loan with the note that spring repayment was fine. It hardened into a real rupture by 2022-04-17, when you wrote that a ten-year friendship had come down to two thousand; Tomas replied that he had thought it was a gift and could not believe you were keeping score. After that, his messages become rare and distant rather than warm, down to a birthday note in 2026 saying only that he hoped you were well.",
+  "findings": [
+   {
+    "citations": [
+     {
+      "quote": "Transfer to T. BERG -2000.00 ref: until spring",
+      "uid": "MNY-002729"
+     },
+     {
+      "quote": "sent it. pay me back whenever, spring is fine",
+      "uid": "MSG-033755"
+     }
+    ],
+    "claim": "The conflict centered on a 2,000 loan you sent Tomas on 2021-11-20."
+   },
+   {
+    "citations": [
+     {
+      "quote": "Fight with T. about the money. Ten years of friendship and it comes down to two thousand.",
+      "uid": "JNL-000725"
+     },
+     {
+      "quote": "I honestly thought that was a gift. I can't believe you're keeping score.",
+      "uid": "MSG-038421"
+     }
+    ],
+    "claim": "By 2022-04-17 the loan had become an explicit fight about money and the value of a ten-year friendship."
+   },
+   {
+    "citations": [
+     {
+      "quote": "happy birthday. hope you're well.",
+      "uid": "MSG-080845"
+     }
+    ],
+    "claim": "After the rupture, Tomas's contact became sparse and distant, as shown by his minimal birthday message in 2026."
+   }
+  ]
+ },
+ "raw": "{\"answer\":\"You drifted apart from Tomas. The break began with a 2,000 transfer to him on 2021-11-20, which you sent as a loan with the note that spring repayment was fine. It hardened into a real rupture by 2022-04-17, when you wrote that a ten-year friendship had come down to two thousand; Tomas replied that he had thought it was a gift and could not believe you were keeping score. After that, his messages become rare and distant rather than warm, down to a birthday note in 2026 saying only that he hoped you were well.\",\"findings\":[{\"citations\":[{\"quote\":\"Transfer to T. BERG -2000.00 ref: until spring\",\"uid\":\"MNY-002729\"},{\"quote\":\"sent it. pay me back whenever, spring is fine\",\"uid\":\"MSG-033755\"}],\"claim\":\"The conflict centered on a 2,000 loan you sent Tomas on 2021-11-20.\"},{\"citations\":[{\"quote\":\"Fight with T. about the money. Ten years of friendship and it comes down to two thousand.\",\"uid\":\"JNL-000725\"},{\"quote\":\"I honestly thought that was a gift. I can't believe you're keeping score.\",\"uid\":\"MSG-038421\"}],\"claim\":\"By 2022-04-17 the loan had become an explicit fight about money and the value of a ten-year friendship.\"},{\"citations\":[{\"quote\":\"happy birthday. hope you're well.\",\"uid\":\"MSG-080845\"}],\"claim\":\"After the rupture, Tomas's contact became sparse and distant, as shown by his minimal birthday message in 2026.\"}]}",
+ "reasoning": "rt1.1.gzcpQ9/ryenIg5O5Q1a1ShOx4Wp4ZJj06x3Kx0n/+J4GgxlsNeYQKaGOsSv3wkQCnInamCq65OeRV8SRgktOMopvWC+OnspD5Z+t/QYXUTKVX4sj0QxPbe7cBL0Iwi6UfPtbBOIv3+cOuN1eOlL5VM4dCf4HMC2/Z3WprTNrczHM6kPH+l9m03LWfkAYfld9HVL4fzBgNj+cHKqICnBPupEu7OACBvt346JS63pHqfDhH8liSX8BkgBAT7XMopnR5Vr8g6sAvPKvnkpzvQAGNATtCX333/Z9pztqZCcdj4R7183WtXWsi2AJUJJnWU7cF+zQcnLPRQPsU60O1xYLwadwzO4is+XiRJAa/hgEyl0KTcRy6OBT1XKiMdmxQo70zK3Qi40qMYA5p0skmHrfiGRGrbiVJpj0v9oB+bN2CHckdeSP9Sq0Ymmjug5KernVVZds+Lkq94/vTohSmBniuZaE7mXuhD9Z5ZR4ozyM/JUCAKH+3k3X1uI8yGyDd5czUtU444Km0CnuztehWoEr3Jx02LvcMbEdEhhadV+Ekv1zn+1q4E4LEFuWRVS6S/YUHyMDk5g/MYJxGAAb19HbATQ/crBKTgXWpnp8LMT8pRxq3fstFUP0hL3B/kFUvdobmYX4k4WPhCEKtxILLLjlrGIKN4z+1gu4HY/cWMij88XGoKRxZEOuAQTXu3R7mS6JP7/Jv2s8b6EwKNhIzIzWGuhkoCfqgaiCVR1qBgrOEuqws5ZH0yQcwqBF0vI2wNXhpXjTTc+zLOMRi4+3EykgxMEuvimmVD+MvkUiHk+wAypJcoe7gv6WjpTSmAJUC0C8fw06seum3rAQXXNvV9z0oKI+4PYW9g62CJeXOplmhx1koe6K8040Zu1E8Yz6+WItL99khu5hl8oRSyMOynNtV6RauA8BPn6MhuMfSQXfWRHn4E2H8w8RWRadM/L+fOTvvflxMmPxz61zk3T+hVxABNTGSMQf7S6OS62ClMt1UXLoO+qvbtCmWazSyCVVt0Y8bmDC9nPLALTSPdYGO7NisQTAFtyiC+1fo7jBp/LEzIfnU3oji36n/cWZLnT5nIRz1cPOwq4WpKTY5V+zwHNGh76rts6/Ad+Rc6TXZ7+FgukB4ukcNCoo3VZk/zOEt8wmR3phYnL3DLR5wsSFI/Hpeaw79TZBIQsvm29I/x1AcgNQweKzNzjyov6Sn4FDSUpiOABdwR6qcKEbkfL7Yz4Hqi1UhaffenDUmfiU2MxG5erIC0dBB+8UaQz+X2okPtx1Bq9N7fhDlBba75ZkE40ycMR0B2Kl43QFvA4DiQ9JUuzEh/lUo5tP1IOnzToXLBbrCDdkc3KvRHD8XSgG55x21dTy1GVBFWy06gpERO5ka1Bqyj0x++T7yWIBVF650bYYX6KAGSraNxGlGmbJp1XNMTnPkR0Mbt6S6AFRxU0AHs2VvtVXkWyUfCh5fYfgSiG5HTCWftf4F3NT8/WWZOBEcYTxClMX4cj+urMYcWmvLSBO9vmxgzFLIoQVhhEMqi9Cv/ezER8LoelCpyNqPy5qu3f1cdmjh/wPFOZ8qsXji++x+W3+Eg/VnE/Z8Lxuw6zX8TlrioiOcTQRKHJUK/kRQI9XaqNJxieifJT7KX4apHZcOpUhqcI3GEHt5ekjcQA8zizjgSIQEmm4uOIv2fUTJWv2iVkTXtH5v+leedL6MrkHu12QtBKvQx0VxWXlNC6Ji7gkJ6uP6SW3UoPCgXIJi7M0rV2daHNcbOIAlxYMDGMjZ+wxTEDPSq6C/jhTboeWIwpgCEei46INjjhtYEbCzHYKyt4TtjLS6dN1QSek8da3++aTp3tRUznwOHK6q5gtZ0NuK3CHSi36/BBL/2VtPTFstpNvz7v8aZqQ44aWajASoY8dKxLpwStIYYVeh4oGhTNUZrMuUF/4HG0REjApCe0wCJkYj/E/a0y+xB604A4OUwUOqdq3BgWhTs6RBUKW8CfDhmvlQNyPefGozordxQo9/q1M4vvdF+5eEq/jxYc6xbaZdRCWWMlj8Taoq/a8dU6vE7PMuhKAB7q3VV2VTN0Nxich85IS+pAN8wjwzDnrDcodWhWbmrsR60315Za45t9q2Umei9zfJx7OrcF8jiri2LkJmQt2gFZWQ8UfggIz4ok56N0IEe68KKqG9i8zS20hf02lBJCLY0QzqgcyyyR6qYhCHqniDeqccdSBLIz8ZJ0tC3IZUU7EJlE6O0LrA4uHwmthDQIAqxdnDXokLdEG+OQv+nEfimRZbVPnemrZ1e/XUOFfwiiG/n6Xzq1WjPG/EIayAhXZ7o6C4eSk2H8EP4TZfjBY26fckN7XB3Xm5PBkjJmJT/0SGlls0RLLvz+Lqq7nBS6Dx4LcMQE45FsewJV74T++n+4+lf6dqsLbd8+FTsNvP+Z0NjXem9EQzBlhmGC1HsvLoJrW9fJSL+ft261LSpy4kC0n1J4rrYxIbOL5uTDdenl++zLrEY4gPNDNXCVILOiTVjQZGjdzSLMJo/f+zy8LwVDxThbzr1B7pg1PUdj+Qpv7rFBg+5ySPi285FxqtRpPVAjBGowPTwK9gdszDudTLTgadv5C9xjU8wP1nl2OoFH/ZMrAhn77WOM4KLz/MR9fv1N5DZ3Dz2PGeHdMKzETJF32NzGZi2V7tTzmtzX89W4Q8uIw8DYk5SMZAo/MyZ3y2FwoHYQzzdJJZerv/rkV5iPeEz3dNNf7zp9MJEzn/Ed6iP6glFtz6C9/bf7Kv+a+xHLEunAE5ad0cUV24raBMGjBimicGGomAawkatTpoBP1qkvXIffzx9789TlzTpt8MGObJpWujlExper0HJw7lPzpEj4zauzryAhoVZYa+DMXotjcy7Ee/bMpCOoSs8oAvGpR8IF+mxuz5+i1k4L3Rv4+Pk1NirvxSJm4axMDaGLEJlDEjFp/SJ3NrmN1fFwLSOrme65YjPa+CxLCWliKEaOokof5KHGedVwWMKPxjaLgw/5EMDm2U0yOT5iTlChFU+ldOcRqIEsRG8mE5TyO+TtInXmm4uDHGRJuOh5hrbNktBfNYxU2xPx0vSs4rN70rxV7LMA2SflGZb38v0Jj1wo1AY9BqoxRI3pQ6Qd56J6VcIsdaPj/+7GZS2GNqg+jkFm78hgZmWfADeXopkJotHU0r3fxHAAFYherS55bxUjP0OtPj4vzx2isoldmXIC6P5rekHs/AXgssY2lqJuo+WROu3bS179B6JuWLQdiFN8e2LRfdpCtjDG65BTAcaVhE3xrlH46FuQcC+WyLbYgFHsA0gWN3muI6Y38xhm4qWewErm8JiDaeSzpv5s9BGYS73T3wH7XK+8t8jjC3Ak09KWtCDZM/XuBEYLvYzUbJTQtsvCFbvTzsVInh38yMu9Q+MdgvJZzyZ26YM1XtameKH3X98dgn7BKzoEx7HPIzlfWf8aQsUvpa6ss8cn1+ozR3PYy+yNnvtNJD7VcAcRm6P727HmpDo8lQbMlu5YBen6mSSqJykVwAspi20dkFHTfqBr4bfJmDdaxUzp4k8MqdA6hRouToaMIqN9YzSNz2oBB+XYJ2huN8Qf71oB+DuXThx+2dpGPIoemJ7taRgsSbxso0Wvkf9w2BgLsi6adEiThPZ6DO3UomJV2D/ISsgIrHwi46Htzc3RZJvCq2lg77UgYfPjUb3v8KXeN5g2i82XQk5/DpSnFxRSYtVoU2K+lEP39yIDQo8W2kxVb+eGV8qhRtVH67lP6uqs5rXyzdmTe5WPlzVEOXifigyXg61nmSDVCweRKC+XqV/YIXED3oTyXJGzhRWEsBEAo3iHwBRploQbr23ZnHTpbkdfpji7UnraRnbOvuNwN1eX3YxHGIH75jiIFui70dyFLPbP/3zWjxbilvtZw9ALXd1q2C/mHSADXwP7yasWZSbcFKWsPgE3kJ24QjFN/4FAQc/1ocx9SqZ2dANRqAY91HJyG1q2ramvUR+VraA+598JRD5don5GDpeyBpUeR5u70J2eIK13mlyAawnbiiaExmS/4uiDjkzHIDOw/7x/RBv41DWgWX0EYtmtBWNnK2WrOSgmazjtTtF5r9dVGoAeraF7eCL8hDaA0iob9/Fn6zevXAxoMvfsqjaLLgBdjeL2ywOQBxOv1oKduLdhPOwjsSwVdUhMFjpIHw0LI2RkKdtACUwlYB6XV0T+wZvYljbtOiHKK19m+Qnj3BP21cz8GLQxOLR6ldXveHsInoWXRN+fV4JgjNlb8E+LO/xM/WpoNxhe+7y+q8OwIBvjlXB/Y9QhQRZ17gGu0l6ECJ1blT8PHstb7IJus5NeYQJDOh72i6yFXE6xGdyK9kdroegT36jTT20P/YiJnWfgsiLMEEtKnis1rCHHH15evcehNaKJekUM+FU7SnWyIcOvXjEFk5skeiUwZwpqvztQK0H/vInQU8bd5miJ5cOxopMdcuQ6IzjuYzDTN6FxqweXTRsHvWLnitIkK7M/F9qKasgW/kowhjWZKmotQy+XKkiM/YhQwA2OF8aNB1mSZLw3iBS+DoNZLaPLo8xoZYmNo17GHD4Z59zOscRinO+rLWudz26t1NYmvB/2MifDcg2OKXo5pvm/PL41s+Xzc79uN6kAQlXrQidyvubQUYz/xHUE4AoYO9plGMj7Ue6lk7Dd5sdoU9JS0j25c5zxoE1RzGScDZUD745HUZqzd1ycm9NCg0l/NqIUhk9ogTgGhJio0qACccTO2a7nGsuuTXQFf5xIGvVVWXmIniEie7o2mn6mGFC5nwghqhxlTvNY7FXEJiZvIXOgcuTbnvBTOsP63oTiJGadklDife7b883OyxhuHUQmVMLcWCnCQUQyqIwgJtRSslUXwtW0SwIEHxyUGIoea9dZC0Jdl5VhgQd5LT5SscUybTDDX4jCDLyOxgFyWbc4XKj5+L57Z85ei+lMmlylENKrL5cIttrDjnT4IjJwFplbrrIYIMcBqAn0SlB1Ji0Ez+hLmMvNTx0j1KevDFDsVf921cfBDEzwm9SPd//S0v9orsmkPVSrSIJXPwjBttzi9MufH8/NtrbnRv+aRu90y9eBMV7wP+/T5nlk4kI61DFnpaaa+aWIWYL1l9BvcyYfJTbOc5xrxFoE6YFddp2UWWGjzc4E9mq6C14otjEpkbJaLUPbwN6bbEEZZdBaHnPlwHjVF+/SSdrAnmCHKWvXuU/IQbgZE0YnNgr4U7FF8ekM7mtCAIgkz8L0uAHjzWIpt+oHG098/jKbLqyDMKqe2YARNKeqtZi1rvMot9MDZU2PDSmUCbGzXPHmVCZoRDrcelxmJAbwZrXQeWGkLUsc="
+}

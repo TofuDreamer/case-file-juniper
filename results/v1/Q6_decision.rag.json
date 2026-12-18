@@ -1,0 +1,63 @@
+{
+ "qid": "Q6_decision",
+ "mode": "rag",
+ "question": "I took my current job for specific reasons. Which of those reasons actually came true, and which didn't?",
+ "effort": "high",
+ "records_in_context": 1420,
+ "context_chars": 120886,
+ "usage": {
+  "prompt_tokens": 43305,
+  "completion_tokens": 1061,
+  "total_tokens": 44366,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 641
+  }
+ },
+ "seconds": 19.9,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "The archive only records one thing about why you took the job and whether it paid off. On 2021-03-02 you wrote that your commute was \"Door to door in 25 minutes now\" and called it \"the best part of the new job honestly\" — so the short commute is the one reason I can confirm actually came true. Nothing in the archive lists your other reasons for taking the job, so I can't say which of them didn't work out; there is simply no record to check them against. The only recurring work-adjacent complaint in later years is fatigue (many journal entries saying you're tired and blaming coffee), and you never name a cause for it, so I can't tie it to the job either way. If you tell me the other reasons, I can search the archive for evidence about each one.",
+  "findings": [
+   {
+    "claim": "The short commute came true and you called it the best part of the new job.",
+    "citations": [
+     {
+      "uid": "JNL-000468",
+      "quote": "Door to door in 25 minutes now. Best part of the new job honestly."
+     }
+    ]
+   },
+   {
+    "claim": "The archive contains no record of your other reasons for taking the job, so they can't be evaluated.",
+    "citations": [
+     {
+      "uid": "JNL-000468",
+      "quote": "Best part of the new job honestly."
+     }
+    ]
+   },
+   {
+    "claim": "The only recurring later complaint near work is tiredness, which you attribute to coffee rather than to any named cause.",
+    "citations": [
+     {
+      "uid": "JNL-000523",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-001335",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-001744",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The archive only records one thing about why you took the job and whether it paid off. On 2021-03-02 you wrote that your commute was \\\"Door to door in 25 minutes now\\\" and called it \\\"the best part of the new job honestly\\\" — so the short commute is the one reason I can confirm actually came true. Nothing in the archive lists your other reasons for taking the job, so I can't say which of them didn't work out; there is simply no record to check them against. The only recurring work-adjacent complaint in later years is fatigue (many journal entries saying you're tired and blaming coffee), and you never name a cause for it, so I can't tie it to the job either way. If you tell me the other reasons, I can search the archive for evidence about each one.\", \"findings\": [{\"claim\": \"The short commute came true and you called it the best part of the new job.\", \"citations\": [{\"uid\": \"JNL-000468\", \"quote\": \"Door to door in 25 minutes now. Best part of the new job honestly.\"}]}, {\"claim\": \"The archive contains no record of your other reasons for taking the job, so they can't be evaluated.\", \"citations\": [{\"uid\": \"JNL-000468\", \"quote\": \"Best part of the new job honestly.\"}]}, {\"claim\": \"The only recurring later complaint near work is tiredness, which you attribute to coffee rather than to any named cause.\", \"citations\": [{\"uid\": \"JNL-000523\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-001335\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-001744\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}]}]}",
+ "reasoning": "rt1.1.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"
+}

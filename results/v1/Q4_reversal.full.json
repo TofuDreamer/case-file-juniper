@@ -1,0 +1,108 @@
+{
+ "qid": "Q4_reversal",
+ "mode": "full",
+ "question": "Which of my strong convictions later reversed? Show what I said before and what actually happened after.",
+ "effort": "high",
+ "records_in_context": 106565,
+ "context_chars": 9855470,
+ "usage": {
+  "prompt_tokens": 3482165,
+  "completion_tokens": 3275,
+  "total_tokens": 3485440,
+  "prompt_tokens_details": {
+   "cached_tokens": 3482112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2457
+  }
+ },
+ "seconds": 81.5,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "Two clear reversals, both about how you want to live. In 2020 you wrote that you were never getting a dog and that pets were not for you, yet in May 2024 you paid the Harbor Animal Shelter and picked up Miso, and a week later you noted that 2019 you would be appalled and 2024 you is not. In 2020 you also said you could never live outside the city and would go mad in a small town, repeating in 2021 that small-town life was absolutely not for you, but in April 2025 you paid Coastline Removals and moved to Wrenport; by June 2025 you described 4,000 people and one bakery and said you sleep with the window open. A quieter reversal: you kept resolving to call Oma every Sunday (\"No excuses\" for 2023), she died in March 2023, and you wrote that you couldn't fix the Sundays you hadn't rung. Your 2020 decision to join Lumen Freight partly for the ML demand-forecasting project also reversed when it was cancelled in January 2023.",
+  "findings": [
+   {
+    "citations": [
+     {
+      "quote": "Never getting a dog. Too much responsibility, I like being able to just leave.",
+      "uid": "JNL-000088"
+     },
+     {
+      "quote": "honestly pets just aren't for me, I'd be a terrible owner",
+      "uid": "MSG-018984"
+     },
+     {
+      "quote": "Card payment HARBOR ANIMAL SHELTER -180.00",
+      "uid": "MNY-005205"
+     },
+     {
+      "quote": "Pick up Miso (bring crate)",
+      "uid": "CAL-003257"
+     },
+     {
+      "quote": "Miso fell asleep on my feet. 2019 me would be appalled. 2024 me is not.",
+      "uid": "JNL-001689"
+     }
+    ],
+    "claim": "You swore you would never get a dog; in May 2024 you adopted Miso."
+   },
+   {
+    "citations": [
+     {
+      "quote": "Could never live outside the city. I'd go mad in a small town.",
+      "uid": "JNL-000154"
+     },
+     {
+      "quote": "small town life? me? absolutely not, I need noise",
+      "uid": "MSG-029317"
+     },
+     {
+      "quote": "Card payment COASTLINE REMOVALS -1240.00",
+      "uid": "MNY-006072"
+     },
+     {
+      "quote": "Moving day: Wrenport",
+      "uid": "CAL-003788"
+     },
+     {
+      "quote": "Six weeks in Wrenport. 4,000 people and one bakery. I sleep with the window open.",
+      "uid": "JNL-001409"
+     }
+    ],
+    "claim": "You said you could never live outside the city; in April 2025 you moved to Wrenport."
+   },
+   {
+    "citations": [
+     {
+      "quote": "2023: call her every Sunday. No excuses.",
+      "uid": "JNL-000874"
+     },
+     {
+      "quote": "Mum just called. Oma passed in her sleep last night. Call me when you can.",
+      "uid": "MSG-048184"
+     },
+     {
+      "quote": "All the Sundays I said I'd ring and didn't. Can't fix that now.",
+      "uid": "JNL-000923"
+     }
+    ],
+    "claim": "Your repeated resolution to call Oma weekly was never carried out, and ended with her death in March 2023."
+   },
+   {
+    "citations": [
+     {
+      "quote": "I get to work on the ML demand-forecasting project",
+      "uid": "DCN-000001"
+     },
+     {
+      "quote": "Forecasting project officially cancelled at all-hands. Felt stupid for caring.",
+      "uid": "JNL-000691"
+     }
+    ],
+    "claim": "The ML demand-forecasting work that helped justify your move to Lumen Freight was cancelled in January 2023."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Two clear reversals, both about how you want to live. In 2020 you wrote that you were never getting a dog and that pets were not for you, yet in May 2024 you paid the Harbor Animal Shelter and picked up Miso, and a week later you noted that 2019 you would be appalled and 2024 you is not. In 2020 you also said you could never live outside the city and would go mad in a small town, repeating in 2021 that small-town life was absolutely not for you, but in April 2025 you paid Coastline Removals and moved to Wrenport; by June 2025 you described 4,000 people and one bakery and said you sleep with the window open. A quieter reversal: you kept resolving to call Oma every Sunday (\\\"No excuses\\\" for 2023), she died in March 2023, and you wrote that you couldn't fix the Sundays you hadn't rung. Your 2020 decision to join Lumen Freight partly for the ML demand-forecasting project also reversed when it was cancelled in January 2023.\", \"findings\": [{\"citations\": [{\"quote\": \"Never getting a dog. Too much responsibility, I like being able to just leave.\", \"uid\": \"JNL-000088\"}, {\"quote\": \"honestly pets just aren't for me, I'd be a terrible owner\", \"uid\": \"MSG-018984\"}, {\"quote\": \"Card payment HARBOR ANIMAL SHELTER -180.00\", \"uid\": \"MNY-005205\"}, {\"quote\": \"Pick up Miso (bring crate)\", \"uid\": \"CAL-003257\"}, {\"quote\": \"Miso fell asleep on my feet. 2019 me would be appalled. 2024 me is not.\", \"uid\": \"JNL-001689\"}], \"claim\": \"You swore you would never get a dog; in May 2024 you adopted Miso.\"}, {\"citations\": [{\"quote\": \"Could never live outside the city. I'd go mad in a small town.\", \"uid\": \"JNL-000154\"}, {\"quote\": \"small town life? me? absolutely not, I need noise\", \"uid\": \"MSG-029317\"}, {\"quote\": \"Card payment COASTLINE REMOVALS -1240.00\", \"uid\": \"MNY-006072\"}, {\"quote\": \"Moving day: Wrenport\", \"uid\": \"CAL-003788\"}, {\"quote\": \"Six weeks in Wrenport. 4,000 people and one bakery. I sleep with the window open.\", \"uid\": \"JNL-001409\"}], \"claim\": \"You said you could never live outside the city; in April 2025 you moved to Wrenport.\"}, {\"citations\": [{\"quote\": \"2023: call her every Sunday. No excuses.\", \"uid\": \"JNL-000874\"}, {\"quote\": \"Mum just called. Oma passed in her sleep last night. Call me when you can.\", \"uid\": \"MSG-048184\"}, {\"quote\": \"All the Sundays I said I'd ring and didn't. Can't fix that now.\", \"uid\": \"JNL-000923\"}], \"claim\": \"Your repeated resolution to call Oma weekly was never carried out, and ended with her death in March 2023.\"}, {\"citations\": [{\"quote\": \"I get to work on the ML demand-forecasting project\", \"uid\": \"DCN-000001\"}, {\"quote\": \"Forecasting project officially cancelled at all-hands. Felt stupid for caring.\", \"uid\": \"JNL-000691\"}], \"claim\": \"The ML demand-forecasting work that helped justify your move to Lumen Freight was cancelled in January 2023.\"}]}",
+ "reasoning": "rt1.1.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"
+}

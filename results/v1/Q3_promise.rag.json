@@ -1,0 +1,92 @@
+{
+ "qid": "Q3_promise",
+ "mode": "rag",
+ "question": "What have I kept promising myself over the years, and did I follow through? Use numbers.",
+ "effort": "high",
+ "records_in_context": 1148,
+ "context_chars": 120951,
+ "usage": {
+  "prompt_tokens": 42364,
+  "completion_tokens": 1984,
+  "total_tokens": 44348,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1390
+  }
+ },
+ "seconds": 7.8,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "The archive only supports one explicit repeated self-promise: to phone or visit Oma Ines more. Oma Ines sent 7 messages saying \"Call me when you have time, no rush.\" between 2019-01-13 and 2020-10-17. On 2020-05-17 you wrote that she asked when you were visiting and that you needed to phone her more. On 2023-03-12 you wrote that you had said you'd ring on Sundays and didn't, and that it couldn't be fixed now. So the record points to no follow-through: the regret came about 2 years 10 months after the 2020 note and about 4 years 2 months after the first call request. The many journal lines beginning \"Thinking about what I want this year\" are reflections, not specific promises, so I can't count follow-through for them.",
+  "findings": [
+   {
+    "claim": "Oma Ines asked you to call seven times between 2019-01-13 and 2020-10-17.",
+    "citations": [
+     {
+      "uid": "MSG-000338",
+      "quote": "Call me when you have time, no rush."
+     },
+     {
+      "uid": "MSG-001980",
+      "quote": "Call me when you have time, no rush."
+     },
+     {
+      "uid": "MSG-005116",
+      "quote": "Call me when you have time, no rush."
+     },
+     {
+      "uid": "MSG-006967",
+      "quote": "Call me when you have time, no rush."
+     },
+     {
+      "uid": "MSG-008804",
+      "quote": "Call me when you have time, no rush."
+     },
+     {
+      "uid": "MSG-010281",
+      "quote": "Call me when you have time, no rush."
+     },
+     {
+      "uid": "MSG-021224",
+      "quote": "Call me when you have time, no rush."
+     }
+    ]
+   },
+   {
+    "claim": "In 2020 you recorded a self-promise to phone her more.",
+    "citations": [
+     {
+      "uid": "JNL-000294",
+      "quote": "She asked when I'm visiting. I need to phone her more."
+     }
+    ]
+   },
+   {
+    "claim": "By 2023 you recorded that you had not followed through on Sunday calls.",
+    "citations": [
+     {
+      "uid": "JNL-000923",
+      "quote": "All the Sundays I said I'd ring and didn't. Can't fix that now."
+     }
+    ]
+   },
+   {
+    "claim": "The annual journal lines are generic reflections rather than specific promises.",
+    "citations": [
+     {
+      "uid": "JNL-000018",
+      "quote": "Thinking about what I want this year. Grateful for small things."
+     },
+     {
+      "uid": "JNL-001746",
+      "quote": "Thinking about what I want this year. Bit restless."
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The archive only supports one explicit repeated self-promise: to phone or visit Oma Ines more. Oma Ines sent 7 messages saying \\\"Call me when you have time, no rush.\\\" between 2019-01-13 and 2020-10-17. On 2020-05-17 you wrote that she asked when you were visiting and that you needed to phone her more. On 2023-03-12 you wrote that you had said you'd ring on Sundays and didn't, and that it couldn't be fixed now. So the record points to no follow-through: the regret came about 2 years 10 months after the 2020 note and about 4 years 2 months after the first call request. The many journal lines beginning \\\"Thinking about what I want this year\\\" are reflections, not specific promises, so I can't count follow-through for them.\", \"findings\": [{\"claim\": \"Oma Ines asked you to call seven times between 2019-01-13 and 2020-10-17.\", \"citations\": [{\"uid\": \"MSG-000338\", \"quote\": \"Call me when you have time, no rush.\"}, {\"uid\": \"MSG-001980\", \"quote\": \"Call me when you have time, no rush.\"}, {\"uid\": \"MSG-005116\", \"quote\": \"Call me when you have time, no rush.\"}, {\"uid\": \"MSG-006967\", \"quote\": \"Call me when you have time, no rush.\"}, {\"uid\": \"MSG-008804\", \"quote\": \"Call me when you have time, no rush.\"}, {\"uid\": \"MSG-010281\", \"quote\": \"Call me when you have time, no rush.\"}, {\"uid\": \"MSG-021224\", \"quote\": \"Call me when you have time, no rush.\"}]}, {\"claim\": \"In 2020 you recorded a self-promise to phone her more.\", \"citations\": [{\"uid\": \"JNL-000294\", \"quote\": \"She asked when I'm visiting. I need to phone her more.\"}]}, {\"claim\": \"By 2023 you recorded that you had not followed through on Sunday calls.\", \"citations\": [{\"uid\": \"JNL-000923\", \"quote\": \"All the Sundays I said I'd ring and didn't. Can't fix that now.\"}]}, {\"claim\": \"The annual journal lines are generic reflections rather than specific promises.\", \"citations\": [{\"uid\": \"JNL-000018\", \"quote\": \"Thinking about what I want this year. Grateful for small things.\"}, {\"uid\": \"JNL-001746\", \"quote\": \"Thinking about what I want this year. Bit restless.\"}]}]}",
+ "reasoning": "rt1.1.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"
+}

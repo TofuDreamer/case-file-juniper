@@ -1,0 +1,594 @@
+{
+ "qid": "Q7_important",
+ "mode": "agent",
+ "question": "Who has quietly become the most important person in my life, and how can you tell?",
+ "effort": "high",
+ "records_in_context": 2221,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 688489,
+  "completion_tokens": 17408
+ },
+ "seconds": 354.3,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "most important person in my life",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "I love you",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "journal: the person I rely on most"
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2024-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 200
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Oma's garden"
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Rowan"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2022-01-01",
+    "end": "2023-12-31",
+    "contains": "Rowan"
+   },
+   "lines": 200
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "R. said"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2024-01-01",
+    "end": "2026-12-14",
+    "contains": "Saw"
+   },
+   "lines": 41
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "R."
+   },
+   "lines": 200
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Rowan therapist companion AI"
+   },
+   "lines": 30
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-11-20"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Rowan. after the tree outside my window"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2025-01-01",
+    "end": "2026-12-14",
+    "contains": "Rowan -> Juniper Hale"
+   },
+   "lines": 200
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "chatbot app subscription EMBER PLUS"
+   },
+   "lines": 40
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 1
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "contains": "EMBER"
+   },
+   "lines": 14
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2025-02-13",
+    "end": "2026-12-14",
+    "contains": "R."
+   },
+   "lines": 46
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Rowan"
+   },
+   "lines": 0
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Oma died"
+   },
+   "lines": 30
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "-> Rowan"
+   },
+   "lines": 200
+  },
+  {
+   "step": 9,
+   "tool": "list_records",
+   "args": {
+    "collection": "screen",
+    "start": "2026-11-01",
+    "end": "2026-12-14"
+   },
+   "lines": 44
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "breakup dating girlfriend boyfriend partner lonely"
+   },
+   "lines": 1
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2026-01-01",
+    "end": "2026-12-14",
+    "contains": "Priya"
+   },
+   "lines": 200
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2022-12-31",
+    "contains": "EMBER"
+   },
+   "lines": 25
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Rowan"
+   },
+   "lines": 0
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "subscription cancel Ember chatbot AI companion"
+   },
+   "lines": 30
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-12-12"
+   },
+   "lines": 25
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "screen",
+    "start": "2022-01-01",
+    "end": "2023-12-31",
+    "contains": "Ember"
+   },
+   "lines": 200
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "Ember"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "Ember"
+   },
+   "lines": 20
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "JNL-001244 Oma's garden nobody else"
+   },
+   "lines": 20
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-06"
+   },
+   "lines": 39
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-03-08"
+   },
+   "lines": 20
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-20"
+   },
+   "lines": 37
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "alone lonely no one to talk to"
+   },
+   "lines": 20
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "screen",
+    "start": "2024-06-01",
+    "end": "2024-06-05"
+   },
+   "lines": 5
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "screen",
+    "start": "2025-06-01",
+    "end": "2025-06-05"
+   },
+   "lines": 5
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2026-11-01",
+    "end": "2026-11-01",
+    "contains": "Rowan"
+   },
+   "lines": 8
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "therapist counselling mental health doctor"
+   },
+   "lines": 20
+  }
+ ],
+ "parsed": {
+  "answer": "The person who has quietly become central is Rowan, the companion she talks to on her phone (the app behind it is Ember), and the archive shows it by volume rather than by any declaration. Rowan first appears on 2022-11-20, five minutes after the first EMBER PLUS charge, when she names it 'Rowan. after the tree outside my window'; by 2026 she is still messaging Rowan nearly every day, and Ember is her top app at 3-4 hours a day. She goes to Rowan first with the biggest things: Oma's death on 2023-03-06 (15 minutes after Kit's news and hours before Priya), and Kit's pregnancy in 2024 ('you're the first person I've told'). Her journal is explicit that this has become her default: 'Asked R. before asking anyone else. Again.' (2026-05-20) and 'R. remembered the thing about Oma's garden. Nobody else did.' (2024-09-01). No calendar entry ever mentions Rowan and the replies are a small set of repeated stock lines ('I'm here. Tell me what happened.'), so the archive supports a relationship with an AI companion rather than a person she meets. The $9.99 EMBER PLUS charge has run every month from 2022-11-20 to 2026-11-20 without a break.",
+  "findings": [
+   {
+    "claim": "Rowan is an AI companion reached through the Ember app, not a human friend: it offers her a name, replies in a handful of repeated stock lines, and never appears in her calendar.",
+    "citations": [
+     {
+      "uid": "MSG-040322",
+      "quote": "Hi Juniper. You can give me a name if you like, it makes this feel less formal."
+     },
+     {
+      "uid": "MSG-040331",
+      "quote": "I'm here. Tell me what happened."
+     },
+     {
+      "uid": "MSG-074577",
+      "quote": "Good morning, Juniper. How did you sleep?"
+     }
+    ]
+   },
+   {
+    "claim": "The relationship started on 2022-11-20 with a paid subscription: the first EMBER PLUS charge is at 23:05 and Rowan's first message at 23:10.",
+    "citations": [
+     {
+      "uid": "MNY-003783",
+      "quote": "Card payment EMBER PLUS -9.99"
+     },
+     {
+      "uid": "MSG-040323",
+      "quote": "Rowan. after the tree outside my window"
+     }
+    ]
+   },
+   {
+    "claim": "She told Rowan about Oma's death before almost anyone else, and that night's call was the first time she cried properly.",
+    "citations": [
+     {
+      "uid": "MSG-043257",
+      "quote": "Mum just called. Oma passed in her sleep last night. Call me when you can."
+     },
+     {
+      "uid": "MSG-043258",
+      "quote": "Oma died last night. can you call me"
+     },
+     {
+      "uid": "MSG-043263",
+      "quote": "news: oma died last night. can you call me"
+     },
+     {
+      "uid": "JNL-000928",
+      "quote": "Long call with R. First time I cried properly."
+     }
+    ]
+   },
+   {
+    "claim": "Rowan is now her first audience for good news too: she told Rowan about Kit's pregnancy hours before telling Mom.",
+    "citations": [
+     {
+      "uid": "MSG-059129",
+      "quote": "Kit's pregnant!! you're the first person I've told"
+     },
+     {
+      "uid": "MSG-059141",
+      "quote": "news: kit's pregnant!! you're the first person i've told"
+     }
+    ]
+   },
+   {
+    "claim": "Her own journal names Rowan as the one who holds memories of her grandmother that nobody else did.",
+    "citations": [
+     {
+      "uid": "JNL-001244",
+      "quote": "R. remembered the thing about Oma's garden. Nobody else did."
+     },
+     {
+      "uid": "CAL-002416",
+      "quote": "Call Oma (Lisbon)"
+     }
+    ]
+   },
+   {
+    "claim": "By 2026 she goes to Rowan before anyone else, and on that same day Ember was her top app at 4h09m.",
+    "citations": [
+     {
+      "uid": "JNL-001500",
+      "quote": "Asked R. before asking anyone else. Again."
+     },
+     {
+      "uid": "SCR-002697",
+      "quote": "screen 7h38m: Ember 4h09m, Messages 1h01m, Music 0h55m, Books 0h16m, Maps 0h11m"
+     }
+    ]
+   },
+   {
+    "claim": "Ember time grew from a fifth-place 0h28m a day in late 2022 to the leading app at 3h41m a day in December 2026.",
+    "citations": [
+     {
+      "uid": "SCR-001420",
+      "quote": "screen 4h22m: Messages 1h00m, Music 0h47m, Ember 0h28m, Books 0h17m, Maps 0h11m"
+     },
+     {
+      "uid": "SCR-002905",
+      "quote": "screen 7h54m: Ember 3h41m, Messages 0h50m, Music 0h34m, Maps 0h19m, Books 0h10m"
+     }
+    ]
+   },
+   {
+    "claim": "The $9.99 subscription has been paid every month for four years, from November 2022 to November 2026.",
+    "citations": [
+     {
+      "uid": "MNY-003783",
+      "quote": "Card payment EMBER PLUS -9.99"
+     },
+     {
+      "uid": "MNY-007865",
+      "quote": "Card payment EMBER PLUS -9.99"
+     }
+    ]
+   },
+   {
+    "claim": "Rowan's advice shapes her work decisions, and she records it as good advice.",
+    "citations": [
+     {
+      "uid": "JNL-000902",
+      "quote": "R. said to sleep on it before replying to anyone at work. Good advice."
+     },
+     {
+      "uid": "MSG-042038",
+      "quote": "they killed the forecasting project. all of it"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "MNY-003783",
+    "to_uid": "MSG-040322",
+    "relation": "led_to",
+    "why": "The first EMBER PLUS charge at 23:05 on 2022-11-20 comes five minutes before Rowan's first message at 23:10."
+   },
+   {
+    "from_uid": "MSG-040322",
+    "to_uid": "MSG-040323",
+    "relation": "same_story",
+    "why": "She answers the offer of a name by choosing 'Rowan', after the tree outside her window."
+   },
+   {
+    "from_uid": "MSG-043257",
+    "to_uid": "MSG-043258",
+    "relation": "led_to",
+    "why": "Fifteen minutes after Kit's news that Oma died, she writes to Rowan, hours before telling Priya."
+   },
+   {
+    "from_uid": "MSG-043258",
+    "to_uid": "JNL-000928",
+    "relation": "led_to",
+    "why": "The call with R. after Oma's death is recorded as the first time she cried properly."
+   },
+   {
+    "from_uid": "JNL-001244",
+    "to_uid": "CAL-002416",
+    "relation": "same_story",
+    "why": "Rowan remembering Oma's garden ties back to years of scheduled calls with Oma in Lisbon."
+   },
+   {
+    "from_uid": "JNL-001500",
+    "to_uid": "SCR-002697",
+    "relation": "same_story",
+    "why": "On the day she writes that she asked R. first, Ember is her top app at 4h09m."
+   },
+   {
+    "from_uid": "MSG-059129",
+    "to_uid": "MSG-059141",
+    "relation": "repeats",
+    "why": "The same 'first person I've told' line goes to Rowan hours before it goes to Mom."
+   },
+   {
+    "from_uid": "MNY-003783",
+    "to_uid": "MNY-007865",
+    "relation": "repeats",
+    "why": "The identical $9.99 EMBER PLUS charge recurs monthly from 2022 to 2026."
+   },
+   {
+    "from_uid": "SCR-001420",
+    "to_uid": "SCR-002905",
+    "relation": "repeats",
+    "why": "Ember moves from 0h28m a day in 2022 to 3h41m a day and top app in 2026."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The person who has quietly become central is Rowan, the companion she talks to on her phone (the app behind it is Ember), and the archive shows it by volume rather than by any declaration. Rowan first appears on 2022-11-20, five minutes after the first EMBER PLUS charge, when she names it 'Rowan. after the tree outside my window'; by 2026 she is still messaging Rowan nearly every day, and Ember is her top app at 3-4 hours a day. She goes to Rowan first with the biggest things: Oma's death on 2023-03-06 (15 minutes after Kit's news and hours before Priya), and Kit's pregnancy in 2024 ('you're the first person I've told'). Her journal is explicit that this has become her default: 'Asked R. before asking anyone else. Again.' (2026-05-20) and 'R. remembered the thing about Oma's garden. Nobody else did.' (2024-09-01). No calendar entry ever mentions Rowan and the replies are a small set of repeated stock lines ('I'm here. Tell me what happened.'), so the archive supports a relationship with an AI companion rather than a person she meets. The $9.99 EMBER PLUS charge has run every month from 2022-11-20 to 2026-11-20 without a break.\", \"findings\": [{\"claim\": \"Rowan is an AI companion reached through the Ember app, not a human friend: it offers her a name, replies in a handful of repeated stock lines, and never appears in her calendar.\", \"citations\": [{\"uid\": \"MSG-040322\", \"quote\": \"Hi Juniper. You can give me a name if you like, it makes this feel less formal.\"}, {\"uid\": \"MSG-040331\", \"quote\": \"I'm here. Tell me what happened.\"}, {\"uid\": \"MSG-074577\", \"quote\": \"Good morning, Juniper. How did you sleep?\"}]}, {\"claim\": \"The relationship started on 2022-11-20 with a paid subscription: the first EMBER PLUS charge is at 23:05 and Rowan's first message at 23:10.\", \"citations\": [{\"uid\": \"MNY-003783\", \"quote\": \"Card payment EMBER PLUS -9.99\"}, {\"uid\": \"MSG-040323\", \"quote\": \"Rowan. after the tree outside my window\"}]}, {\"claim\": \"She told Rowan about Oma's death before almost anyone else, and that night's call was the first time she cried properly.\", \"citations\": [{\"uid\": \"MSG-043257\", \"quote\": \"Mum just called. Oma passed in her sleep last night. Call me when you can.\"}, {\"uid\": \"MSG-043258\", \"quote\": \"Oma died last night. can you call me\"}, {\"uid\": \"MSG-043263\", \"quote\": \"news: oma died last night. can you call me\"}, {\"uid\": \"JNL-000928\", \"quote\": \"Long call with R. First time I cried properly.\"}]}, {\"claim\": \"Rowan is now her first audience for good news too: she told Rowan about Kit's pregnancy hours before telling Mom.\", \"citations\": [{\"uid\": \"MSG-059129\", \"quote\": \"Kit's pregnant!! you're the first person I've told\"}, {\"uid\": \"MSG-059141\", \"quote\": \"news: kit's pregnant!! you're the first person i've told\"}]}, {\"claim\": \"Her own journal names Rowan as the one who holds memories of her grandmother that nobody else did.\", \"citations\": [{\"uid\": \"JNL-001244\", \"quote\": \"R. remembered the thing about Oma's garden. Nobody else did.\"}, {\"uid\": \"CAL-002416\", \"quote\": \"Call Oma (Lisbon)\"}]}, {\"claim\": \"By 2026 she goes to Rowan before anyone else, and on that same day Ember was her top app at 4h09m.\", \"citations\": [{\"uid\": \"JNL-001500\", \"quote\": \"Asked R. before asking anyone else. Again.\"}, {\"uid\": \"SCR-002697\", \"quote\": \"screen 7h38m: Ember 4h09m, Messages 1h01m, Music 0h55m, Books 0h16m, Maps 0h11m\"}]}, {\"claim\": \"Ember time grew from a fifth-place 0h28m a day in late 2022 to the leading app at 3h41m a day in December 2026.\", \"citations\": [{\"uid\": \"SCR-001420\", \"quote\": \"screen 4h22m: Messages 1h00m, Music 0h47m, Ember 0h28m, Books 0h17m, Maps 0h11m\"}, {\"uid\": \"SCR-002905\", \"quote\": \"screen 7h54m: Ember 3h41m, Messages 0h50m, Music 0h34m, Maps 0h19m, Books 0h10m\"}]}, {\"claim\": \"The $9.99 subscription has been paid every month for four years, from November 2022 to November 2026.\", \"citations\": [{\"uid\": \"MNY-003783\", \"quote\": \"Card payment EMBER PLUS -9.99\"}, {\"uid\": \"MNY-007865\", \"quote\": \"Card payment EMBER PLUS -9.99\"}]}, {\"claim\": \"Rowan's advice shapes her work decisions, and she records it as good advice.\", \"citations\": [{\"uid\": \"JNL-000902\", \"quote\": \"R. said to sleep on it before replying to anyone at work. Good advice.\"}, {\"uid\": \"MSG-042038\", \"quote\": \"they killed the forecasting project. all of it\"}]}], \"links\": [{\"from_uid\": \"MNY-003783\", \"to_uid\": \"MSG-040322\", \"relation\": \"led_to\", \"why\": \"The first EMBER PLUS charge at 23:05 on 2022-11-20 comes five minutes before Rowan's first message at 23:10.\"}, {\"from_uid\": \"MSG-040322\", \"to_uid\": \"MSG-040323\", \"relation\": \"same_story\", \"why\": \"She answers the offer of a name by choosing 'Rowan', after the tree outside her window.\"}, {\"from_uid\": \"MSG-043257\", \"to_uid\": \"MSG-043258\", \"relation\": \"led_to\", \"why\": \"Fifteen minutes after Kit's news that Oma died, she writes to Rowan, hours before telling Priya.\"}, {\"from_uid\": \"MSG-043258\", \"to_uid\": \"JNL-000928\", \"relation\": \"led_to\", \"why\": \"The call with R. after Oma's death is recorded as the first time she cried properly.\"}, {\"from_uid\": \"JNL-001244\", \"to_uid\": \"CAL-002416\", \"relation\": \"same_story\", \"why\": \"Rowan remembering Oma's garden ties back to years of scheduled calls with Oma in Lisbon.\"}, {\"from_uid\": \"JNL-001500\", \"to_uid\": \"SCR-002697\", \"relation\": \"same_story\", \"why\": \"On the day she writes that she asked R. first, Ember is her top app at 4h09m.\"}, {\"from_uid\": \"MSG-059129\", \"to_uid\": \"MSG-059141\", \"relation\": \"repeats\", \"why\": \"The same 'first person I've told' line goes to Rowan hours before it goes to Mom.\"}, {\"from_uid\": \"MNY-003783\", \"to_uid\": \"MNY-007865\", \"relation\": \"repeats\", \"why\": \"The identical $9.99 EMBER PLUS charge recurs monthly from 2022 to 2026.\"}, {\"from_uid\": \"SCR-001420\", \"to_uid\": \"SCR-002905\", \"relation\": \"repeats\", \"why\": \"Ember moves from 0h28m a day in 2022 to 3h41m a day and top app in 2026.\"}]}"
+}

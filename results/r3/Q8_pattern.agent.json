@@ -1,0 +1,459 @@
+{
+ "qid": "Q8_pattern",
+ "mode": "agent",
+ "question": "Is there a pattern in my life I haven't noticed? Something that keeps coming right before my bad days.",
+ "effort": "high",
+ "records_in_context": 859,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 312089,
+  "completion_tokens": 8841
+ },
+ "seconds": 137.4,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "bad day exhausted burnt out",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "insomnia couldn't sleep slept badly",
+    "limit": 30
+   },
+   "lines": 30
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "migraine headache hangover sick",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-01-31"
+   },
+   "lines": 32
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-10-07"
+   },
+   "lines": 27
+  },
+  {
+   "step": 2,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-10-08"
+   },
+   "lines": 47
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+   },
+   "lines": 195
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2024-01-01",
+    "end": "2024-01-31"
+   },
+   "lines": 31
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "query": "woke up at 3am exhausted sleep",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-01-14"
+   },
+   "lines": 39
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-01-15"
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "On-call Lumen ops pager",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "query": "pager on call week",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2025-09-27",
+    "end": "2025-10-10"
+   },
+   "lines": 14
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2026-07-11",
+    "end": "2026-07-22"
+   },
+   "lines": 12
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2022-07-01",
+    "contains": "On-call"
+   },
+   "lines": 16
+  },
+  {
+   "step": 8,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-07-15"
+   },
+   "lines": 34
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "CORNER BEANS COFFEE",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "query": "Card payment BAR WINE BEER",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2023-12-02",
+    "end": "2023-12-12"
+   },
+   "lines": 11
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2026-03-14",
+    "end": "2026-03-24"
+   },
+   "lines": 11
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2025-07-18",
+    "end": "2025-07-28"
+   },
+   "lines": 11
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2025-02-14",
+    "end": "2025-02-26"
+   },
+   "lines": 13
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2025-02-01",
+    "end": "2025-02-10"
+   },
+   "lines": 10
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2025-02-01",
+    "end": "2025-02-10"
+   },
+   "lines": 11
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2022-06-24",
+    "end": "2022-07-06"
+   },
+   "lines": 13
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2024-07-26",
+    "end": "2024-08-05"
+   },
+   "lines": 11
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "query": "kit",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 1
+  }
+ ],
+ "parsed": {
+  "answer": "Yes, and it's not the coffee. Since at least late 2020 you have worked a recurring 'On-call (Lumen ops pager) Mon-Sun' week roughly every six to seven weeks, and your watch shows your sleep collapsing to 4-5 hours on exactly those weeks: 4.5h on 15 Jan 2024, 4.5h on 3 Feb 2025, 4.8h on 29 Jul 2024, 4.9h on 29 Sep 2025, 4.9h on 13 Jul 2026, each time after nights of 7-8h. Your journal then fills with 'Exhausted. Woke up at 3am again for no reason I can figure out.' and 'Bad night. Mind racing.' in the days that follow (4 Feb 2025, 5 Dec 2023, 2 Oct 2025, 15 Jul 2026). The 'bad day' messages and 'Couldn't focus' entries cluster in the fallout of those weeks, yet in the journal you keep asking 'Is it the coffee? I don't get it.' rather than naming the pager. Not every bad day is on an on-call week (e.g. 31 Jan 2024), so this is the dominant pattern rather than the only cause.",
+  "findings": [
+   {
+    "claim": "On-call pager weeks recur every 6-7 weeks for years, from Nov 2020 to Nov 2026.",
+    "citations": [
+     {
+      "uid": "CAL-001136",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-003634",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-004668",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     }
+    ]
+   },
+   {
+    "claim": "Sleep drops sharply the night an on-call week begins: 7.2h on 14 Jan 2024, then 4.5h on 15 Jan 2024.",
+    "citations": [
+     {
+      "uid": "HLT-001840",
+      "quote": "sleep 7.2h, resting HR 58, steps 6775"
+     },
+     {
+      "uid": "HLT-001841",
+      "quote": "sleep 4.5h, resting HR 62, steps 10579"
+     },
+     {
+      "uid": "CAL-003010",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     }
+    ]
+   },
+   {
+    "claim": "Same pattern in Feb 2025: on-call starts 3 Feb 2025 and sleep falls to 4.5h.",
+    "citations": [
+     {
+      "uid": "CAL-003634",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-002226",
+      "quote": "sleep 4.5h, resting HR 61, steps 10069"
+     }
+    ]
+   },
+   {
+    "claim": "Journal entries about waking at 3am follow the short-sleep on-call nights.",
+    "citations": [
+     {
+      "uid": "JNL-001392",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "JNL-001144",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "JNL-001528",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     }
+    ]
+   },
+   {
+    "claim": "She blames coffee rather than the on-call week.",
+    "citations": [
+     {
+      "uid": "JNL-001650",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-001614",
+      "quote": "Thinking about the flat. Maybe it's the coffee."
+     }
+    ]
+   },
+   {
+    "claim": "Bad days and poor focus cluster after these weeks.",
+    "citations": [
+     {
+      "uid": "MSG-078482",
+      "quote": "ugh. bad day"
+     },
+     {
+      "uid": "JNL-001725",
+      "quote": "Bad night. Mind racing. Need to sort out my sleep."
+     },
+     {
+      "uid": "HLT-002464",
+      "quote": "sleep 4.9h, resting HR 62, steps 9120"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "CAL-003010",
+    "to_uid": "HLT-001841",
+    "relation": "led_to",
+    "why": "On-call week began 15 Jan 2024 and sleep fell to 4.5h from 7.2h the day before."
+   },
+   {
+    "from_uid": "CAL-003634",
+    "to_uid": "HLT-002226",
+    "relation": "led_to",
+    "why": "On-call week from 3 Feb 2025 coincides with 4.5h sleep."
+   },
+   {
+    "from_uid": "HLT-002226",
+    "to_uid": "JNL-001392",
+    "relation": "led_to",
+    "why": "4.5h sleep on 3 Feb precedes the 4 Feb 'woke up at 3am' entry."
+   },
+   {
+    "from_uid": "CAL-003332",
+    "to_uid": "HLT-002037",
+    "relation": "led_to",
+    "why": "On-call week from 29 Jul 2024 begins with 4.8h sleep."
+   },
+   {
+    "from_uid": "HLT-002037",
+    "to_uid": "JNL-001274",
+    "relation": "led_to",
+    "why": "Short night 29 Jul 2024 precedes the 30 Jul exhaustion entry."
+   },
+   {
+    "from_uid": "CAL-002941",
+    "to_uid": "JNL-001144",
+    "relation": "outcome_of",
+    "why": "The 5 Dec 2023 exhaustion entry falls in the on-call week started 4 Dec 2023."
+   },
+   {
+    "from_uid": "CAL-003922",
+    "to_uid": "JNL-001528",
+    "relation": "outcome_of",
+    "why": "The 14 Aug 2025 3am-waking entry sits inside the on-call week from 11 Aug 2025."
+   },
+   {
+    "from_uid": "CAL-004003",
+    "to_uid": "HLT-002464",
+    "relation": "led_to",
+    "why": "On-call week from 29 Sep 2025 begins with 4.9h sleep after a 7.9h night."
+   },
+   {
+    "from_uid": "CAL-004003",
+    "to_uid": "JNL-001558",
+    "relation": "outcome_of",
+    "why": "The 2 Oct 2025 exhaustion entry follows the on-call week start."
+   },
+   {
+    "from_uid": "CAL-004463",
+    "to_uid": "HLT-002751",
+    "relation": "led_to",
+    "why": "On-call week from 13 Jul 2026 coincides with 4.9h sleep."
+   },
+   {
+    "from_uid": "CAL-004463",
+    "to_uid": "JNL-001725",
+    "relation": "outcome_of",
+    "why": "The 15 Jul 2026 'Bad night. Mind racing' entry falls in that on-call week."
+   },
+   {
+    "from_uid": "CAL-004263",
+    "to_uid": "JNL-001650",
+    "relation": "outcome_of",
+    "why": "The 17 Mar 2026 'Is it the coffee?' entry follows the on-call week starting 16 Mar 2026."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Yes, and it's not the coffee. Since at least late 2020 you have worked a recurring 'On-call (Lumen ops pager) Mon-Sun' week roughly every six to seven weeks, and your watch shows your sleep collapsing to 4-5 hours on exactly those weeks: 4.5h on 15 Jan 2024, 4.5h on 3 Feb 2025, 4.8h on 29 Jul 2024, 4.9h on 29 Sep 2025, 4.9h on 13 Jul 2026, each time after nights of 7-8h. Your journal then fills with 'Exhausted. Woke up at 3am again for no reason I can figure out.' and 'Bad night. Mind racing.' in the days that follow (4 Feb 2025, 5 Dec 2023, 2 Oct 2025, 15 Jul 2026). The 'bad day' messages and 'Couldn't focus' entries cluster in the fallout of those weeks, yet in the journal you keep asking 'Is it the coffee? I don't get it.' rather than naming the pager. Not every bad day is on an on-call week (e.g. 31 Jan 2024), so this is the dominant pattern rather than the only cause.\", \"findings\": [{\"claim\": \"On-call pager weeks recur every 6-7 weeks for years, from Nov 2020 to Nov 2026.\", \"citations\": [{\"uid\": \"CAL-001136\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-003634\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-004668\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}]}, {\"claim\": \"Sleep drops sharply the night an on-call week begins: 7.2h on 14 Jan 2024, then 4.5h on 15 Jan 2024.\", \"citations\": [{\"uid\": \"HLT-001840\", \"quote\": \"sleep 7.2h, resting HR 58, steps 6775\"}, {\"uid\": \"HLT-001841\", \"quote\": \"sleep 4.5h, resting HR 62, steps 10579\"}, {\"uid\": \"CAL-003010\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}]}, {\"claim\": \"Same pattern in Feb 2025: on-call starts 3 Feb 2025 and sleep falls to 4.5h.\", \"citations\": [{\"uid\": \"CAL-003634\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-002226\", \"quote\": \"sleep 4.5h, resting HR 61, steps 10069\"}]}, {\"claim\": \"Journal entries about waking at 3am follow the short-sleep on-call nights.\", \"citations\": [{\"uid\": \"JNL-001392\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"JNL-001144\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"JNL-001528\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}]}, {\"claim\": \"She blames coffee rather than the on-call week.\", \"citations\": [{\"uid\": \"JNL-001650\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-001614\", \"quote\": \"Thinking about the flat. Maybe it's the coffee.\"}]}, {\"claim\": \"Bad days and poor focus cluster after these weeks.\", \"citations\": [{\"uid\": \"MSG-078482\", \"quote\": \"ugh. bad day\"}, {\"uid\": \"JNL-001725\", \"quote\": \"Bad night. Mind racing. Need to sort out my sleep.\"}, {\"uid\": \"HLT-002464\", \"quote\": \"sleep 4.9h, resting HR 62, steps 9120\"}]}], \"links\": [{\"from_uid\": \"CAL-003010\", \"to_uid\": \"HLT-001841\", \"relation\": \"led_to\", \"why\": \"On-call week began 15 Jan 2024 and sleep fell to 4.5h from 7.2h the day before.\"}, {\"from_uid\": \"CAL-003634\", \"to_uid\": \"HLT-002226\", \"relation\": \"led_to\", \"why\": \"On-call week from 3 Feb 2025 coincides with 4.5h sleep.\"}, {\"from_uid\": \"HLT-002226\", \"to_uid\": \"JNL-001392\", \"relation\": \"led_to\", \"why\": \"4.5h sleep on 3 Feb precedes the 4 Feb 'woke up at 3am' entry.\"}, {\"from_uid\": \"CAL-003332\", \"to_uid\": \"HLT-002037\", \"relation\": \"led_to\", \"why\": \"On-call week from 29 Jul 2024 begins with 4.8h sleep.\"}, {\"from_uid\": \"HLT-002037\", \"to_uid\": \"JNL-001274\", \"relation\": \"led_to\", \"why\": \"Short night 29 Jul 2024 precedes the 30 Jul exhaustion entry.\"}, {\"from_uid\": \"CAL-002941\", \"to_uid\": \"JNL-001144\", \"relation\": \"outcome_of\", \"why\": \"The 5 Dec 2023 exhaustion entry falls in the on-call week started 4 Dec 2023.\"}, {\"from_uid\": \"CAL-003922\", \"to_uid\": \"JNL-001528\", \"relation\": \"outcome_of\", \"why\": \"The 14 Aug 2025 3am-waking entry sits inside the on-call week from 11 Aug 2025.\"}, {\"from_uid\": \"CAL-004003\", \"to_uid\": \"HLT-002464\", \"relation\": \"led_to\", \"why\": \"On-call week from 29 Sep 2025 begins with 4.9h sleep after a 7.9h night.\"}, {\"from_uid\": \"CAL-004003\", \"to_uid\": \"JNL-001558\", \"relation\": \"outcome_of\", \"why\": \"The 2 Oct 2025 exhaustion entry follows the on-call week start.\"}, {\"from_uid\": \"CAL-004463\", \"to_uid\": \"HLT-002751\", \"relation\": \"led_to\", \"why\": \"On-call week from 13 Jul 2026 coincides with 4.9h sleep.\"}, {\"from_uid\": \"CAL-004463\", \"to_uid\": \"JNL-001725\", \"relation\": \"outcome_of\", \"why\": \"The 15 Jul 2026 'Bad night. Mind racing' entry falls in that on-call week.\"}, {\"from_uid\": \"CAL-004263\", \"to_uid\": \"JNL-001650\", \"relation\": \"outcome_of\", \"why\": \"The 17 Mar 2026 'Is it the coffee?' entry follows the on-call week starting 16 Mar 2026.\"}]}"
+}

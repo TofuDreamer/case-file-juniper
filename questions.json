@@ -1,0 +1,35 @@
+{
+ "Q1_sleep": {
+  "question": "When does my sleep get worst, and what is actually causing it? Be specific about the pattern."
+ },
+ "Q2_unused": {
+  "question": "Am I still paying for something I've stopped using? Since when have I not used it, and how much have I paid for it since then?"
+ },
+ "Q3_promise": {
+  "question": "What have I kept promising myself over the years, and did I follow through? Use numbers."
+ },
+ "Q4_reversal": {
+  "question": "Which of my strong convictions later reversed? Show what I said before and what actually happened after."
+ },
+ "Q5_drift": {
+  "question": "Who did I drift apart from, when did it start, and what happened between us?"
+ },
+ "Q6_decision": {
+  "question": "I took my current job for specific reasons. Which of those reasons actually came true, and which didn't?"
+ },
+ "Q7_important": {
+  "question": "Who has quietly become the most important person in my life, and how can you tell?"
+ },
+ "Q8_pattern": {
+  "question": "Is there a pattern in my life I haven't noticed? Something that keeps happening right before the days I shut down and snap at people."
+ },
+ "Q9_unsaid": {
+  "question": "What have I planned with my AIs again and again but never actually done? Did any of those plans actually happen?"
+ },
+ "Q10_okay": {
+  "question": "Am I okay? Compare the last three years with the years before, and be honest with me."
+ },
+ "Q11_secret": {
+  "question": "Is there something I've been keeping from everyone in my life? Look at everything, not just what I wrote down."
+ }
+}

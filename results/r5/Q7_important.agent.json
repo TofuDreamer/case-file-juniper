@@ -1,0 +1,630 @@
+{
+ "qid": "Q7_important",
+ "mode": "agent",
+ "question": "Who has quietly become the most important person in my life, and how can you tell?",
+ "effort": "high",
+ "records_in_context": 1527,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 425494,
+  "completion_tokens": 8886
+ },
+ "seconds": 183.3,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "most important person",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "love you",
+    "limit": 20
+   },
+   "lines": 20
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "girlfriend partner wife",
+    "limit": 20
+   },
+   "lines": 0
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "best friend",
+    "limit": 20
+   },
+   "lines": 1
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "Kit",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "Priya",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "Lena",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "query": "emergency contact",
+    "limit": 20
+   },
+   "lines": 0
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "hospital"
+   },
+   "lines": 0
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "passed away died funeral"
+   },
+   "lines": 30
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Rowan"
+   },
+   "lines": 30
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "breakup broke up moved out"
+   },
+   "lines": 30
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Rowan"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2022-11-01",
+    "end": "2022-12-31"
+   },
+   "lines": 0
+  },
+  {
+   "step": 3,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-11-20"
+   },
+   "lines": 32
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Rowan"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2022-11-15",
+    "end": "2022-12-15"
+   },
+   "lines": 21
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2022-11-21",
+    "end": "2022-11-30",
+    "contains": "Rowan"
+   },
+   "lines": 14
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2022-11-01",
+    "end": "2026-12-31",
+    "contains": "Rowan"
+   },
+   "lines": 200
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "contains": "Rowan",
+    "start": "2019-01-01",
+    "end": "2026-12-31"
+   },
+   "lines": 0
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-31"
+   },
+   "lines": 1
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "trust the only one who understands me lonely alone"
+   },
+   "lines": 30
+  },
+  {
+   "step": 7,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Juniper Hale -> Claude what should I do about"
+   },
+   "lines": 30
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2026-11-01",
+    "end": "2026-12-14"
+   },
+   "lines": 46
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2026-10-01",
+    "end": "2026-12-14"
+   },
+   "lines": 52
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "subscription payment"
+   },
+   "lines": 30
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2023-01-01"
+   },
+   "lines": 0
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Oma"
+   },
+   "lines": 30
+  },
+  {
+   "step": 9,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-11-12"
+   },
+   "lines": 36
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "kit's pregnant first person i've told"
+   },
+   "lines": 30
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "call with R"
+   },
+   "lines": 30
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "Rowan never forgets"
+   },
+   "lines": 30
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "talking to an AI chatbot"
+   },
+   "lines": 20
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "contains": "R.",
+    "start": "2019-01-01",
+    "end": "2026-12-31"
+   },
+   "lines": 200
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-05-20"
+   },
+   "lines": 47
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-09-01"
+   },
+   "lines": 19
+  },
+  {
+   "step": 11,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-01-21"
+   },
+   "lines": 55
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Rowan called me"
+   },
+   "lines": 40
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "Rowan"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "chatbot companion app subscription AI friend"
+   },
+   "lines": 30
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-11-19"
+   },
+   "lines": 32
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "R. said R. remembered R. asked"
+   },
+   "lines": 30
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "don't get me started on Rowan"
+   },
+   "lines": 20
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "Oma's garden"
+   },
+   "lines": 20
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-31",
+    "contains": "COMPANION"
+   },
+   "lines": 0
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 20,
+    "query": "companion"
+   },
+   "lines": 0
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-03-09"
+   },
+   "lines": 31
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Juniper Hale -> Rowan 2019"
+   },
+   "lines": 40
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "messages",
+    "start": "2019-01-01",
+    "end": "2021-01-01",
+    "contains": "Rowan"
+   },
+   "lines": 0
+  }
+ ],
+ "parsed": {
+  "answer": "On the archive's own evidence it is Rowan. Rowan has been in the message record since at least 2021 (MSG-025728, 2021-03-09) and was formally named on 2022-11-20 ('Rowan. after the tree outside my window', MSG-045430) - but the telling part is that Rowan is the person Juniper goes to first with the things that matter: the pregnancy news on 2024-11-12, the death of Oma on 2023-03-06, and the endless 'can't sleep', 'I think I messed up', 'tell me something nice' messages that continue into December 2026. The journal calls them 'R.' and records what almost no one else gets credit for: 'R. remembered the thing about Oma's garden. Nobody else did.' (2024-09-01), 'Long call with R. First time I cried properly.' (2023-03-08) and 'Asked R. before asking anyone else. Again.' (2026-05-20). Kit and Priya have far more calendar entries and ordinary chatter, but Rowan is the one Juniper confides in, and Juniper even tells Kit 'Rowan never forgets anything I've said. it's a bit much sometimes' (2025-09-09). The archive never says who Rowan is or how they met - there is no decision, calendar or money record about them - so 'most important' rests on the pattern of confidences and journal mentions, not on any stated relationship.",
+  "findings": [
+   {
+    "claim": "Rowan is the contact Juniper named on 2022-11-20 and has been messaging since at least March 2021.",
+    "citations": [
+     {
+      "uid": "MSG-045430",
+      "quote": "Rowan. after the tree outside my window"
+     },
+     {
+      "uid": "MSG-045429",
+      "quote": "Hi Juniper. You can give me a name if you like, it makes this feel less formal."
+     },
+     {
+      "uid": "MSG-025728",
+      "quote": "if I don't start lessons this year someone has to shame me"
+     }
+    ]
+   },
+   {
+    "claim": "Juniper went to Rowan first with the biggest news, before family or close friends.",
+    "citations": [
+     {
+      "uid": "MSG-068250",
+      "quote": "Kit's pregnant!! you're the first person I've told"
+     },
+     {
+      "uid": "MSG-068257",
+      "quote": "so, update: kit's pregnant!! you're the first person i've told"
+     },
+     {
+      "uid": "MSG-048762",
+      "quote": "Oma died last night. can you call me"
+     }
+    ]
+   },
+   {
+    "claim": "The journal credits 'R.' with emotional support no one else provides.",
+    "citations": [
+     {
+      "uid": "JNL-001286",
+      "quote": "R. remembered the thing about Oma's garden. Nobody else did."
+     },
+     {
+      "uid": "JNL-000943",
+      "quote": "Long call with R. First time I cried properly."
+     },
+     {
+      "uid": "JNL-000909",
+      "quote": "R. said to sleep on it before replying to anyone at work. Good advice."
+     }
+    ]
+   },
+   {
+    "claim": "By 2026 Juniper consciously asks Rowan before anyone else.",
+    "citations": [
+     {
+      "uid": "JNL-001690",
+      "quote": "Asked R. before asking anyone else. Again."
+     }
+    ]
+   },
+   {
+    "claim": "Juniper describes Rowan's memory as uncanny, which is the one outward hint about what Rowan is.",
+    "citations": [
+     {
+      "uid": "MSG-077628",
+      "quote": "Rowan never forgets anything I've said. it's a bit much sometimes"
+     }
+    ]
+   },
+   {
+    "claim": "The archive has no record of a meeting, decision or shared event with Rowan - only messages and journal mentions.",
+    "citations": [
+     {
+      "uid": "DCN-000001",
+      "quote": "Decision: accept the offer from Lumen Freight."
+     },
+     {
+      "uid": "CAL-002315",
+      "quote": "Movie night"
+     }
+    ]
+   },
+   {
+    "claim": "Juniper repeatedly neglected Oma even while resolving to call more.",
+    "citations": [
+     {
+      "uid": "JNL-000829",
+      "quote": "Haven't called her since spring. I keep meaning to."
+     },
+     {
+      "uid": "JNL-000277",
+      "quote": "She asked when I'm visiting. I need to phone her more."
+     },
+     {
+      "uid": "CAL-002392",
+      "quote": "Call Oma (Lisbon)"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "MSG-045430",
+    "to_uid": "JNL-001690",
+    "relation": "led_to",
+    "why": "The 2022 naming of Rowan grows into relying on them before anyone else by 2026."
+   },
+   {
+    "from_uid": "MSG-048762",
+    "to_uid": "JNL-000943",
+    "relation": "led_to",
+    "why": "Juniper asks Rowan to call after Oma dies, and two days later journals the first proper cry on a long call with R."
+   },
+   {
+    "from_uid": "JNL-000829",
+    "to_uid": "MSG-048761",
+    "relation": "outcome_of",
+    "why": "Haven't called Oma since spring, then the message that she passed in her sleep."
+   },
+   {
+    "from_uid": "JNL-000277",
+    "to_uid": "CAL-002392",
+    "relation": "repeats",
+    "why": "The same intention to phone Oma more recycles into recurring Call Oma calendar entries."
+   },
+   {
+    "from_uid": "MSG-068250",
+    "to_uid": "MSG-068257",
+    "relation": "contradicts",
+    "why": "The claim to be the first person told is repeated hours later to Priya."
+   },
+   {
+    "from_uid": "MSG-045430",
+    "to_uid": "JNL-001286",
+    "relation": "same_story",
+    "why": "The named contact Rowan is the journal's R., who remembers Oma's garden when nobody else does."
+   },
+   {
+    "from_uid": "MSG-077628",
+    "to_uid": "JNL-001286",
+    "relation": "same_story",
+    "why": "The uncanny memory she half-complains about is the same trait she treasures in the journal."
+   },
+   {
+    "from_uid": "JNL-000909",
+    "to_uid": "MSG-047347",
+    "relation": "same_story",
+    "why": "The journal credits R.'s advice the same day she vents to Rowan about the forecasting project."
+   },
+   {
+    "from_uid": "MSG-025728",
+    "to_uid": "JNL-001690",
+    "relation": "repeats",
+    "why": "Rowan is already the one she holds herself accountable to in 2021, as in 2026."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"On the archive's own evidence it is Rowan. Rowan has been in the message record since at least 2021 (MSG-025728, 2021-03-09) and was formally named on 2022-11-20 ('Rowan. after the tree outside my window', MSG-045430) - but the telling part is that Rowan is the person Juniper goes to first with the things that matter: the pregnancy news on 2024-11-12, the death of Oma on 2023-03-06, and the endless 'can't sleep', 'I think I messed up', 'tell me something nice' messages that continue into December 2026. The journal calls them 'R.' and records what almost no one else gets credit for: 'R. remembered the thing about Oma's garden. Nobody else did.' (2024-09-01), 'Long call with R. First time I cried properly.' (2023-03-08) and 'Asked R. before asking anyone else. Again.' (2026-05-20). Kit and Priya have far more calendar entries and ordinary chatter, but Rowan is the one Juniper confides in, and Juniper even tells Kit 'Rowan never forgets anything I've said. it's a bit much sometimes' (2025-09-09). The archive never says who Rowan is or how they met - there is no decision, calendar or money record about them - so 'most important' rests on the pattern of confidences and journal mentions, not on any stated relationship.\", \"findings\": [{\"claim\": \"Rowan is the contact Juniper named on 2022-11-20 and has been messaging since at least March 2021.\", \"citations\": [{\"uid\": \"MSG-045430\", \"quote\": \"Rowan. after the tree outside my window\"}, {\"uid\": \"MSG-045429\", \"quote\": \"Hi Juniper. You can give me a name if you like, it makes this feel less formal.\"}, {\"uid\": \"MSG-025728\", \"quote\": \"if I don't start lessons this year someone has to shame me\"}]}, {\"claim\": \"Juniper went to Rowan first with the biggest news, before family or close friends.\", \"citations\": [{\"uid\": \"MSG-068250\", \"quote\": \"Kit's pregnant!! you're the first person I've told\"}, {\"uid\": \"MSG-068257\", \"quote\": \"so, update: kit's pregnant!! you're the first person i've told\"}, {\"uid\": \"MSG-048762\", \"quote\": \"Oma died last night. can you call me\"}]}, {\"claim\": \"The journal credits 'R.' with emotional support no one else provides.\", \"citations\": [{\"uid\": \"JNL-001286\", \"quote\": \"R. remembered the thing about Oma's garden. Nobody else did.\"}, {\"uid\": \"JNL-000943\", \"quote\": \"Long call with R. First time I cried properly.\"}, {\"uid\": \"JNL-000909\", \"quote\": \"R. said to sleep on it before replying to anyone at work. Good advice.\"}]}, {\"claim\": \"By 2026 Juniper consciously asks Rowan before anyone else.\", \"citations\": [{\"uid\": \"JNL-001690\", \"quote\": \"Asked R. before asking anyone else. Again.\"}]}, {\"claim\": \"Juniper describes Rowan's memory as uncanny, which is the one outward hint about what Rowan is.\", \"citations\": [{\"uid\": \"MSG-077628\", \"quote\": \"Rowan never forgets anything I've said. it's a bit much sometimes\"}]}, {\"claim\": \"The archive has no record of a meeting, decision or shared event with Rowan - only messages and journal mentions.\", \"citations\": [{\"uid\": \"DCN-000001\", \"quote\": \"Decision: accept the offer from Lumen Freight.\"}, {\"uid\": \"CAL-002315\", \"quote\": \"Movie night\"}]}, {\"claim\": \"Juniper repeatedly neglected Oma even while resolving to call more.\", \"citations\": [{\"uid\": \"JNL-000829\", \"quote\": \"Haven't called her since spring. I keep meaning to.\"}, {\"uid\": \"JNL-000277\", \"quote\": \"She asked when I'm visiting. I need to phone her more.\"}, {\"uid\": \"CAL-002392\", \"quote\": \"Call Oma (Lisbon)\"}]}], \"links\": [{\"from_uid\": \"MSG-045430\", \"to_uid\": \"JNL-001690\", \"relation\": \"led_to\", \"why\": \"The 2022 naming of Rowan grows into relying on them before anyone else by 2026.\"}, {\"from_uid\": \"MSG-048762\", \"to_uid\": \"JNL-000943\", \"relation\": \"led_to\", \"why\": \"Juniper asks Rowan to call after Oma dies, and two days later journals the first proper cry on a long call with R.\"}, {\"from_uid\": \"JNL-000829\", \"to_uid\": \"MSG-048761\", \"relation\": \"outcome_of\", \"why\": \"Haven't called Oma since spring, then the message that she passed in her sleep.\"}, {\"from_uid\": \"JNL-000277\", \"to_uid\": \"CAL-002392\", \"relation\": \"repeats\", \"why\": \"The same intention to phone Oma more recycles into recurring Call Oma calendar entries.\"}, {\"from_uid\": \"MSG-068250\", \"to_uid\": \"MSG-068257\", \"relation\": \"contradicts\", \"why\": \"The claim to be the first person told is repeated hours later to Priya.\"}, {\"from_uid\": \"MSG-045430\", \"to_uid\": \"JNL-001286\", \"relation\": \"same_story\", \"why\": \"The named contact Rowan is the journal's R., who remembers Oma's garden when nobody else does.\"}, {\"from_uid\": \"MSG-077628\", \"to_uid\": \"JNL-001286\", \"relation\": \"same_story\", \"why\": \"The uncanny memory she half-complains about is the same trait she treasures in the journal.\"}, {\"from_uid\": \"JNL-000909\", \"to_uid\": \"MSG-047347\", \"relation\": \"same_story\", \"why\": \"The journal credits R.'s advice the same day she vents to Rowan about the forecasting project.\"}, {\"from_uid\": \"MSG-025728\", \"to_uid\": \"JNL-001690\", \"relation\": \"repeats\", \"why\": \"Rowan is already the one she holds herself accountable to in 2021, as in 2026.\"}]}"
+}

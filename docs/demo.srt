@@ -1,0 +1,147 @@
+1
+00:00:00,150 --> 00:00:03,320
+In sci-fi movies, you scan a person's whole life
+to solve one mystery.
+
+2
+00:00:03,780 --> 00:00:04,720
+Here's our real test:
+
+3
+00:00:05,020 --> 00:00:07,520
+Why did Juniper Hale quietly disappear
+from her own life?
+
+4
+00:00:07,960 --> 00:00:08,920
+No brain implant needed.
+
+5
+00:00:09,280 --> 00:00:12,120
+We unified 8 fictional years
+from her 9 everyday apps,
+
+6
+00:00:12,340 --> 00:00:16,600
+107,000 records, 3.5M tokens,
+read in one single prompt.
+
+7
+00:00:17,100 --> 00:00:19,200
+Clue 1: who replaced the people she loved?
+
+8
+00:00:19,680 --> 00:00:21,880
+Message counters point to Priya
+at 9,000 messages.
+
+9
+00:00:22,320 --> 00:00:22,860
+Wrong.
+
+10
+00:00:22,980 --> 00:00:24,700
+Connecting four apps reveals the real thread:
+
+11
+00:00:25,000 --> 00:00:26,660
+3:14 AM same-minute replies,
+
+12
+00:00:26,960 --> 00:00:28,420
+monthly $9.99 Ember bills,
+
+13
+00:00:28,420 --> 00:00:30,140
+cancelled friend dinners, and a journal note:
+
+14
+00:00:30,400 --> 00:00:32,860
+'Asked R. before asking anyone else. Again.'
+
+15
+00:00:33,400 --> 00:00:34,360
+Rowan isn't a person.
+
+16
+00:00:34,640 --> 00:00:35,920
+Rowan is an AI companion.
+
+17
+00:00:36,340 --> 00:00:38,200
+Quietly, it took the place of her real circle.
+
+18
+00:00:38,660 --> 00:00:41,140
+Clue 2: what was she still hiding,
+even from Rowan?
+
+19
+00:00:41,520 --> 00:00:44,180
+To Rowan she wrote:
+'just errands today, nothing exciting'
+
+20
+00:00:44,660 --> 00:00:48,640
+Alone in her journal:
+'Exhausted. Woke up at 3am again for no reason I can figure out.'
+
+21
+00:00:48,960 --> 00:00:50,400
+Four private traces tell the rest:
+
+22
+00:00:50,700 --> 00:00:52,560
+late-night heartbeat and Holter monitor searches,
+
+23
+00:00:52,800 --> 00:00:54,460
+clinic bills, and irregular Watch alerts.
+
+24
+00:00:54,900 --> 00:00:57,280
+Four silent footprints she faced completely alone,
+
+25
+00:00:57,480 --> 00:00:59,880
+surfaced strictly as facts from her own records.
+
+26
+00:01:00,280 --> 00:01:01,240
+This isn't movie magic.
+
+27
+00:01:01,560 --> 00:01:04,560
+Our open-source grade.py checks every quote
+char-for-char,
+
+28
+00:01:04,760 --> 00:01:06,320
+beating retrieval by 31 points,
+
+29
+00:01:06,560 --> 00:01:09,280
+and finding the secret in 1 request
+instead of 50 tool calls.
+
+30
+00:01:09,700 --> 00:01:10,320
+Case closed.
+
+31
+00:01:10,560 --> 00:01:13,360
+The one thing that finally saw her whole story
+wasn't her AI.
+
+32
+00:01:13,600 --> 00:01:14,680
+It was her own record.
+
+33
+00:01:15,100 --> 00:01:17,980
+Your whole record stays yours,
+read only with your permission.
+
+34
+00:01:18,320 --> 00:01:19,880
+Any AI is only a guest.

@@ -1,0 +1,757 @@
+{
+ "qid": "Q8_pattern",
+ "mode": "agent",
+ "question": "Is there a pattern in my life I haven't noticed? Something that keeps happening right before the days I shut down and snap at people.",
+ "effort": "high",
+ "records_in_context": 1982,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 613245,
+  "completion_tokens": 38312
+ },
+ "seconds": 712.4,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "snapped at someone irritable short temper",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "shut down exhausted overwhelmed burnout",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "couldn't sleep bad night insomnia tired",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "alcohol drinking hangover wine beer",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-05-31"
+   },
+   "lines": 50
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-11-18"
+   },
+   "lines": 42
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-02-25"
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-01-23"
+   },
+   "lines": 32
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "on-call pager"
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "deadline overtime work late shift"
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "coffee caffeine"
+   },
+   "lines": 40
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Maybe it's the"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "snap"
+   },
+   "lines": 0
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "sleep"
+   },
+   "lines": 3
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "patterns in my life keep happening why do I"
+   },
+   "lines": 40
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "rowan fight argument upset"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "sleep 3"
+   },
+   "lines": 0
+  },
+  {
+   "step": 4,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "sleep 4"
+   },
+   "lines": 200
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-05-30"
+   },
+   "lines": 40
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-11-17"
+   },
+   "lines": 30
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-11-04"
+   },
+   "lines": 54
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-01-04"
+   },
+   "lines": 35
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-01-18"
+   },
+   "lines": 44
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2019-02-06"
+   },
+   "lines": 36
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "on-call"
+   },
+   "lines": 2
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "irritable"
+   },
+   "lines": 0
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 1
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-10-30"
+   },
+   "lines": 51
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "contains": "On-call",
+    "end": "2022-12-31",
+    "start": "2019-01-01"
+   },
+   "lines": 20
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "contains": "Woke up at 3am",
+    "end": "2021-12-31",
+    "start": "2019-01-01"
+   },
+   "lines": 6
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "shift",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 6
+  },
+  {
+   "step": 7,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-03-09"
+   },
+   "lines": 49
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "query": "pager called in at 2am incident production down",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "query": "rent increase money tight budget",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-04-17"
+   },
+   "lines": 46
+  },
+  {
+   "step": 8,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-11-19"
+   },
+   "lines": 28
+  },
+  {
+   "step": 9,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-12-02"
+   },
+   "lines": 53
+  },
+  {
+   "step": 9,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-10-07"
+   },
+   "lines": 57
+  },
+  {
+   "step": 9,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-08-12"
+   },
+   "lines": 54
+  },
+  {
+   "step": 9,
+   "tool": "read_day",
+   "args": {
+    "date": "2019-11-29"
+   },
+   "lines": 47
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "tired"
+   },
+   "lines": 0
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "why am I"
+   },
+   "lines": 0
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "Need to sort out my sleep"
+   },
+   "lines": 27
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "Bad night"
+   },
+   "lines": 27
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "3am woke up middle of the night wake"
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "burnout",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 0
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "mood",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 0
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "contains": "OVERDRAFT",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "contains": "On-call",
+    "end": "2020-11-01",
+    "start": "2019-01-01"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-03-02"
+   },
+   "lines": 49
+  },
+  {
+   "step": 12,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-09-25"
+   },
+   "lines": 35
+  },
+  {
+   "step": 12,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "sorry it's 3am again Rowan"
+   },
+   "lines": 30
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "pager week rotation nights"
+   },
+   "lines": 30
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-07-14"
+   },
+   "lines": 46
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-10-02"
+   },
+   "lines": 50
+  },
+  {
+   "step": 13,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-12-14"
+   },
+   "lines": 34
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-05-08"
+   },
+   "lines": 31
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-01-25"
+   },
+   "lines": 40
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-11-29"
+   },
+   "lines": 34
+  },
+  {
+   "step": 14,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-12-16"
+   },
+   "lines": 43
+  }
+ ],
+ "parsed": {
+  "answer": "The strongest pattern in the archive is that your worst days - the ones you journal as 'Snapped at someone over nothing' or 'Exhausted. Woke up at 3am' - keep landing inside or at the start of your week-long Lumen pager rotation, which shows up in the calendar for years (2020, 2021, 2023, 2024 and on to 2026). On 2021-01-25, 2023-05-08 and 2024-11-18 the on-call week begins on the very day you log 3am wake-ups or snapping, and the wearable shows 4.3-4.7h of sleep on those days. You have noticed the effect at least four times in conversations with AI assistants - you drafted an on-call shift proposal in 2023, again in 2024, asked in 2025 what data would convince management, and in 2026 asked to rewrite the proposal 'so it doesn't sound like I'm just complaining' - but your journal keeps blaming something else ('Maybe it's the coffee', 'for no reason I can figure out'). It is not purely sleep: 2025-05-31 and 2020-08-12 show snapping after 7.3-7.7h of sleep, and not every snapped day is an on-call day, so the archive supports a strong association rather than a proven cause. The other repeated behaviour is the cleanup: dozens of 'sorry if I was short' messages to friends and family across 2019-2026, sent right after the short days.",
+  "findings": [
+   {
+    "claim": "Your on-call weeks are week-long ('Mon-Sun') pager rotations, recorded in the calendar from 2020 through 2026.",
+    "citations": [
+     {
+      "uid": "CAL-001213",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-002596",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-003496",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     }
+    ]
+   },
+   {
+    "claim": "The 3am wake-up journals fall on days that are also on-call days, with short sleep logged.",
+    "citations": [
+     {
+      "uid": "JNL-000442",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "JNL-000976",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     },
+     {
+      "uid": "HLT-001589",
+      "quote": "sleep 4.6h, resting HR 61, steps 12522"
+     }
+    ]
+   },
+   {
+    "claim": "The snapping journal entry on 2024-11-18 comes at the end of a day that started with an on-call week and 4.7h of sleep, after a 'mind racing' night.",
+    "citations": [
+     {
+      "uid": "JNL-001346",
+      "quote": "Snapped at someone over nothing."
+     },
+     {
+      "uid": "HLT-002149",
+      "quote": "sleep 4.7h, resting HR 63, steps 8295"
+     },
+     {
+      "uid": "JNL-001345",
+      "quote": "Bad night. Mind racing. Need to sort out my sleep."
+     }
+    ]
+   },
+   {
+    "claim": "You have already identified the on-call rotation as the cause in AI conversations, repeatedly, over four years.",
+    "citations": [
+     {
+      "uid": "AIC-000113",
+      "quote": "Help me write a proposal to replace a week-long on-call rotation with shorter shifts."
+     },
+     {
+      "uid": "AIC-000460",
+      "quote": "Week-long shifts are costing us sleep and focus; here is a follow-the-sun alternative..."
+     },
+     {
+      "uid": "AIC-000872",
+      "quote": "Sleep and resting heart rate from wearables before, during and after the week, incident response times late in the shift, and sick days in the week after."
+     },
+     {
+      "uid": "AIC-001368",
+      "quote": "Rewrite my shift proposal so it doesn't sound like I'm just complaining."
+     }
+    ]
+   },
+   {
+    "claim": "In your journal you attribute the same days to coffee or to nothing identifiable, not to work.",
+    "citations": [
+     {
+      "uid": "JNL-000439",
+      "quote": "Rainy day, stayed in. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-001175",
+      "quote": "Cleaned the flat. Maybe it's the coffee."
+     }
+    ]
+   },
+   {
+    "claim": "Snapping also happens after good sleep, so sleep alone doesn't explain it.",
+    "citations": [
+     {
+      "uid": "HLT-002343",
+      "quote": "sleep 7.3h, resting HR 59, steps 13149"
+     },
+     {
+      "uid": "JNL-001466",
+      "quote": "Snapped at someone over nothing."
+     }
+    ]
+   },
+   {
+    "claim": "You habitually send apologies for being short to many different people, right after those days.",
+    "citations": [
+     {
+      "uid": "MSG-024197",
+      "quote": "sorry if I was short"
+     },
+     {
+      "uid": "MSG-068424",
+      "quote": "sorry if I was short"
+     }
+    ]
+   },
+   {
+    "claim": "The 3am wake-ups are not one-off; you have messaged a friend about them too.",
+    "citations": [
+     {
+      "uid": "MSG-060353",
+      "quote": "sorry it's 3am again"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "CAL-001213",
+    "to_uid": "JNL-000442",
+    "relation": "same_story",
+    "why": "The on-call week begins the same day you journal a 3am wake-up in January 2021."
+   },
+   {
+    "from_uid": "CAL-002596",
+    "to_uid": "JNL-000976",
+    "relation": "same_story",
+    "why": "Same on-call day in May 2023, again a 3am wake-up with 4.6h sleep."
+   },
+   {
+    "from_uid": "CAL-003496",
+    "to_uid": "JNL-001346",
+    "relation": "same_story",
+    "why": "On-call week starts 2024-11-18 and you snap that night after one short night."
+   },
+   {
+    "from_uid": "JNL-001345",
+    "to_uid": "JNL-001346",
+    "relation": "led_to",
+    "why": "The 'mind racing' bad night is followed the next evening by snapping at someone."
+   },
+   {
+    "from_uid": "HLT-002149",
+    "to_uid": "JNL-001346",
+    "relation": "led_to",
+    "why": "4.7h of sleep the same morning precedes the snapping entry that night."
+   },
+   {
+    "from_uid": "AIC-000113",
+    "to_uid": "AIC-000460",
+    "relation": "repeats",
+    "why": "The same on-call shift proposal is rewritten via another assistant nine months later."
+   },
+   {
+    "from_uid": "AIC-000460",
+    "to_uid": "AIC-001368",
+    "relation": "same_story",
+    "why": "Two years later you are still polishing the same proposal, now worried it sounds like complaining."
+   },
+   {
+    "from_uid": "JNL-000439",
+    "to_uid": "AIC-000872",
+    "relation": "contradicts",
+    "why": "You blame coffee in the journal while telling ChatGPT the pager week is what costs you sleep."
+   },
+   {
+    "from_uid": "MSG-060353",
+    "to_uid": "AIC-000872",
+    "relation": "same_story",
+    "why": "The '3am again' wake-ups you mention to Rowan are exactly the sleep loss you wanted data on."
+   },
+   {
+    "from_uid": "CAL-001085",
+    "to_uid": "JNL-000385",
+    "relation": "same_story",
+    "why": "Snapping on 2020-11-04 happens inside the on-call week that began 2020-11-02."
+   },
+   {
+    "from_uid": "MSG-024197",
+    "to_uid": "JNL-000440",
+    "relation": "same_story",
+    "why": "On 2021-01-23 you apologize to Owen for being short and journal snapping that night."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The strongest pattern in the archive is that your worst days - the ones you journal as 'Snapped at someone over nothing' or 'Exhausted. Woke up at 3am' - keep landing inside or at the start of your week-long Lumen pager rotation, which shows up in the calendar for years (2020, 2021, 2023, 2024 and on to 2026). On 2021-01-25, 2023-05-08 and 2024-11-18 the on-call week begins on the very day you log 3am wake-ups or snapping, and the wearable shows 4.3-4.7h of sleep on those days. You have noticed the effect at least four times in conversations with AI assistants - you drafted an on-call shift proposal in 2023, again in 2024, asked in 2025 what data would convince management, and in 2026 asked to rewrite the proposal 'so it doesn't sound like I'm just complaining' - but your journal keeps blaming something else ('Maybe it's the coffee', 'for no reason I can figure out'). It is not purely sleep: 2025-05-31 and 2020-08-12 show snapping after 7.3-7.7h of sleep, and not every snapped day is an on-call day, so the archive supports a strong association rather than a proven cause. The other repeated behaviour is the cleanup: dozens of 'sorry if I was short' messages to friends and family across 2019-2026, sent right after the short days.\", \"findings\": [{\"claim\": \"Your on-call weeks are week-long ('Mon-Sun') pager rotations, recorded in the calendar from 2020 through 2026.\", \"citations\": [{\"uid\": \"CAL-001213\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-002596\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-003496\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}]}, {\"claim\": \"The 3am wake-up journals fall on days that are also on-call days, with short sleep logged.\", \"citations\": [{\"uid\": \"JNL-000442\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"JNL-000976\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}, {\"uid\": \"HLT-001589\", \"quote\": \"sleep 4.6h, resting HR 61, steps 12522\"}]}, {\"claim\": \"The snapping journal entry on 2024-11-18 comes at the end of a day that started with an on-call week and 4.7h of sleep, after a 'mind racing' night.\", \"citations\": [{\"uid\": \"JNL-001346\", \"quote\": \"Snapped at someone over nothing.\"}, {\"uid\": \"HLT-002149\", \"quote\": \"sleep 4.7h, resting HR 63, steps 8295\"}, {\"uid\": \"JNL-001345\", \"quote\": \"Bad night. Mind racing. Need to sort out my sleep.\"}]}, {\"claim\": \"You have already identified the on-call rotation as the cause in AI conversations, repeatedly, over four years.\", \"citations\": [{\"uid\": \"AIC-000113\", \"quote\": \"Help me write a proposal to replace a week-long on-call rotation with shorter shifts.\"}, {\"uid\": \"AIC-000460\", \"quote\": \"Week-long shifts are costing us sleep and focus; here is a follow-the-sun alternative...\"}, {\"uid\": \"AIC-000872\", \"quote\": \"Sleep and resting heart rate from wearables before, during and after the week, incident response times late in the shift, and sick days in the week after.\"}, {\"uid\": \"AIC-001368\", \"quote\": \"Rewrite my shift proposal so it doesn't sound like I'm just complaining.\"}]}, {\"claim\": \"In your journal you attribute the same days to coffee or to nothing identifiable, not to work.\", \"citations\": [{\"uid\": \"JNL-000439\", \"quote\": \"Rainy day, stayed in. Maybe it's the coffee.\"}, {\"uid\": \"JNL-001175\", \"quote\": \"Cleaned the flat. Maybe it's the coffee.\"}]}, {\"claim\": \"Snapping also happens after good sleep, so sleep alone doesn't explain it.\", \"citations\": [{\"uid\": \"HLT-002343\", \"quote\": \"sleep 7.3h, resting HR 59, steps 13149\"}, {\"uid\": \"JNL-001466\", \"quote\": \"Snapped at someone over nothing.\"}]}, {\"claim\": \"You habitually send apologies for being short to many different people, right after those days.\", \"citations\": [{\"uid\": \"MSG-024197\", \"quote\": \"sorry if I was short\"}, {\"uid\": \"MSG-068424\", \"quote\": \"sorry if I was short\"}]}, {\"claim\": \"The 3am wake-ups are not one-off; you have messaged a friend about them too.\", \"citations\": [{\"uid\": \"MSG-060353\", \"quote\": \"sorry it's 3am again\"}]}], \"links\": [{\"from_uid\": \"CAL-001213\", \"to_uid\": \"JNL-000442\", \"relation\": \"same_story\", \"why\": \"The on-call week begins the same day you journal a 3am wake-up in January 2021.\"}, {\"from_uid\": \"CAL-002596\", \"to_uid\": \"JNL-000976\", \"relation\": \"same_story\", \"why\": \"Same on-call day in May 2023, again a 3am wake-up with 4.6h sleep.\"}, {\"from_uid\": \"CAL-003496\", \"to_uid\": \"JNL-001346\", \"relation\": \"same_story\", \"why\": \"On-call week starts 2024-11-18 and you snap that night after one short night.\"}, {\"from_uid\": \"JNL-001345\", \"to_uid\": \"JNL-001346\", \"relation\": \"led_to\", \"why\": \"The 'mind racing' bad night is followed the next evening by snapping at someone.\"}, {\"from_uid\": \"HLT-002149\", \"to_uid\": \"JNL-001346\", \"relation\": \"led_to\", \"why\": \"4.7h of sleep the same morning precedes the snapping entry that night.\"}, {\"from_uid\": \"AIC-000113\", \"to_uid\": \"AIC-000460\", \"relation\": \"repeats\", \"why\": \"The same on-call shift proposal is rewritten via another assistant nine months later.\"}, {\"from_uid\": \"AIC-000460\", \"to_uid\": \"AIC-001368\", \"relation\": \"same_story\", \"why\": \"Two years later you are still polishing the same proposal, now worried it sounds like complaining.\"}, {\"from_uid\": \"JNL-000439\", \"to_uid\": \"AIC-000872\", \"relation\": \"contradicts\", \"why\": \"You blame coffee in the journal while telling ChatGPT the pager week is what costs you sleep.\"}, {\"from_uid\": \"MSG-060353\", \"to_uid\": \"AIC-000872\", \"relation\": \"same_story\", \"why\": \"The '3am again' wake-ups you mention to Rowan are exactly the sleep loss you wanted data on.\"}, {\"from_uid\": \"CAL-001085\", \"to_uid\": \"JNL-000385\", \"relation\": \"same_story\", \"why\": \"Snapping on 2020-11-04 happens inside the on-call week that began 2020-11-02.\"}, {\"from_uid\": \"MSG-024197\", \"to_uid\": \"JNL-000440\", \"relation\": \"same_story\", \"why\": \"On 2021-01-23 you apologize to Owen for being short and journal snapping that night.\"}]}"
+}

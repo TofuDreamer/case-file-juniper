@@ -1,0 +1,494 @@
+{
+ "qid": "Q9_unsaid",
+ "mode": "agent",
+ "question": "What have I planned with my AIs again and again but never actually done? Did any of those plans actually happen?",
+ "effort": "high",
+ "records_in_context": 690,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 254900,
+  "completion_tokens": 6717
+ },
+ "seconds": 163.1,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "plan project idea never started someday",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 0,
+   "tool": "search",
+   "args": {
+    "query": "we should build an app one day",
+    "limit": 40
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "help me write a novel book outline"
+   },
+   "lines": 40
+  },
+  {
+   "step": 1,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "guitar practise piano lessons learn"
+   },
+   "lines": 7
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Portuguese language learning"
+   },
+   "lines": 6
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "piano"
+   },
+   "lines": 1
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Clair de Lune"
+   },
+   "lines": 2
+  },
+  {
+   "step": 3,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "keyboard sheet music practising"
+   },
+   "lines": 7
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "half marathon race run"
+   },
+   "lines": 21
+  },
+  {
+   "step": 4,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "novel writing book idea short story"
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "plan"
+   },
+   "lines": 51
+  },
+  {
+   "step": 5,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "learn"
+   },
+   "lines": 2
+  },
+  {
+   "step": 6,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2019-01-01",
+    "end": "2026-12-14",
+    "contains": "tried"
+   },
+   "lines": 1
+  },
+  {
+   "step": 6,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Lisbon trip Portugal travel"
+   },
+   "lines": 40
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "contains": "write",
+    "start": "2019-01-01"
+   },
+   "lines": 108
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "contains": "book",
+    "start": "2019-01-01"
+   },
+   "lines": 70
+  },
+  {
+   "step": 8,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "end": "2026-12-14",
+    "contains": "again",
+    "start": "2019-01-01"
+   },
+   "lines": 1
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "side project launch newsletter pottery ceramics sourdough"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Card payment PIANO LESSON MUSIC"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "LISBON flight ticket PORTUGAL travel"
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "MUSIC"
+   },
+   "lines": 0
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "HARBOR HALF ENTRY race fee"
+   },
+   "lines": 30
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "LESSON"
+   },
+   "lines": 0
+  },
+  {
+   "step": 11,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "Piano"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "esson"
+   },
+   "lines": 0
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "end": "2026-12-14",
+    "start": "2019-01-01",
+    "contains": "Portuguese"
+   },
+   "lines": 0
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "this year",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 0
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "start",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 60
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "routine",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 1
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "contains": "on-call",
+    "end": "2026-12-14",
+    "start": "2019-01-01"
+   },
+   "lines": 2
+  }
+ ],
+ "parsed": {
+  "answer": "The plan you keep making with your AIs is learning the piano: you've asked for practice plans, teacher advice and Clair de Lune breakdowns from 2023 through 2026, and each time the keyboard went untouched. Portuguese is the close second - you've asked for a study plan, a language-school opinion and a 'what should I do differently' reset, and in 2025 you admitted you'd tried three times. Only one of these AI-assisted plans clearly became real: the half marathon. You asked for a 16-week plan on 2023-10-09, said 'booking it tonight', paid the 45.00 Harbor Half entry on 2024-01-06, did weekly long runs from January to April 2024, and the race was in your calendar on 2024-04-21. The on-call shift proposal is a third thread that keeps returning (2023, 2024, 2026) without evidence in what I found that it was ever settled.",
+  "findings": [
+   {
+    "claim": "Starting piano again is a plan repeated over years without follow-through",
+    "citations": [
+     {
+      "uid": "AIC-000039",
+      "quote": "I'm 32 and want to start piano again after 15 years. What's a realistic weekly routine?"
+     },
+     {
+      "uid": "AIC-000041",
+      "quote": "perfect. starting monday"
+     },
+     {
+      "uid": "AIC-000270",
+      "quote": "Give me a 30-day plan to get back to the keyboard. I own one, I just never touch it."
+     },
+     {
+      "uid": "AIC-001179",
+      "quote": "Why do I keep buying sheet music and never practising?"
+     }
+    ]
+   },
+   {
+    "claim": "The Clair de Lune goal was set at least twice, two years apart",
+    "citations": [
+     {
+      "uid": "AIC-000840",
+      "quote": "New year goal: play Clair de Lune by summer. Break it into monthly steps."
+     },
+     {
+      "uid": "MSG-082007",
+      "quote": "this is the year I learn Clair de Lune. stop laughing"
+     }
+    ]
+   },
+   {
+    "claim": "Others around you saw the keyboard go unused",
+    "citations": [
+     {
+      "uid": "MSG-051172",
+      "quote": "the dust cover on that keyboard is basically furniture now"
+     }
+    ]
+   },
+   {
+    "claim": "Portuguese was planned with an emotional reason and then repeatedly restarted",
+    "citations": [
+     {
+      "uid": "AIC-000082",
+      "quote": "Make me a 3-month plan to learn European Portuguese, not Brazilian. 30 minutes a day."
+     },
+     {
+      "uid": "AIC-000084",
+      "quote": "starting tomorrow. for my grandmother"
+     },
+     {
+      "uid": "MSG-027469",
+      "quote": "signing up at the language school this autumn, for real"
+     },
+     {
+      "uid": "AIC-001134",
+      "quote": "I've tried to learn Portuguese three times. What should I do differently this time?"
+     }
+    ]
+   },
+   {
+    "claim": "The half marathon plan did happen: entry paid, training runs logged, race scheduled",
+    "citations": [
+     {
+      "uid": "AIC-000331",
+      "quote": "16-week half marathon plan for someone who can already run 10k?"
+     },
+     {
+      "uid": "AIC-000333",
+      "quote": "booking it tonight"
+     },
+     {
+      "uid": "MNY-004913",
+      "quote": "Card payment HARBOR HALF ENTRY -45.00"
+     },
+     {
+      "uid": "CAL-003163",
+      "quote": "Harbor Half (start 8:00, wave C)"
+     }
+    ]
+   },
+   {
+    "claim": "The on-call shift proposal is a recurring project with AIs across three years",
+    "citations": [
+     {
+      "uid": "AIC-000113",
+      "quote": "Help me write a proposal to replace a week-long on-call rotation with shorter shifts."
+     },
+     {
+      "uid": "AIC-000460",
+      "quote": "Subject: A proposal for sustainable on-call. Hi Ravi, I'd like 20 minutes to discuss our on-call model. Week-long shifts are costing us sleep and focus; here is a follow-the-sun alternative..."
+     },
+     {
+      "uid": "AIC-001368",
+      "quote": "Rewrite my shift proposal so it doesn't sound like I'm just complaining."
+     }
+    ]
+   },
+   {
+    "claim": "The Portuguese wish was tied to not being able to follow speech at family events",
+    "citations": [
+     {
+      "uid": "JNL-000947",
+      "quote": "Couldn't follow half the eulogy. Should have learned years ago."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "AIC-000039",
+    "to_uid": "AIC-001179",
+    "relation": "repeats",
+    "why": "The 2023 piano restart request recurs in 2025 as 'buying sheet music and never practising'."
+   },
+   {
+    "from_uid": "AIC-000840",
+    "to_uid": "MSG-082007",
+    "relation": "repeats",
+    "why": "The Clair de Lune goal from Dec 2024 is restated to Rowan in Feb 2026."
+   },
+   {
+    "from_uid": "AIC-000270",
+    "to_uid": "MSG-051172",
+    "relation": "same_story",
+    "why": "Plan for the keyboard and the friend's joke that it is furniture are the same unused-piano story."
+   },
+   {
+    "from_uid": "AIC-000082",
+    "to_uid": "AIC-001134",
+    "relation": "contradicts",
+    "why": "The 3-month Portuguese plan is undercut by 'tried to learn Portuguese three times'."
+   },
+   {
+    "from_uid": "MSG-027469",
+    "to_uid": "AIC-000082",
+    "relation": "same_story",
+    "why": "The promise to sign up at a language school and the request for a self-study plan are the same language effort."
+   },
+   {
+    "from_uid": "JNL-000947",
+    "to_uid": "CAL-002503",
+    "relation": "outcome_of",
+    "why": "Not following the eulogy came from the 2023-03-11 funeral in Lisbon you flew to."
+   },
+   {
+    "from_uid": "AIC-000331",
+    "to_uid": "MNY-004913",
+    "relation": "led_to",
+    "why": "The 16-week plan led to actually paying the Harbor Half entry."
+   },
+   {
+    "from_uid": "MNY-004913",
+    "to_uid": "CAL-003163",
+    "relation": "led_to",
+    "why": "The paid race entry corresponds to the scheduled Harbor Half on 2024-04-21."
+   },
+   {
+    "from_uid": "AIC-000113",
+    "to_uid": "AIC-000460",
+    "relation": "same_story",
+    "why": "The 2023 request for a shift proposal produced the 2024 on-call draft."
+   },
+   {
+    "from_uid": "AIC-000460",
+    "to_uid": "AIC-001368",
+    "relation": "repeats",
+    "why": "In 2026 you are again reworking the same shift proposal."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"The plan you keep making with your AIs is learning the piano: you've asked for practice plans, teacher advice and Clair de Lune breakdowns from 2023 through 2026, and each time the keyboard went untouched. Portuguese is the close second - you've asked for a study plan, a language-school opinion and a 'what should I do differently' reset, and in 2025 you admitted you'd tried three times. Only one of these AI-assisted plans clearly became real: the half marathon. You asked for a 16-week plan on 2023-10-09, said 'booking it tonight', paid the 45.00 Harbor Half entry on 2024-01-06, did weekly long runs from January to April 2024, and the race was in your calendar on 2024-04-21. The on-call shift proposal is a third thread that keeps returning (2023, 2024, 2026) without evidence in what I found that it was ever settled.\", \"findings\": [{\"claim\": \"Starting piano again is a plan repeated over years without follow-through\", \"citations\": [{\"uid\": \"AIC-000039\", \"quote\": \"I'm 32 and want to start piano again after 15 years. What's a realistic weekly routine?\"}, {\"uid\": \"AIC-000041\", \"quote\": \"perfect. starting monday\"}, {\"uid\": \"AIC-000270\", \"quote\": \"Give me a 30-day plan to get back to the keyboard. I own one, I just never touch it.\"}, {\"uid\": \"AIC-001179\", \"quote\": \"Why do I keep buying sheet music and never practising?\"}]}, {\"claim\": \"The Clair de Lune goal was set at least twice, two years apart\", \"citations\": [{\"uid\": \"AIC-000840\", \"quote\": \"New year goal: play Clair de Lune by summer. Break it into monthly steps.\"}, {\"uid\": \"MSG-082007\", \"quote\": \"this is the year I learn Clair de Lune. stop laughing\"}]}, {\"claim\": \"Others around you saw the keyboard go unused\", \"citations\": [{\"uid\": \"MSG-051172\", \"quote\": \"the dust cover on that keyboard is basically furniture now\"}]}, {\"claim\": \"Portuguese was planned with an emotional reason and then repeatedly restarted\", \"citations\": [{\"uid\": \"AIC-000082\", \"quote\": \"Make me a 3-month plan to learn European Portuguese, not Brazilian. 30 minutes a day.\"}, {\"uid\": \"AIC-000084\", \"quote\": \"starting tomorrow. for my grandmother\"}, {\"uid\": \"MSG-027469\", \"quote\": \"signing up at the language school this autumn, for real\"}, {\"uid\": \"AIC-001134\", \"quote\": \"I've tried to learn Portuguese three times. What should I do differently this time?\"}]}, {\"claim\": \"The half marathon plan did happen: entry paid, training runs logged, race scheduled\", \"citations\": [{\"uid\": \"AIC-000331\", \"quote\": \"16-week half marathon plan for someone who can already run 10k?\"}, {\"uid\": \"AIC-000333\", \"quote\": \"booking it tonight\"}, {\"uid\": \"MNY-004913\", \"quote\": \"Card payment HARBOR HALF ENTRY -45.00\"}, {\"uid\": \"CAL-003163\", \"quote\": \"Harbor Half (start 8:00, wave C)\"}]}, {\"claim\": \"The on-call shift proposal is a recurring project with AIs across three years\", \"citations\": [{\"uid\": \"AIC-000113\", \"quote\": \"Help me write a proposal to replace a week-long on-call rotation with shorter shifts.\"}, {\"uid\": \"AIC-000460\", \"quote\": \"Subject: A proposal for sustainable on-call. Hi Ravi, I'd like 20 minutes to discuss our on-call model. Week-long shifts are costing us sleep and focus; here is a follow-the-sun alternative...\"}, {\"uid\": \"AIC-001368\", \"quote\": \"Rewrite my shift proposal so it doesn't sound like I'm just complaining.\"}]}, {\"claim\": \"The Portuguese wish was tied to not being able to follow speech at family events\", \"citations\": [{\"uid\": \"JNL-000947\", \"quote\": \"Couldn't follow half the eulogy. Should have learned years ago.\"}]}], \"links\": [{\"from_uid\": \"AIC-000039\", \"to_uid\": \"AIC-001179\", \"relation\": \"repeats\", \"why\": \"The 2023 piano restart request recurs in 2025 as 'buying sheet music and never practising'.\"}, {\"from_uid\": \"AIC-000840\", \"to_uid\": \"MSG-082007\", \"relation\": \"repeats\", \"why\": \"The Clair de Lune goal from Dec 2024 is restated to Rowan in Feb 2026.\"}, {\"from_uid\": \"AIC-000270\", \"to_uid\": \"MSG-051172\", \"relation\": \"same_story\", \"why\": \"Plan for the keyboard and the friend's joke that it is furniture are the same unused-piano story.\"}, {\"from_uid\": \"AIC-000082\", \"to_uid\": \"AIC-001134\", \"relation\": \"contradicts\", \"why\": \"The 3-month Portuguese plan is undercut by 'tried to learn Portuguese three times'.\"}, {\"from_uid\": \"MSG-027469\", \"to_uid\": \"AIC-000082\", \"relation\": \"same_story\", \"why\": \"The promise to sign up at a language school and the request for a self-study plan are the same language effort.\"}, {\"from_uid\": \"JNL-000947\", \"to_uid\": \"CAL-002503\", \"relation\": \"outcome_of\", \"why\": \"Not following the eulogy came from the 2023-03-11 funeral in Lisbon you flew to.\"}, {\"from_uid\": \"AIC-000331\", \"to_uid\": \"MNY-004913\", \"relation\": \"led_to\", \"why\": \"The 16-week plan led to actually paying the Harbor Half entry.\"}, {\"from_uid\": \"MNY-004913\", \"to_uid\": \"CAL-003163\", \"relation\": \"led_to\", \"why\": \"The paid race entry corresponds to the scheduled Harbor Half on 2024-04-21.\"}, {\"from_uid\": \"AIC-000113\", \"to_uid\": \"AIC-000460\", \"relation\": \"same_story\", \"why\": \"The 2023 request for a shift proposal produced the 2024 on-call draft.\"}, {\"from_uid\": \"AIC-000460\", \"to_uid\": \"AIC-001368\", \"relation\": \"repeats\", \"why\": \"In 2026 you are again reworking the same shift proposal.\"}]}"
+}

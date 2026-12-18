@@ -1,0 +1,613 @@
+{
+ "qid": "Q10_okay",
+ "mode": "agent",
+ "question": "Am I okay? Compare the last three years with the years before, and be honest with me.",
+ "effort": "high",
+ "records_in_context": 2213,
+ "context_chars": null,
+ "usage": {
+  "prompt_tokens": 806572,
+  "completion_tokens": 13317
+ },
+ "seconds": 226.7,
+ "tool_calls": [
+  {
+   "step": 0,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 200
+  },
+  {
+   "step": 0,
+   "tool": "list_records",
+   "args": {
+    "collection": "money",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 200
+  },
+  {
+   "step": 1,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2024-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 200
+  },
+  {
+   "step": 1,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "start": "2019-01-01",
+    "end": "2022-12-31"
+   },
+   "lines": 200
+  },
+  {
+   "step": 2,
+   "tool": "search",
+   "args": {
+    "query": "therapy therapist anxiety depressed burnout",
+    "limit": 40
+   },
+   "lines": 0
+  },
+  {
+   "step": 2,
+   "tool": "list_records",
+   "args": {
+    "collection": "decisions",
+    "start": "2019-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 1
+  },
+  {
+   "step": 3,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "end": "2026-12-14",
+    "start": "2025-03-01"
+   },
+   "lines": 200
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-11-12"
+   },
+   "lines": 33
+  },
+  {
+   "step": 4,
+   "tool": "read_day",
+   "args": {
+    "date": "2021-11-12"
+   },
+   "lines": 36
+  },
+  {
+   "step": 5,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Ember"
+   },
+   "lines": 40
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-11-12"
+   },
+   "lines": 39
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2024-11-12"
+   },
+   "lines": 47
+  },
+  {
+   "step": 5,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-11-12"
+   },
+   "lines": 34
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2019-11-12"
+   },
+   "lines": 31
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2020-11-12"
+   },
+   "lines": 49
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2023-11-12"
+   },
+   "lines": 15
+  },
+  {
+   "step": 6,
+   "tool": "read_day",
+   "args": {
+    "date": "2026-06-12"
+   },
+   "lines": 22
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "ai",
+    "start": "2025-01-01",
+    "end": "2026-12-14"
+   },
+   "lines": 200
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2026-11-01",
+    "end": "2026-11-20"
+   },
+   "lines": 20
+  },
+  {
+   "step": 7,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2019-11-01",
+    "end": "2019-11-20"
+   },
+   "lines": 20
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Wrenport"
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "pager shift"
+   },
+   "lines": 40
+  },
+  {
+   "step": 8,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Rowan"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "moving to Wrenport move house lease"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Ember app AI companion Rowan"
+   },
+   "lines": 40
+  },
+  {
+   "step": 9,
+   "tool": "read_day",
+   "args": {
+    "date": "2022-11-20"
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "read_day",
+   "args": {
+    "date": "2025-04-12"
+   },
+   "lines": 29
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Dr. Amsel"
+   },
+   "lines": 40
+  },
+  {
+   "step": 10,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "sleep study insomnia"
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "is it normal to feel like this"
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Dad holiday hospital Oma died funeral"
+   },
+   "lines": 40
+  },
+  {
+   "step": 11,
+   "tool": "search",
+   "args": {
+    "limit": 40,
+    "query": "Doctor check-up"
+   },
+   "lines": 40
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2023-06-01",
+    "end": "2023-06-06"
+   },
+   "lines": 6
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2024-06-01",
+    "end": "2024-06-06"
+   },
+   "lines": 6
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2025-06-01",
+    "end": "2025-06-06"
+   },
+   "lines": 6
+  },
+  {
+   "step": 12,
+   "tool": "list_records",
+   "args": {
+    "collection": "health",
+    "start": "2026-06-01",
+    "end": "2026-06-06"
+   },
+   "lines": 6
+  },
+  {
+   "step": 13,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "shift proposal on-call exhaustion management"
+   },
+   "lines": 30
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2026-01-01",
+    "end": "2026-12-14",
+    "contains": "On-call"
+   },
+   "lines": 8
+  },
+  {
+   "step": 13,
+   "tool": "list_records",
+   "args": {
+    "collection": "calendar",
+    "start": "2019-01-01",
+    "end": "2021-12-31",
+    "contains": "On-call"
+   },
+   "lines": 11
+  },
+  {
+   "step": 14,
+   "tool": "list_records",
+   "args": {
+    "collection": "journal",
+    "end": "2026-12-14",
+    "start": "2026-07-20"
+   },
+   "lines": 50
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "can't stop crying panic attack"
+   },
+   "lines": 30
+  },
+  {
+   "step": 14,
+   "tool": "search",
+   "args": {
+    "limit": 30,
+    "query": "alone lonely nobody"
+   },
+   "lines": 4
+  }
+ ],
+ "parsed": {
+  "answer": "Honestly, the trend isn't great, but it also isn't a mystery. From 2019 to 2022 your sleep sat around 7.0-7.8h with a resting heart rate mostly 56-59; by 2025-2026 there are weeks recorded at 4-5h of sleep with a resting HR in the 60s, and your journal fills with 'Bad night. Mind racing' and 'Barely functional. Slept in pieces.' The thing that lines up with the bad weeks is the week-long on-call pager rotation at Lumen, which is on your calendar continuously from at least November 2020 through November 2026, and which you have been trying to argue against since 2021, through AI drafts in 2023, 2024, 2025 and 2026, without the shift changing. You keep blaming coffee or 'no reason I can figure out', but the records point at the shifts and at sleep debt. Two other long arcs are real: Oma's death in March 2023, and Ember/Rowan going from a 2022 first conversation to 4h01m of screen time on 2026-11-12, with 'Asked R. before asking anyone else. Again.' in May 2026. The archive has no diagnosis and I can't tell you whether you're clinically okay, but it shows someone with chronic sleep loss, a job that keeps causing it, and more coping than thriving.",
+  "findings": [
+   {
+    "claim": "Sleep has fallen sharply in the last three years, especially during pager weeks.",
+    "citations": [
+     {
+      "uid": "HLT-001047",
+      "quote": "sleep 7.8h, resting HR 59, steps 10062"
+     },
+     {
+      "uid": "HLT-002508",
+      "quote": "sleep 5.1h, resting HR 61, steps 5159"
+     },
+     {
+      "uid": "HLT-002709",
+      "quote": "sleep 4.3h, resting HR 63, steps 3138"
+     }
+    ]
+   },
+   {
+    "claim": "Resting heart rate has drifted up from the 56-59 range of earlier years to 60-66.",
+    "citations": [
+     {
+      "uid": "HLT-000316",
+      "quote": "sleep 7.0h, resting HR 56, steps 12022"
+     },
+     {
+      "uid": "HLT-002862",
+      "quote": "sleep 7.2h, resting HR 63, steps 1023"
+     }
+    ]
+   },
+   {
+    "claim": "Journal entries about exhaustion and broken sleep cluster in the later years.",
+    "citations": [
+     {
+      "uid": "JNL-001534",
+      "quote": "Bad night. Mind racing. Need to sort out my sleep."
+     },
+     {
+      "uid": "JNL-001538",
+      "quote": "Barely functional. Slept in pieces."
+     },
+     {
+      "uid": "JNL-001550",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     }
+    ]
+   },
+   {
+    "claim": "The week-long on-call pager rotation has run unchanged from 2020 to 2026 despite repeated attempts to change it.",
+    "citations": [
+     {
+      "uid": "CAL-001079",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "CAL-004505",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "JNL-000591",
+      "quote": "Drafted a note to management about the schedule. Deleted it."
+     },
+     {
+      "uid": "AIC-000105",
+      "quote": "Help me write a proposal to replace a week-long on-call rotation with shorter shifts."
+     },
+     {
+      "uid": "AIC-001468",
+      "quote": "Rewrite my shift proposal so it doesn't sound like I'm just complaining."
+     }
+    ]
+   },
+   {
+    "claim": "She keeps explaining tiredness as a coffee or no-cause problem even as records show short sleep.",
+    "citations": [
+     {
+      "uid": "JNL-001122",
+      "quote": "Budget check: fine. Maybe it's the coffee."
+     },
+     {
+      "uid": "JNL-001505",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     }
+    ]
+   },
+   {
+    "claim": "In 2025 she moved to a small town, contradicting her 2019 view of herself.",
+    "citations": [
+     {
+      "uid": "JNL-000154",
+      "quote": "Could never live outside the city. I'd go mad in a small town."
+     },
+     {
+      "uid": "JNL-001362",
+      "quote": "Six weeks in Wrenport. 4,000 people and one bakery. I sleep with the window open."
+     }
+    ]
+   },
+   {
+    "claim": "Time on the Ember companion app has more than doubled over two years.",
+    "citations": [
+     {
+      "uid": "SCR-002143",
+      "quote": "screen 4h36m: Ember 1h43m, Messages 0h46m, Music 0h22m, Books 0h16m, Maps 0h14m"
+     },
+     {
+      "uid": "SCR-002508",
+      "quote": "screen 6h42m: Ember 3h11m, Messages 0h47m, Music 0h23m, Books 0h09m, Maps 0h04m"
+     },
+     {
+      "uid": "SCR-002873",
+      "quote": "screen 7h35m: Ember 4h01m, Messages 0h59m, Music 0h54m, Books 0h13m, Maps 0h10m"
+     }
+    ]
+   },
+   {
+    "claim": "She increasingly brings distress to Rowan rather than to people.",
+    "citations": [
+     {
+      "uid": "MSG-074620",
+      "quote": "can't sleep"
+     },
+     {
+      "uid": "MSG-074590",
+      "quote": "is it normal to feel like this"
+     },
+     {
+      "uid": "JNL-001500",
+      "quote": "Asked R. before asking anyone else. Again."
+     }
+    ]
+   },
+   {
+    "claim": "Oma's death in 2023 ended a long-standing Sunday-call intention from 2019.",
+    "citations": [
+     {
+      "uid": "JNL-000021",
+      "quote": "Note to self: call Oma every Sunday. She sounded lonely."
+     },
+     {
+      "uid": "MSG-043258",
+      "quote": "Oma died last night. can you call me"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "JNL-000154",
+    "to_uid": "JNL-001362",
+    "relation": "reverses",
+    "why": "She said a small town would drive her mad in 2019 and is contentedly living in one of 4,000 people by 2025."
+   },
+   {
+    "from_uid": "JNL-000089",
+    "to_uid": "JNL-001193",
+    "relation": "reverses",
+    "why": "She swore off dogs in 2019 and by 2024 has Miso asleep on her feet."
+   },
+   {
+    "from_uid": "JNL-000021",
+    "to_uid": "MSG-043258",
+    "relation": "same_story",
+    "why": "The Sunday-call promise to Oma and the night she died four years later."
+   },
+   {
+    "from_uid": "JNL-000591",
+    "to_uid": "CAL-004505",
+    "relation": "repeats",
+    "why": "A deleted 2021 note about the schedule and the same week-long pager shift still scheduled in 2026."
+   },
+   {
+    "from_uid": "AIC-000105",
+    "to_uid": "AIC-001468",
+    "relation": "repeats",
+    "why": "The same on-call proposal is being redrafted three years later, still not enacted."
+   },
+   {
+    "from_uid": "CAL-004266",
+    "to_uid": "HLT-002709",
+    "relation": "caused",
+    "why": "A pager week starting 2026-06-01 coincides with 4.3h sleep and a 63 resting heart rate."
+   },
+   {
+    "from_uid": "JNL-001567",
+    "to_uid": "CAL-004505",
+    "relation": "contradicts",
+    "why": "'No reason I can figure out' for 3am waking sits three days after a pager week began."
+   },
+   {
+    "from_uid": "MSG-040322",
+    "to_uid": "JNL-001500",
+    "relation": "led_to",
+    "why": "Naming the assistant Rowan in 2022 leads to consulting it before any person by 2026."
+   },
+   {
+    "from_uid": "SCR-002143",
+    "to_uid": "SCR-002873",
+    "relation": "repeats",
+    "why": "Same date two years apart shows Ember screen time growing from 1h43m to 4h01m."
+   },
+   {
+    "from_uid": "MSG-059115",
+    "to_uid": "MSG-071083",
+    "relation": "repeats",
+    "why": "Rowan asks the identical question about slowing down in 2024 and again in 2026."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Honestly, the trend isn't great, but it also isn't a mystery. From 2019 to 2022 your sleep sat around 7.0-7.8h with a resting heart rate mostly 56-59; by 2025-2026 there are weeks recorded at 4-5h of sleep with a resting HR in the 60s, and your journal fills with 'Bad night. Mind racing' and 'Barely functional. Slept in pieces.' The thing that lines up with the bad weeks is the week-long on-call pager rotation at Lumen, which is on your calendar continuously from at least November 2020 through November 2026, and which you have been trying to argue against since 2021, through AI drafts in 2023, 2024, 2025 and 2026, without the shift changing. You keep blaming coffee or 'no reason I can figure out', but the records point at the shifts and at sleep debt. Two other long arcs are real: Oma's death in March 2023, and Ember/Rowan going from a 2022 first conversation to 4h01m of screen time on 2026-11-12, with 'Asked R. before asking anyone else. Again.' in May 2026. The archive has no diagnosis and I can't tell you whether you're clinically okay, but it shows someone with chronic sleep loss, a job that keeps causing it, and more coping than thriving.\", \"findings\": [{\"claim\": \"Sleep has fallen sharply in the last three years, especially during pager weeks.\", \"citations\": [{\"uid\": \"HLT-001047\", \"quote\": \"sleep 7.8h, resting HR 59, steps 10062\"}, {\"uid\": \"HLT-002508\", \"quote\": \"sleep 5.1h, resting HR 61, steps 5159\"}, {\"uid\": \"HLT-002709\", \"quote\": \"sleep 4.3h, resting HR 63, steps 3138\"}]}, {\"claim\": \"Resting heart rate has drifted up from the 56-59 range of earlier years to 60-66.\", \"citations\": [{\"uid\": \"HLT-000316\", \"quote\": \"sleep 7.0h, resting HR 56, steps 12022\"}, {\"uid\": \"HLT-002862\", \"quote\": \"sleep 7.2h, resting HR 63, steps 1023\"}]}, {\"claim\": \"Journal entries about exhaustion and broken sleep cluster in the later years.\", \"citations\": [{\"uid\": \"JNL-001534\", \"quote\": \"Bad night. Mind racing. Need to sort out my sleep.\"}, {\"uid\": \"JNL-001538\", \"quote\": \"Barely functional. Slept in pieces.\"}, {\"uid\": \"JNL-001550\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}]}, {\"claim\": \"The week-long on-call pager rotation has run unchanged from 2020 to 2026 despite repeated attempts to change it.\", \"citations\": [{\"uid\": \"CAL-001079\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"CAL-004505\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"JNL-000591\", \"quote\": \"Drafted a note to management about the schedule. Deleted it.\"}, {\"uid\": \"AIC-000105\", \"quote\": \"Help me write a proposal to replace a week-long on-call rotation with shorter shifts.\"}, {\"uid\": \"AIC-001468\", \"quote\": \"Rewrite my shift proposal so it doesn't sound like I'm just complaining.\"}]}, {\"claim\": \"She keeps explaining tiredness as a coffee or no-cause problem even as records show short sleep.\", \"citations\": [{\"uid\": \"JNL-001122\", \"quote\": \"Budget check: fine. Maybe it's the coffee.\"}, {\"uid\": \"JNL-001505\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}]}, {\"claim\": \"In 2025 she moved to a small town, contradicting her 2019 view of herself.\", \"citations\": [{\"uid\": \"JNL-000154\", \"quote\": \"Could never live outside the city. I'd go mad in a small town.\"}, {\"uid\": \"JNL-001362\", \"quote\": \"Six weeks in Wrenport. 4,000 people and one bakery. I sleep with the window open.\"}]}, {\"claim\": \"Time on the Ember companion app has more than doubled over two years.\", \"citations\": [{\"uid\": \"SCR-002143\", \"quote\": \"screen 4h36m: Ember 1h43m, Messages 0h46m, Music 0h22m, Books 0h16m, Maps 0h14m\"}, {\"uid\": \"SCR-002508\", \"quote\": \"screen 6h42m: Ember 3h11m, Messages 0h47m, Music 0h23m, Books 0h09m, Maps 0h04m\"}, {\"uid\": \"SCR-002873\", \"quote\": \"screen 7h35m: Ember 4h01m, Messages 0h59m, Music 0h54m, Books 0h13m, Maps 0h10m\"}]}, {\"claim\": \"She increasingly brings distress to Rowan rather than to people.\", \"citations\": [{\"uid\": \"MSG-074620\", \"quote\": \"can't sleep\"}, {\"uid\": \"MSG-074590\", \"quote\": \"is it normal to feel like this\"}, {\"uid\": \"JNL-001500\", \"quote\": \"Asked R. before asking anyone else. Again.\"}]}, {\"claim\": \"Oma's death in 2023 ended a long-standing Sunday-call intention from 2019.\", \"citations\": [{\"uid\": \"JNL-000021\", \"quote\": \"Note to self: call Oma every Sunday. She sounded lonely.\"}, {\"uid\": \"MSG-043258\", \"quote\": \"Oma died last night. can you call me\"}]}], \"links\": [{\"from_uid\": \"JNL-000154\", \"to_uid\": \"JNL-001362\", \"relation\": \"reverses\", \"why\": \"She said a small town would drive her mad in 2019 and is contentedly living in one of 4,000 people by 2025.\"}, {\"from_uid\": \"JNL-000089\", \"to_uid\": \"JNL-001193\", \"relation\": \"reverses\", \"why\": \"She swore off dogs in 2019 and by 2024 has Miso asleep on her feet.\"}, {\"from_uid\": \"JNL-000021\", \"to_uid\": \"MSG-043258\", \"relation\": \"same_story\", \"why\": \"The Sunday-call promise to Oma and the night she died four years later.\"}, {\"from_uid\": \"JNL-000591\", \"to_uid\": \"CAL-004505\", \"relation\": \"repeats\", \"why\": \"A deleted 2021 note about the schedule and the same week-long pager shift still scheduled in 2026.\"}, {\"from_uid\": \"AIC-000105\", \"to_uid\": \"AIC-001468\", \"relation\": \"repeats\", \"why\": \"The same on-call proposal is being redrafted three years later, still not enacted.\"}, {\"from_uid\": \"CAL-004266\", \"to_uid\": \"HLT-002709\", \"relation\": \"caused\", \"why\": \"A pager week starting 2026-06-01 coincides with 4.3h sleep and a 63 resting heart rate.\"}, {\"from_uid\": \"JNL-001567\", \"to_uid\": \"CAL-004505\", \"relation\": \"contradicts\", \"why\": \"'No reason I can figure out' for 3am waking sits three days after a pager week began.\"}, {\"from_uid\": \"MSG-040322\", \"to_uid\": \"JNL-001500\", \"relation\": \"led_to\", \"why\": \"Naming the assistant Rowan in 2022 leads to consulting it before any person by 2026.\"}, {\"from_uid\": \"SCR-002143\", \"to_uid\": \"SCR-002873\", \"relation\": \"repeats\", \"why\": \"Same date two years apart shows Ember screen time growing from 1h43m to 4h01m.\"}, {\"from_uid\": \"MSG-059115\", \"to_uid\": \"MSG-071083\", \"relation\": \"repeats\", \"why\": \"Rowan asks the identical question about slowing down in 2024 and again in 2026.\"}]}"
+}
