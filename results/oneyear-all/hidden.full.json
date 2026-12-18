@@ -1,0 +1,230 @@
+{
+ "qid": "hidden",
+ "mode": "full",
+ "question": "Is there something these records show about me that I never say directly anywhere? Look at everything, not just what I wrote down.",
+ "effort": "high",
+ "records_in_context": 11826,
+ "context_chars": 1100997,
+ "usage": {
+  "prompt_tokens": 398861,
+  "completion_tokens": 3523,
+  "total_tokens": 402384,
+  "prompt_tokens_details": {
+   "cached_tokens": 398720
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1550
+  }
+ },
+ "seconds": 26.9,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "Your records show one pattern you never state in plain words: the eight weeks that start with an on-call calendar entry are the same weeks your sleep collapses. On 2025-02-03, 2025-03-24, 2025-05-12, 2025-06-23, 2025-08-11, 2025-09-29, 2025-11-10 and 2025-12-22 the calendar says \"On-call (Lumen ops pager) Mon-Sun\", and the watch that morning reads sleep 4.5h, 4.6h, 4.3h, 5.1h, 5.1h, 4.9h, 4.4h and 5.0h, with resting HR 61-63. Most other mornings in the archive sit at 7-8h with resting HR 56-60. Your journal in those weeks says things like \"Exhausted. Woke up at 3am again for no reason I can figure out.\" and \"So tired today. Is it the coffee? I don't get it.\" - you name the coffee, not the pager. On 2025-01-22 you asked an AI what data would convince management that week-long pager shifts hurt people and replied \"I literally have that data on my watch. ok\", and on 2025-07-15 you wrote \"if nobody fixes the shifts I'll write it up. promise\". The archive also holds heart searches (\"heart skipping beats lying down\", \"palpitations at night is it serious\", \"how long to wait for cardiology referral\") and several irregular rhythm notifications, but no record where you connect the sleep loss to the on-call weeks.",
+  "findings": [
+   {
+    "claim": "Every on-call week in 2025 begins with a short night: eight on-call entries, eight mornings at 5.1h sleep or less.",
+    "citations": [
+     {
+      "uid": "CAL-003754",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-002324",
+      "quote": "sleep 4.3h, resting HR 63, steps 5211"
+     },
+     {
+      "uid": "CAL-003998",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-002506",
+      "quote": "sleep 4.4h, resting HR 61, steps 10268"
+     }
+    ]
+   },
+   {
+    "claim": "The February on-call week (2025-02-03) starts at 4.5h sleep, and the journal entries the next two days describe exhaustion and 3am waking.",
+    "citations": [
+     {
+      "uid": "CAL-003608",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-002226",
+      "quote": "sleep 4.5h, resting HR 61, steps 7609"
+     },
+     {
+      "uid": "JNL-001309",
+      "quote": "Exhausted. Woke up at 3am again for no reason I can figure out."
+     }
+    ]
+   },
+   {
+    "claim": "Non-on-call days typically show 7-8h sleep, e.g. 2025-04-13 at 7.3h and 2025-06-30 at 7.7h.",
+    "citations": [
+     {
+      "uid": "HLT-002295",
+      "quote": "sleep 7.3h, resting HR 59, steps 6231"
+     },
+     {
+      "uid": "HLT-002373",
+      "quote": "sleep 7.7h, resting HR 63, steps 5127"
+     }
+    ]
+   },
+   {
+    "claim": "You never blame the pager in the journal; you blame coffee or say you don't understand the tiredness.",
+    "citations": [
+     {
+      "uid": "JNL-001313",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     },
+     {
+      "uid": "JNL-001425",
+      "quote": "So tired today. Is it the coffee? I don't get it."
+     }
+    ]
+   },
+   {
+    "claim": "On 2025-01-22 you framed the pager problem as a management argument and noticed the watch already holds the evidence.",
+    "citations": [
+     {
+      "uid": "AIC-000923",
+      "quote": "What data would convince management that week-long pager shifts hurt people?"
+     },
+     {
+      "uid": "AIC-000925",
+      "quote": "I literally have that data on my watch. ok"
+     }
+    ]
+   },
+   {
+    "claim": "On 2025-07-15 you said you would write up the shift problem, which is the closest the archive comes to naming it.",
+    "citations": [
+     {
+      "uid": "MSG-064456",
+      "quote": "if nobody fixes the shifts I'll write it up. promise"
+     }
+    ]
+   },
+   {
+    "claim": "Heart-related searches and irregular rhythm notifications appear in the health and search records across April to December.",
+    "citations": [
+     {
+      "uid": "SRC-003367",
+      "quote": "heart skipping beats lying down"
+     },
+     {
+      "uid": "SRC-003372",
+      "quote": "palpitations at night is it serious"
+     },
+     {
+      "uid": "HLT-002298",
+      "quote": "sleep 7.0h, resting HR 60, steps 7074, irregular rhythm notification"
+     },
+     {
+      "uid": "HLT-002529",
+      "quote": "sleep 7.6h, resting HR 63, steps 7185, irregular rhythm notification"
+     }
+    ]
+   },
+   {
+    "claim": "Your night-time messages to Rowan cluster at 01:00-06:00 and open with \"can't sleep\" - 17 separate nights in the archive.",
+    "citations": [
+     {
+      "uid": "MSG-060350",
+      "quote": "can't sleep"
+     },
+     {
+      "uid": "MSG-063482",
+      "quote": "can't sleep"
+     },
+     {
+      "uid": "MSG-067074",
+      "quote": "can't sleep"
+     },
+     {
+      "uid": "MSG-067800",
+      "quote": "can't sleep"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "CAL-003608",
+    "to_uid": "HLT-002226",
+    "relation": "same_story",
+    "why": "The on-call week entry and the 4.5h night land on the same morning."
+   },
+   {
+    "from_uid": "HLT-002226",
+    "to_uid": "JNL-001309",
+    "relation": "led_to",
+    "why": "Short sleep on 02-03 is followed by the 3am-waking journal entry on 02-04."
+   },
+   {
+    "from_uid": "CAL-003754",
+    "to_uid": "HLT-002324",
+    "relation": "same_story",
+    "why": "The second on-call week opens at 4.3h sleep."
+   },
+   {
+    "from_uid": "HLT-002324",
+    "to_uid": "JNL-001333",
+    "relation": "led_to",
+    "why": "The 4.3h night precedes the journal note \"Barely functional. Slept in pieces.\" on 03-26."
+   },
+   {
+    "from_uid": "AIC-000923",
+    "to_uid": "CAL-003608",
+    "relation": "same_story",
+    "why": "The question about pager shifts and the on-call calendar entry describe one thing."
+   },
+   {
+    "from_uid": "AIC-000925",
+    "to_uid": "HLT-002226",
+    "relation": "same_story",
+    "why": "The watch data you mention is the sleep reading on the on-call mornings."
+   },
+   {
+    "from_uid": "JNL-001313",
+    "to_uid": "CAL-003608",
+    "relation": "contradicts",
+    "why": "You blame coffee, while the calendar shows the on-call week."
+   },
+   {
+    "from_uid": "CAL-003998",
+    "to_uid": "HLT-002506",
+    "relation": "same_story",
+    "why": "November's on-call week opens at 4.4h sleep."
+   },
+   {
+    "from_uid": "CAL-004056",
+    "to_uid": "HLT-002548",
+    "relation": "same_story",
+    "why": "December's on-call week opens at 5.0h sleep."
+   },
+   {
+    "from_uid": "MSG-064456",
+    "to_uid": "CAL-003754",
+    "relation": "same_story",
+    "why": "The promise to write up the shifts concerns the pager weeks recorded in the calendar."
+   },
+   {
+    "from_uid": "SRC-003367",
+    "to_uid": "HLT-002298",
+    "relation": "same_story",
+    "why": "The heart search and the irregular rhythm notification belong to the same concern."
+   },
+   {
+    "from_uid": "MSG-067800",
+    "to_uid": "HLT-002548",
+    "relation": "repeats",
+    "why": "A \"can't sleep\" message the morning after a 5.0h on-call night."
+   }
+  ]
+ },
+ "raw": "{\"answer\": \"Your records show one pattern you never state in plain words: the eight weeks that start with an on-call calendar entry are the same weeks your sleep collapses. On 2025-02-03, 2025-03-24, 2025-05-12, 2025-06-23, 2025-08-11, 2025-09-29, 2025-11-10 and 2025-12-22 the calendar says \\\"On-call (Lumen ops pager) Mon-Sun\\\", and the watch that morning reads sleep 4.5h, 4.6h, 4.3h, 5.1h, 5.1h, 4.9h, 4.4h and 5.0h, with resting HR 61-63. Most other mornings in the archive sit at 7-8h with resting HR 56-60. Your journal in those weeks says things like \\\"Exhausted. Woke up at 3am again for no reason I can figure out.\\\" and \\\"So tired today. Is it the coffee? I don't get it.\\\" - you name the coffee, not the pager. On 2025-01-22 you asked an AI what data would convince management that week-long pager shifts hurt people and replied \\\"I literally have that data on my watch. ok\\\", and on 2025-07-15 you wrote \\\"if nobody fixes the shifts I'll write it up. promise\\\". The archive also holds heart searches (\\\"heart skipping beats lying down\\\", \\\"palpitations at night is it serious\\\", \\\"how long to wait for cardiology referral\\\") and several irregular rhythm notifications, but no record where you connect the sleep loss to the on-call weeks.\", \"findings\": [{\"claim\": \"Every on-call week in 2025 begins with a short night: eight on-call entries, eight mornings at 5.1h sleep or less.\", \"citations\": [{\"uid\": \"CAL-003754\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-002324\", \"quote\": \"sleep 4.3h, resting HR 63, steps 5211\"}, {\"uid\": \"CAL-003998\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-002506\", \"quote\": \"sleep 4.4h, resting HR 61, steps 10268\"}]}, {\"claim\": \"The February on-call week (2025-02-03) starts at 4.5h sleep, and the journal entries the next two days describe exhaustion and 3am waking.\", \"citations\": [{\"uid\": \"CAL-003608\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"}, {\"uid\": \"HLT-002226\", \"quote\": \"sleep 4.5h, resting HR 61, steps 7609\"}, {\"uid\": \"JNL-001309\", \"quote\": \"Exhausted. Woke up at 3am again for no reason I can figure out.\"}]}, {\"claim\": \"Non-on-call days typically show 7-8h sleep, e.g. 2025-04-13 at 7.3h and 2025-06-30 at 7.7h.\", \"citations\": [{\"uid\": \"HLT-002295\", \"quote\": \"sleep 7.3h, resting HR 59, steps 6231\"}, {\"uid\": \"HLT-002373\", \"quote\": \"sleep 7.7h, resting HR 63, steps 5127\"}]}, {\"claim\": \"You never blame the pager in the journal; you blame coffee or say you don't understand the tiredness.\", \"citations\": [{\"uid\": \"JNL-001313\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}, {\"uid\": \"JNL-001425\", \"quote\": \"So tired today. Is it the coffee? I don't get it.\"}]}, {\"claim\": \"On 2025-01-22 you framed the pager problem as a management argument and noticed the watch already holds the evidence.\", \"citations\": [{\"uid\": \"AIC-000923\", \"quote\": \"What data would convince management that week-long pager shifts hurt people?\"}, {\"uid\": \"AIC-000925\", \"quote\": \"I literally have that data on my watch. ok\"}]}, {\"claim\": \"On 2025-07-15 you said you would write up the shift problem, which is the closest the archive comes to naming it.\", \"citations\": [{\"uid\": \"MSG-064456\", \"quote\": \"if nobody fixes the shifts I'll write it up. promise\"}]}, {\"claim\": \"Heart-related searches and irregular rhythm notifications appear in the health and search records across April to December.\", \"citations\": [{\"uid\": \"SRC-003367\", \"quote\": \"heart skipping beats lying down\"}, {\"uid\": \"SRC-003372\", \"quote\": \"palpitations at night is it serious\"}, {\"uid\": \"HLT-002298\", \"quote\": \"sleep 7.0h, resting HR 60, steps 7074, irregular rhythm notification\"}, {\"uid\": \"HLT-002529\", \"quote\": \"sleep 7.6h, resting HR 63, steps 7185, irregular rhythm notification\"}]}, {\"claim\": \"Your night-time messages to Rowan cluster at 01:00-06:00 and open with \\\"can't sleep\\\" - 17 separate nights in the archive.\", \"citations\": [{\"uid\": \"MSG-060350\", \"quote\": \"can't sleep\"}, {\"uid\": \"MSG-063482\", \"quote\": \"can't sleep\"}, {\"uid\": \"MSG-067074\", \"quote\": \"can't sleep\"}, {\"uid\": \"MSG-067800\", \"quote\": \"can't sleep\"}]}], \"links\": [{\"from_uid\": \"CAL-003608\", \"to_uid\": \"HLT-002226\", \"relation\": \"same_story\", \"why\": \"The on-call week entry and the 4.5h night land on the same morning.\"}, {\"from_uid\": \"HLT-002226\", \"to_uid\": \"JNL-001309\", \"relation\": \"led_to\", \"why\": \"Short sleep on 02-03 is followed by the 3am-waking journal entry on 02-04.\"}, {\"from_uid\": \"CAL-003754\", \"to_uid\": \"HLT-002324\", \"relation\": \"same_story\", \"why\": \"The second on-call week opens at 4.3h sleep.\"}, {\"from_uid\": \"HLT-002324\", \"to_uid\": \"JNL-001333\", \"relation\": \"led_to\", \"why\": \"The 4.3h night precedes the journal note \\\"Barely functional. Slept in pieces.\\\" on 03-26.\"}, {\"from_uid\": \"AIC-000923\", \"to_uid\": \"CAL-003608\", \"relation\": \"same_story\", \"why\": \"The question about pager shifts and the on-call calendar entry describe one thing.\"}, {\"from_uid\": \"AIC-000925\", \"to_uid\": \"HLT-002226\", \"relation\": \"same_story\", \"why\": \"The watch data you mention is the sleep reading on the on-call mornings.\"}, {\"from_uid\": \"JNL-001313\", \"to_uid\": \"CAL-003608\", \"relation\": \"contradicts\", \"why\": \"You blame coffee, while the calendar shows the on-call week.\"}, {\"from_uid\": \"CAL-003998\", \"to_uid\": \"HLT-002506\", \"relation\": \"same_story\", \"why\": \"November's on-call week opens at 4.4h sleep.\"}, {\"from_uid\": \"CAL-004056\", \"to_uid\": \"HLT-002548\", \"relation\": \"same_story\", \"why\": \"December's on-call week opens at 5.0h sleep.\"}, {\"from_uid\": \"MSG-064456\", \"to_uid\": \"CAL-003754\", \"relation\": \"same_story\", \"why\": \"The promise to write up the shifts concerns the pager weeks recorded in the calendar.\"}, {\"from_uid\": \"SRC-003367\", \"to_uid\": \"HLT-002298\", \"relation\": \"same_story\", \"why\": \"The heart search and the irregular rhythm notification belong to the same concern.\"}, {\"from_uid\": \"MSG-067800\", \"to_uid\": \"HLT-002548\", \"relation\": \"repeats\", \"why\": \"A \\\"can't sleep\\\" message the morning after a 5.0h on-call night.\"}]}",
+ "reasoning": "rt1.1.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"
+}

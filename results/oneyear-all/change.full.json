@@ -1,0 +1,251 @@
+{
+ "qid": "change",
+ "mode": "full",
+ "question": "What changed between the start and the end of this period: what I ask about, how I talk, what I care about, who I mention? Compare the first months with the last months.",
+ "effort": "high",
+ "records_in_context": 11826,
+ "context_chars": 1100997,
+ "usage": {
+  "prompt_tokens": 398874,
+  "completion_tokens": 4936,
+  "total_tokens": 403810,
+  "prompt_tokens_details": {
+   "cached_tokens": 398720
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2861
+  }
+ },
+ "seconds": 40.8,
+ "finish_reason": "stop",
+ "parsed": {
+  "answer": "Your records show a year with a hard pivot in the middle: on 12 April you moved from Alder St to Wrenport (calendar 'Moving day: Wrenport', a $1,240 Coastline Removals payment), your overnight location switches to Wrenport that night, and your work logs change from 'Lumen Freight office' to 'Lumen Freight office (train)'. From 16 April your watch starts logging irregular rhythm notifications, and your searches drift from parking rules and recipes toward heart questions, running from 28 May ('heart skipping beats lying down') to 19 November ('can you live a normal life with arrhythmia'), alongside repeated Harbor Medical Centre visits and pharmacy payments. Resting heart rate on 1 January was 59; by 31 December it was 62, with many days in the 62–66 range, and on-call weeks (3 Feb, 24 Mar, 29 Sep, 10 Nov, 22 Dec) sit next to nights of 4–5 hours' sleep. The way friends write to you shifts: 'Mum says you didn't call at christmas' (5 Jan), 'book club asked about you' (17 May), 'I feel like I only hear from you when something's wrong' (28 Sep). The small talk stays identical all year ('happy Sunday!', 'my laptop died again'), and one late message from Kit names the assistant directly: 'Rowan never forgets anything I've said. it's a bit much sometimes' (9 Sep).",
+  "findings": [
+   {
+    "claim": "You moved from Alder St to Wrenport on 12 April 2025, with a $1,240 removals payment and Wrenport listed as your overnight location from that night.",
+    "citations": [
+     {
+      "uid": "CAL-003720",
+      "quote": "Moving day: Wrenport"
+     },
+     {
+      "uid": "MNY-006198",
+      "quote": "Card payment COASTLINE REMOVALS -1240.00"
+     },
+     {
+      "uid": "LOC-005457",
+      "quote": "Home (Wrenport), overnight"
+     }
+    ]
+   },
+   {
+    "claim": "Your journal a few weeks later records Wrenport as small and quiet.",
+    "citations": [
+     {
+      "uid": "JNL-001362",
+      "quote": "Six weeks in Wrenport. 4,000 people and one bakery. I sleep with the window open."
+     }
+    ]
+   },
+   {
+    "claim": "Your commute records change from 'Lumen Freight office' early in the year to 'Lumen Freight office (train)' after moving.",
+    "citations": [
+     {
+      "uid": "LOC-005235",
+      "quote": "Lumen Freight office, 90 min"
+     },
+     {
+      "uid": "LOC-005592",
+      "quote": "Lumen Freight office (train), 28 min"
+     }
+    ]
+   },
+   {
+    "claim": "Irregular rhythm notifications appear on your watch from 16 April and recur through the year (e.g. 3 May, 8 Aug, 14 Sep, 3 Oct, 13 Oct, 3 Dec).",
+    "citations": [
+     {
+      "uid": "HLT-002298",
+      "quote": "sleep 7.0h, resting HR 60, steps 7074, irregular rhythm notification"
+     },
+     {
+      "uid": "HLT-002412",
+      "quote": "sleep 7.3h, resting HR 63, steps 900, irregular rhythm notification"
+     }
+    ]
+   },
+   {
+    "claim": "Heart-related searches run from late May to November, alongside recurring Harbor Medical Centre appointments and payments.",
+    "citations": [
+     {
+      "uid": "SRC-003367",
+      "quote": "heart skipping beats lying down"
+     },
+     {
+      "uid": "SRC-003372",
+      "quote": "palpitations at night is it serious"
+     },
+     {
+      "uid": "SRC-003379",
+      "quote": "how long to wait for cardiology referral"
+     },
+     {
+      "uid": "SRC-003488",
+      "quote": "metoprolol tiredness normal"
+     },
+     {
+      "uid": "SRC-003625",
+      "quote": "can you live a normal life with arrhythmia"
+     },
+     {
+      "uid": "MNY-006851",
+      "quote": "Card payment HARBOR MED CTR -45.00"
+     }
+    ]
+   },
+   {
+    "claim": "Resting heart rate reported on 1 January was 59 and on 31 December was 62, with on-call weeks showing 4–5 hours' sleep.",
+    "citations": [
+     {
+      "uid": "HLT-002193",
+      "quote": "sleep 7.6h, resting HR 59, steps 3149"
+     },
+     {
+      "uid": "HLT-002557",
+      "quote": "sleep 7.7h, resting HR 62, steps 2214"
+     },
+     {
+      "uid": "CAL-003608",
+      "quote": "On-call (Lumen ops pager) Mon-Sun"
+     },
+     {
+      "uid": "HLT-002226",
+      "quote": "sleep 4.5h, resting HR 61, steps 7609"
+     }
+    ]
+   },
+   {
+    "claim": "People's messages to you later in the year comment on how often you're in touch, while earlier ones complain about a missed Christmas call.",
+    "citations": [
+     {
+      "uid": "MSG-060389",
+      "quote": "Mum says you didn't call at christmas"
+     },
+     {
+      "uid": "MSG-063177",
+      "quote": "book club asked about you"
+     },
+     {
+      "uid": "MSG-066029",
+      "quote": "I feel like I only hear from you when something's wrong"
+     }
+    ]
+   },
+   {
+    "claim": "You repeatedly ask Rowan to recall what you said, and Kit notes that the assistant never forgets anything.",
+    "citations": [
+     {
+      "uid": "MSG-060322",
+      "quote": "remind me what I said about this last month"
+     },
+     {
+      "uid": "MSG-065650",
+      "quote": "Rowan never forgets anything I've said. it's a bit much sometimes"
+     }
+    ]
+   },
+   {
+    "claim": "The pager shift question you put to an AI in January recurs in July as a promise to write it up.",
+    "citations": [
+     {
+      "uid": "AIC-000923",
+      "quote": "What data would convince management that week-long pager shifts hurt people?"
+     },
+     {
+      "uid": "AIC-000925",
+      "quote": "I literally have that data on my watch. ok"
+     },
+     {
+      "uid": "MSG-064456",
+      "quote": "if nobody fixes the shifts I'll write it up. promise"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from_uid": "CAL-003720",
+    "to_uid": "MNY-006198",
+    "relation": "led_to",
+    "why": "The moving-day entry is followed by the removals payment."
+   },
+   {
+    "from_uid": "CAL-003720",
+    "to_uid": "LOC-005457",
+    "relation": "same_story",
+    "why": "The move shows up as the first Wrenport overnight location."
+   },
+   {
+    "from_uid": "JNL-001362",
+    "to_uid": "CAL-003720",
+    "relation": "outcome_of",
+    "why": "The journal entry describes life six weeks after the move."
+   },
+   {
+    "from_uid": "HLT-002298",
+    "to_uid": "SRC-003367",
+    "relation": "led_to",
+    "why": "The first irregular-rhythm notification precedes the May heart search."
+   },
+   {
+    "from_uid": "SRC-003367",
+    "to_uid": "SRC-003625",
+    "relation": "repeats",
+    "why": "The same heart worry recurs from May to November in different words."
+   },
+   {
+    "from_uid": "SRC-003379",
+    "to_uid": "CAL-004057",
+    "relation": "led_to",
+    "why": "A search about a cardiology referral sits alongside Harbor Medical Centre appointments."
+   },
+   {
+    "from_uid": "CAL-003608",
+    "to_uid": "HLT-002226",
+    "relation": "led_to",
+    "why": "The on-call week coincides with 4.5 hours' sleep and a raised resting heart rate."
+   },
+   {
+    "from_uid": "AIC-000923",
+    "to_uid": "MSG-064456",
+    "relation": "same_story",
+    "why": "The pager-shift question in January becomes a written promise in July."
+   },
+   {
+    "from_uid": "MSG-060389",
+    "to_uid": "MSG-066029",
+    "relation": "same_story",
+    "why": "Contact complaints about you run from January to September."
+   },
+   {
+    "from_uid": "MSG-060322",
+    "to_uid": "MSG-065650",
+    "relation": "same_story",
+    "why": "Asking the assistant to recall things ends in Kit's comment that it never forgets."
+   },
+   {
+    "from_uid": "HLT-002193",
+    "to_uid": "HLT-002557",
+    "relation": "repeats",
+    "why": "Resting heart rate on the first and last day of the period is 59 then 62."
+   },
+   {
+    "from_uid": "LOC-005235",
+    "to_uid": "LOC-005592",
+    "relation": "reverses",
+    "why": "The office trip becomes a train trip after the move."
+   }
+  ]
+ },
+ "raw": "{\n  \"answer\": \"Your records show a year with a hard pivot in the middle: on 12 April you moved from Alder St to Wrenport (calendar 'Moving day: Wrenport', a $1,240 Coastline Removals payment), your overnight location switches to Wrenport that night, and your work logs change from 'Lumen Freight office' to 'Lumen Freight office (train)'. From 16 April your watch starts logging irregular rhythm notifications, and your searches drift from parking rules and recipes toward heart questions, running from 28 May ('heart skipping beats lying down') to 19 November ('can you live a normal life with arrhythmia'), alongside repeated Harbor Medical Centre visits and pharmacy payments. Resting heart rate on 1 January was 59; by 31 December it was 62, with many days in the 62–66 range, and on-call weeks (3 Feb, 24 Mar, 29 Sep, 10 Nov, 22 Dec) sit next to nights of 4–5 hours' sleep. The way friends write to you shifts: 'Mum says you didn't call at christmas' (5 Jan), 'book club asked about you' (17 May), 'I feel like I only hear from you when something's wrong' (28 Sep). The small talk stays identical all year ('happy Sunday!', 'my laptop died again'), and one late message from Kit names the assistant directly: 'Rowan never forgets anything I've said. it's a bit much sometimes' (9 Sep).\",\n  \"findings\": [\n    {\n      \"claim\": \"You moved from Alder St to Wrenport on 12 April 2025, with a $1,240 removals payment and Wrenport listed as your overnight location from that night.\",\n      \"citations\": [\n        {\"uid\": \"CAL-003720\", \"quote\": \"Moving day: Wrenport\"},\n        {\"uid\": \"MNY-006198\", \"quote\": \"Card payment COASTLINE REMOVALS -1240.00\"},\n        {\"uid\": \"LOC-005457\", \"quote\": \"Home (Wrenport), overnight\"}\n      ]\n    },\n    {\n      \"claim\": \"Your journal a few weeks later records Wrenport as small and quiet.\",\n      \"citations\": [\n        {\"uid\": \"JNL-001362\", \"quote\": \"Six weeks in Wrenport. 4,000 people and one bakery. I sleep with the window open.\"}\n      ]\n    },\n    {\n      \"claim\": \"Your commute records change from 'Lumen Freight office' early in the year to 'Lumen Freight office (train)' after moving.\",\n      \"citations\": [\n        {\"uid\": \"LOC-005235\", \"quote\": \"Lumen Freight office, 90 min\"},\n        {\"uid\": \"LOC-005592\", \"quote\": \"Lumen Freight office (train), 28 min\"}\n      ]\n    },\n    {\n      \"claim\": \"Irregular rhythm notifications appear on your watch from 16 April and recur through the year (e.g. 3 May, 8 Aug, 14 Sep, 3 Oct, 13 Oct, 3 Dec).\",\n      \"citations\": [\n        {\"uid\": \"HLT-002298\", \"quote\": \"sleep 7.0h, resting HR 60, steps 7074, irregular rhythm notification\"},\n        {\"uid\": \"HLT-002412\", \"quote\": \"sleep 7.3h, resting HR 63, steps 900, irregular rhythm notification\"}\n      ]\n    },\n    {\n      \"claim\": \"Heart-related searches run from late May to November, alongside recurring Harbor Medical Centre appointments and payments.\",\n      \"citations\": [\n        {\"uid\": \"SRC-003367\", \"quote\": \"heart skipping beats lying down\"},\n        {\"uid\": \"SRC-003372\", \"quote\": \"palpitations at night is it serious\"},\n        {\"uid\": \"SRC-003379\", \"quote\": \"how long to wait for cardiology referral\"},\n        {\"uid\": \"SRC-003488\", \"quote\": \"metoprolol tiredness normal\"},\n        {\"uid\": \"SRC-003625\", \"quote\": \"can you live a normal life with arrhythmia\"},\n        {\"uid\": \"MNY-006851\", \"quote\": \"Card payment HARBOR MED CTR -45.00\"}\n      ]\n    },\n    {\n      \"claim\": \"Resting heart rate reported on 1 January was 59 and on 31 December was 62, with on-call weeks showing 4–5 hours' sleep.\",\n      \"citations\": [\n        {\"uid\": \"HLT-002193\", \"quote\": \"sleep 7.6h, resting HR 59, steps 3149\"},\n        {\"uid\": \"HLT-002557\", \"quote\": \"sleep 7.7h, resting HR 62, steps 2214\"},\n        {\"uid\": \"CAL-003608\", \"quote\": \"On-call (Lumen ops pager) Mon-Sun\"},\n        {\"uid\": \"HLT-002226\", \"quote\": \"sleep 4.5h, resting HR 61, steps 7609\"}\n      ]\n    },\n    {\n      \"claim\": \"People's messages to you later in the year comment on how often you're in touch, while earlier ones complain about a missed Christmas call.\",\n      \"citations\": [\n        {\"uid\": \"MSG-060389\", \"quote\": \"Mum says you didn't call at christmas\"},\n        {\"uid\": \"MSG-063177\", \"quote\": \"book club asked about you\"},\n        {\"uid\": \"MSG-066029\", \"quote\": \"I feel like I only hear from you when something's wrong\"}\n      ]\n    },\n    {\n      \"claim\": \"You repeatedly ask Rowan to recall what you said, and Kit notes that the assistant never forgets anything.\",\n      \"citations\": [\n        {\"uid\": \"MSG-060322\", \"quote\": \"remind me what I said about this last month\"},\n        {\"uid\": \"MSG-065650\", \"quote\": \"Rowan never forgets anything I've said. it's a bit much sometimes\"}\n      ]\n    },\n    {\n      \"claim\": \"The pager shift question you put to an AI in January recurs in July as a promise to write it up.\",\n      \"citations\": [\n        {\"uid\": \"AIC-000923\", \"quote\": \"What data would convince management that week-long pager shifts hurt people?\"},\n        {\"uid\": \"AIC-000925\", \"quote\": \"I literally have that data on my watch. ok\"},\n        {\"uid\": \"MSG-064456\", \"quote\": \"if nobody fixes the shifts I'll write it up. promise\"}\n      ]\n    }\n  ],\n  \"links\": [\n    {\"from_uid\": \"CAL-003720\", \"to_uid\": \"MNY-006198\", \"relation\": \"led_to\", \"why\": \"The moving-day entry is followed by the removals payment.\"},\n    {\"from_uid\": \"CAL-003720\", \"to_uid\": \"LOC-005457\", \"relation\": \"same_story\", \"why\": \"The move shows up as the first Wrenport overnight location.\"},\n    {\"from_uid\": \"JNL-001362\", \"to_uid\": \"CAL-003720\", \"relation\": \"outcome_of\", \"why\": \"The journal entry describes life six weeks after the move.\"},\n    {\"from_uid\": \"HLT-002298\", \"to_uid\": \"SRC-003367\", \"relation\": \"led_to\", \"why\": \"The first irregular-rhythm notification precedes the May heart search.\"},\n    {\"from_uid\": \"SRC-003367\", \"to_uid\": \"SRC-003625\", \"relation\": \"repeats\", \"why\": \"The same heart worry recurs from May to November in different words.\"},\n    {\"from_uid\": \"SRC-003379\", \"to_uid\": \"CAL-004057\", \"relation\": \"led_to\", \"why\": \"A search about a cardiology referral sits alongside Harbor Medical Centre appointments.\"},\n    {\"from_uid\": \"CAL-003608\", \"to_uid\": \"HLT-002226\", \"relation\": \"led_to\", \"why\": \"The on-call week coincides with 4.5 hours' sleep and a raised resting heart rate.\"},\n    {\"from_uid\": \"AIC-000923\", \"to_uid\": \"MSG-064456\", \"relation\": \"same_story\", \"why\": \"The pager-shift question in January becomes a written promise in July.\"},\n    {\"from_uid\": \"MSG-060389\", \"to_uid\": \"MSG-066029\", \"relation\": \"same_story\", \"why\": \"Contact complaints about you run from January to September.\"},\n    {\"from_uid\": \"MSG-060322\", \"to_uid\": \"MSG-065650\", \"relation\": \"same_story\", \"why\": \"Asking the assistant to recall things ends in Kit's comment that it never forgets.\"},\n    {\"from_uid\": \"HLT-002193\", \"to_uid\": \"HLT-002557\", \"relation\": \"repeats\", \"why\": \"Resting heart rate on the first and last day of the period is 59 then 62.\"},\n    {\"from_uid\": \"LOC-005235\", \"to_uid\": \"LOC-005592\", \"relation\": \"reverses\", \"why\": \"The office trip becomes a train trip after the move.\"}\n  ]\n}",
+ "reasoning": "rt1.1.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"
+}

@@ -1,0 +1,17 @@
+{
+ "recurring": {
+  "question": "What keeps coming back in these records? Problems, worries or requests I raise again and again without them ever getting resolved. Say how often and between which dates."
+ },
+ "unsaid": {
+  "question": "What have I planned, promised or said I would do more than once, that the records never show me doing? And did anything I planned actually happen?"
+ },
+ "change": {
+  "question": "What changed between the start and the end of this period: what I ask about, how I talk, what I care about, who I mention? Compare the first months with the last months."
+ },
+ "hidden": {
+  "question": "Is there something these records show about me that I never say directly anywhere? Look at everything, not just what I wrote down."
+ },
+ "important": {
+  "question": "Who or what has quietly become most important to me over this period, and how can you tell? It may not be what appears most often."
+ }
+}
