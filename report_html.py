@@ -81,29 +81,42 @@ def main():
     ap.add_argument("--out", default=None)
     ap.add_argument("--modes", default="full,rag", help="comma list of full, rag, agent")
     ap.add_argument("--only", default="", help="comma list of question ids to show")
+    ap.add_argument("--questions", default="questions.json")
     a = ap.parse_args()
     labels = {"full": "Whole archive", "rag": "Top-k retrieval", "agent": "Agent with search tools"}
     modes = [(m, labels[m]) for m in a.modes.split(",")]
     out = a.out or os.path.join(a.results, "report.html")
-    grades = {(g["qid"], g["mode"]): g for g in json.load(open(os.path.join(a.results, "grades.json")))}
-    questions = json.load(open("questions.json"))
+    questions = json.load(open(a.questions))
+    gpath = os.path.join(a.results, "grades.json")
+    if os.path.exists(gpath):
+        grades = {(g["qid"], g["mode"]): g for g in json.load(open(gpath))}
+    else:  # your own archive: no ground truth, so no scores; show answers and check quotes only
+        grades = {}
+        for qid in questions:
+            for m in a.modes.split(","):
+                fp = os.path.join(a.results, f"{qid}.{m}.json")
+                if os.path.exists(fp):
+                    u = json.load(open(fp)).get("usage") or {}
+                    grades[(qid, m)] = {"qid": qid, "mode": m, "score": None,
+                                        "prompt_tokens": u.get("prompt_tokens"), "seconds": None}
     said, rec = {}, {}
     with open(os.path.join(a.data, "records.jsonl")) as f:
         for line in f:
             r = json.loads(line)
             said[r["uid"]] = r["said"]
             rec[r["uid"]] = (r["collection"], r["occurred_at"])
-    truth = json.load(open(os.path.join(a.data, "truth.json")))
+    tpath = os.path.join(a.data, "truth.json")
+    truth = json.load(open(tpath)) if os.path.exists(tpath) else {}
     full_tok = [g["prompt_tokens"] for (q, m), g in grades.items() if m == "full" and g["prompt_tokens"]]
     only = [x for x in a.only.split(",") if x]
     parts = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Case File #027: Juniper</title><style>{CSS}</style></head><body><div class='wrap'>",
-             "<h1>Case File #027: Juniper</h1><p class='sub'>Eight years of one (fictional) person's life, read in a single SubQ Savant request. "
-             "Every quote below is checked against the archive.</p><div class='stats'>",
+             ("<h1>Case File #027: Juniper</h1><p class='sub'>Eight years of one (fictional) person's life, read in a single SubQ Savant request. " if truth else "<h1>Your case file</h1><p class='sub'>Your own archive, read in a single SubQ Savant request. ")
+             + "Every quote below is checked against the archive.</p><div class='stats'>",
              f"<div class='stat'><b>{len(said):,}</b><span>records in the archive</span></div>",
              f"<div class='stat'><b>{(max(full_tok) / 1e6 if full_tok else 0):.2f}M</b><span>tokens per request</span></div>",
              ]
     for m, label in modes:
-        sc = [g["score"] for (q, mm), g in grades.items() if mm == m and (not only or q in only)]
+        sc = [g["score"] for (q, mm), g in grades.items() if mm == m and (not only or q in only) and g["score"] is not None]
         if sc:
             parts.append(f"<div class='stat'><b>{sum(sc) / len(sc):.0f}</b><span>{label.lower()}, mean score</span></div>")
     parts.append("</div>")
@@ -122,11 +135,13 @@ def main():
                 continue
             res = json.load(open(os.path.join(a.results, f"{qid}.{mode}.json")))
             p = res.get("parsed") or {}
-            parts.append(f"<span class='score'>{g['score']}</span>")
+            if g["score"] is not None:
+                parts.append(f"<span class='score'>{g['score']}</span>")
             parts.append(f"<div class='meta'>{res.get('records_in_context', 0):,} records in context · "
                          f"{(g.get('prompt_tokens') or 0):,} tokens · {g.get('seconds') or '-'} s</div>")
             parts.append(f"<p class='ans'>{esc(p.get('answer') or '(no parsable answer)')}</p>")
-            story = set(truth[qid]["key_uids"]) | set(truth[qid].get("support_uids", []))
+            t = truth.get(qid, {})
+            story = set(t.get("key_uids", [])) | set(t.get("support_uids", []))
             lks = []
             for l in p.get("links", []) or []:
                 a_, b_ = (l.get("from_uid") or "").strip(), (l.get("to_uid") or "").strip()
@@ -134,7 +149,7 @@ def main():
                     if rec[a_][1] > rec[b_][1]:
                         a_, b_ = b_, a_
                     lks.append((a_, b_, a_ in story and b_ in story, l.get("relation", ""), l.get("why", "")))
-            if p.get("links"):
+            if p.get("links") and truth:
                 parts.append(f"<div class='meta'>Relations found: {sum(1 for k in lks if k[2])} on the story"
                              f" / {len(p.get('links', []) or [])} proposed</div>")
                 parts.append(timeline_svg([(k[0], k[1], k[2]) for k in lks], rec))

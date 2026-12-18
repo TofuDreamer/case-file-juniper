@@ -84,17 +84,23 @@ What we learned:
 
 ## Open your own case file
 
-`import_exports.py` turns your own exports into the same record format:
+**What you need**: Python 3 (standard library only), a SubQ API key from [console.subq.ai](https://console.subq.ai), and your own exports: ChatGPT or Claude data exports (`conversations.json`), a calendar `.ics`, WhatsApp chat `.txt` exports.
 
 ```bash
 python3 import_exports.py --chatgpt conversations.json --claude claude.json \
   --ics calendar.ics --whatsapp chat.txt --me "Your Name" --out mine
-python3 ask.py --mode full --data mine --questions my_questions.json --q all
+export SUBQ_API_KEY=...
+python3 ask.py --mode full --style facts --data mine --questions my_questions.json --q all --out mine-results
+python3 report_html.py --results mine-results --data mine --questions my_questions.json --modes full
 ```
 
-Supported: ChatGPT and Claude data exports, `.ics` calendars, WhatsApp chat exports. `--since` and `--exclude` drop records you do not want sent; the oldest records are dropped past about 3.8M tokens. `my_questions.json` has starter questions.
+**What you get**: `mine-results/<question>.full.json` with Savant's answer, its findings and the exact records it quoted, and `mine-results/report.html`, one page with every answer and a ✓ or ✗ beside each quote showing whether it matches your record word for word. There is no score, because there is no answer key for your life.
 
-**Privacy**: this sends your whole archive to the SubQ API in the cloud. Read what you export, use `--exclude` for anything you would not show a stranger, and do not commit `data/` or your output folder.
+**How long**: about one to four minutes per question for an archive of a few million tokens; a smaller archive is faster. `my_questions.json` has starter questions; edit it to ask your own.
+
+`--since` and `--exclude` drop records you do not want sent; the oldest records are dropped past about 3.8M tokens.
+
+**Privacy**: this sends your whole archive to the SubQ API in the cloud. Read what you export, use `--exclude` for anything you would not show a stranger, and do not commit `mine/` or `mine-results/`.
 
 ## Run the demo
 
