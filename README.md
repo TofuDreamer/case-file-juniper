@@ -20,7 +20,7 @@ No single record gives either secret away. You only see them when you read every
 
 ## Exhibit A: Who is Rowan?
 
-![Exhibit A: five records from four collections and four years show Rowan is an AI](docs/exhibit-a-rowan.gif)
+![Exhibit A: five records from four collections across four years show Rowan is an AI](docs/exhibit-a-rowan.gif)
 
 Priya trades about 9,000 messages with her against Rowan's 6,000, so a counter would say Priya matters most. The clues say otherwise: a name she gave Rowan in November 2022, a monthly `EMBER PLUS -9.99` payment that started the same night, the Ember app at the top of her screen time, a friend she "can't exactly meet". Rowan is an AI, and the archive never says so.
 
