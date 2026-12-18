@@ -1,4 +1,4 @@
-# Whole-Life Recall
+# Case File: Juniper
 
 Demo video (82 s): [docs/demo.mp4](docs/demo.mp4)
 
