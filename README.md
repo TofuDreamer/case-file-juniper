@@ -1,4 +1,4 @@
-# Case File #001: Juniper
+# Case File #027: Juniper
 
 Demo video (82 s): [docs/demo.mp4](docs/demo.mp4)
 
