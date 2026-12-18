@@ -100,6 +100,13 @@ python3 report_html.py --results mine-results --data mine --questions my_questio
 
 `--since` and `--exclude` drop records you do not want sent; the oldest records are dropped past about 3.8M tokens.
 
+**How much data is enough?** We cut one year (2025) out of Juniper's archive and let `--questions auto` pick the questions (`make_subset.py`, results in `results/oneyear-ai/` and `results/oneyear-all/`):
+
+- *One year of AI chats only* (515 records, about 20k tokens): every one of 83 quotes matched its record. Savant listed 11 requests that kept coming back unresolved (a broken boiler, 22 times between February and December), and plans said once and never seen again ("ok. monday." about restarting Portuguese). It also said plainly what it could not see: AI chats alone held nothing about her heart or about Rowan.
+- *One year of everything* (11,826 records, about 400k tokens): 167 of 169 quotes matched. It found that all 56 nights inside her 8 on-call weeks were 5.6 hours of sleep or less, while every other night was 6.1 or more, as her journal blamed coffee; and it surfaced the heart condition she never mentions. Two citations pointed at a neighbouring day's record, which is why every quote is checked.
+
+One year is enough, as long as it is not one source. Adding a calendar export to your AI chats is the cheapest big gain.
+
 **Privacy**: this sends your whole archive to the SubQ API in the cloud. Read what you export, use `--exclude` for anything you would not show a stranger, and do not commit `mine/` or `mine-results/`.
 
 ## Run the demo
